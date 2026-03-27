@@ -1,0 +1,848 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/s1423.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/s1423.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/s1423.v
+Parsing SystemVerilog input from `designs_v/s1423.v' to AST representation.
+Generating RTLIL representation for module `\s1423_bench'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: s1423_bench         
+Automatically selected s1423_bench as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \s1423_bench
+
+2.3. Analyzing design hierarchy..
+Top module:  \s1423_bench
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1143$147 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1138$145 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1133$143 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1128$141 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1123$139 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1118$137 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1113$135 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1108$133 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1103$131 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1098$129 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1093$127 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1088$125 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1083$123 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1078$121 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1073$119 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1068$117 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1063$115 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1058$113 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1053$111 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1048$109 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1043$107 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1038$105 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1033$103 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1028$101 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1023$99 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1018$97 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1013$95 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1008$93 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:1003$91 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:998$89 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:993$87 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:988$85 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:983$83 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:978$81 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:973$79 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:968$77 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:963$75 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:958$73 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:953$71 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:948$69 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:943$67 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:938$65 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:933$63 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:928$61 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:923$59 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:918$57 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:913$55 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:908$53 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:903$51 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:898$49 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:893$47 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:888$45 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:883$43 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:878$41 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:873$39 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:868$37 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:863$35 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:858$33 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:853$31 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:848$29 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:843$27 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:838$25 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:833$23 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:828$21 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:823$19 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:818$17 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:813$15 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:808$13 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:803$11 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:798$9 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:793$7 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:788$5 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:783$3 in module s1423_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1423.v:778$1 in module s1423_bench.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 74 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1143$147'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1138$145'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1133$143'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1128$141'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1123$139'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1118$137'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1113$135'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1108$133'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1103$131'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1098$129'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1093$127'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1088$125'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1083$123'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1078$121'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1073$119'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1068$117'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1063$115'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1058$113'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1053$111'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1048$109'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1043$107'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1038$105'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1033$103'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1028$101'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1023$99'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1018$97'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1013$95'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1008$93'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:1003$91'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:998$89'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:993$87'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:988$85'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:983$83'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:978$81'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:973$79'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:968$77'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:963$75'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:958$73'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:953$71'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:948$69'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:943$67'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:938$65'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:933$63'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:928$61'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:923$59'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:918$57'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:913$55'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:908$53'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:903$51'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:898$49'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:893$47'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:888$45'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:883$43'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:878$41'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:873$39'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:868$37'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:863$35'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:858$33'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:853$31'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:848$29'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:843$27'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:838$25'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:833$23'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:828$21'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:823$19'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:818$17'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:813$15'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:808$13'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:803$11'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:798$9'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:793$7'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:788$5'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:783$3'.
+Found async reset \blif_reset_net in `\s1423_bench.$proc$designs_v/s1423.v:778$1'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1143$147'.
+     1/1: $0\G95[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1138$145'.
+     1/1: $0\G94[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1133$143'.
+     1/1: $0\G93[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1128$141'.
+     1/1: $0\G92[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1123$139'.
+     1/1: $0\G91[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1118$137'.
+     1/1: $0\G90[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1113$135'.
+     1/1: $0\G89[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1108$133'.
+     1/1: $0\G88[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1103$131'.
+     1/1: $0\G87[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1098$129'.
+     1/1: $0\G86[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1093$127'.
+     1/1: $0\G85[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1088$125'.
+     1/1: $0\G84[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1083$123'.
+     1/1: $0\G83[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1078$121'.
+     1/1: $0\G82[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1073$119'.
+     1/1: $0\G81[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1068$117'.
+     1/1: $0\G80[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1063$115'.
+     1/1: $0\G79[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1058$113'.
+     1/1: $0\G78[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1053$111'.
+     1/1: $0\G77[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1048$109'.
+     1/1: $0\G76[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1043$107'.
+     1/1: $0\G75[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1038$105'.
+     1/1: $0\G74[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1033$103'.
+     1/1: $0\G73[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1028$101'.
+     1/1: $0\G72[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1023$99'.
+     1/1: $0\G71[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1018$97'.
+     1/1: $0\G70[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1013$95'.
+     1/1: $0\G69[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1008$93'.
+     1/1: $0\G68[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:1003$91'.
+     1/1: $0\G67[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:998$89'.
+     1/1: $0\G66[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:993$87'.
+     1/1: $0\G65[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:988$85'.
+     1/1: $0\G64[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:983$83'.
+     1/1: $0\G63[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:978$81'.
+     1/1: $0\G62[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:973$79'.
+     1/1: $0\G61[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:968$77'.
+     1/1: $0\G60[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:963$75'.
+     1/1: $0\G59[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:958$73'.
+     1/1: $0\G58[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:953$71'.
+     1/1: $0\G57[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:948$69'.
+     1/1: $0\G56[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:943$67'.
+     1/1: $0\G55[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:938$65'.
+     1/1: $0\G54[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:933$63'.
+     1/1: $0\G53[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:928$61'.
+     1/1: $0\G52[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:923$59'.
+     1/1: $0\G51[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:918$57'.
+     1/1: $0\G50[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:913$55'.
+     1/1: $0\G49[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:908$53'.
+     1/1: $0\G48[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:903$51'.
+     1/1: $0\G47[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:898$49'.
+     1/1: $0\G46[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:893$47'.
+     1/1: $0\G45[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:888$45'.
+     1/1: $0\G44[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:883$43'.
+     1/1: $0\G43[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:878$41'.
+     1/1: $0\G42[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:873$39'.
+     1/1: $0\G41[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:868$37'.
+     1/1: $0\G40[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:863$35'.
+     1/1: $0\G39[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:858$33'.
+     1/1: $0\G38[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:853$31'.
+     1/1: $0\G37[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:848$29'.
+     1/1: $0\G36[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:843$27'.
+     1/1: $0\G35[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:838$25'.
+     1/1: $0\G34[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:833$23'.
+     1/1: $0\G33[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:828$21'.
+     1/1: $0\G32[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:823$19'.
+     1/1: $0\G31[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:818$17'.
+     1/1: $0\G30[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:813$15'.
+     1/1: $0\G29[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:808$13'.
+     1/1: $0\G28[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:803$11'.
+     1/1: $0\G27[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:798$9'.
+     1/1: $0\G26[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:793$7'.
+     1/1: $0\G25[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:788$5'.
+     1/1: $0\G24[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:783$3'.
+     1/1: $0\G23[0:0]
+Creating decoders for process `\s1423_bench.$proc$designs_v/s1423.v:778$1'.
+     1/1: $0\G22[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\s1423_bench.\G95' using process `\s1423_bench.$proc$designs_v/s1423.v:1143$147'.
+  created $adff cell `$procdff$1148' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G94' using process `\s1423_bench.$proc$designs_v/s1423.v:1138$145'.
+  created $adff cell `$procdff$1149' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G93' using process `\s1423_bench.$proc$designs_v/s1423.v:1133$143'.
+  created $adff cell `$procdff$1150' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G92' using process `\s1423_bench.$proc$designs_v/s1423.v:1128$141'.
+  created $adff cell `$procdff$1151' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G91' using process `\s1423_bench.$proc$designs_v/s1423.v:1123$139'.
+  created $adff cell `$procdff$1152' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G90' using process `\s1423_bench.$proc$designs_v/s1423.v:1118$137'.
+  created $adff cell `$procdff$1153' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G89' using process `\s1423_bench.$proc$designs_v/s1423.v:1113$135'.
+  created $adff cell `$procdff$1154' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G88' using process `\s1423_bench.$proc$designs_v/s1423.v:1108$133'.
+  created $adff cell `$procdff$1155' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G87' using process `\s1423_bench.$proc$designs_v/s1423.v:1103$131'.
+  created $adff cell `$procdff$1156' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G86' using process `\s1423_bench.$proc$designs_v/s1423.v:1098$129'.
+  created $adff cell `$procdff$1157' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G85' using process `\s1423_bench.$proc$designs_v/s1423.v:1093$127'.
+  created $adff cell `$procdff$1158' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G84' using process `\s1423_bench.$proc$designs_v/s1423.v:1088$125'.
+  created $adff cell `$procdff$1159' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G83' using process `\s1423_bench.$proc$designs_v/s1423.v:1083$123'.
+  created $adff cell `$procdff$1160' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G82' using process `\s1423_bench.$proc$designs_v/s1423.v:1078$121'.
+  created $adff cell `$procdff$1161' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G81' using process `\s1423_bench.$proc$designs_v/s1423.v:1073$119'.
+  created $adff cell `$procdff$1162' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G80' using process `\s1423_bench.$proc$designs_v/s1423.v:1068$117'.
+  created $adff cell `$procdff$1163' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G79' using process `\s1423_bench.$proc$designs_v/s1423.v:1063$115'.
+  created $adff cell `$procdff$1164' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G78' using process `\s1423_bench.$proc$designs_v/s1423.v:1058$113'.
+  created $adff cell `$procdff$1165' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G77' using process `\s1423_bench.$proc$designs_v/s1423.v:1053$111'.
+  created $adff cell `$procdff$1166' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G76' using process `\s1423_bench.$proc$designs_v/s1423.v:1048$109'.
+  created $adff cell `$procdff$1167' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G75' using process `\s1423_bench.$proc$designs_v/s1423.v:1043$107'.
+  created $adff cell `$procdff$1168' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G74' using process `\s1423_bench.$proc$designs_v/s1423.v:1038$105'.
+  created $adff cell `$procdff$1169' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G73' using process `\s1423_bench.$proc$designs_v/s1423.v:1033$103'.
+  created $adff cell `$procdff$1170' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G72' using process `\s1423_bench.$proc$designs_v/s1423.v:1028$101'.
+  created $adff cell `$procdff$1171' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G71' using process `\s1423_bench.$proc$designs_v/s1423.v:1023$99'.
+  created $adff cell `$procdff$1172' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G70' using process `\s1423_bench.$proc$designs_v/s1423.v:1018$97'.
+  created $adff cell `$procdff$1173' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G69' using process `\s1423_bench.$proc$designs_v/s1423.v:1013$95'.
+  created $adff cell `$procdff$1174' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G68' using process `\s1423_bench.$proc$designs_v/s1423.v:1008$93'.
+  created $adff cell `$procdff$1175' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G67' using process `\s1423_bench.$proc$designs_v/s1423.v:1003$91'.
+  created $adff cell `$procdff$1176' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G66' using process `\s1423_bench.$proc$designs_v/s1423.v:998$89'.
+  created $adff cell `$procdff$1177' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G65' using process `\s1423_bench.$proc$designs_v/s1423.v:993$87'.
+  created $adff cell `$procdff$1178' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G64' using process `\s1423_bench.$proc$designs_v/s1423.v:988$85'.
+  created $adff cell `$procdff$1179' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G63' using process `\s1423_bench.$proc$designs_v/s1423.v:983$83'.
+  created $adff cell `$procdff$1180' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G62' using process `\s1423_bench.$proc$designs_v/s1423.v:978$81'.
+  created $adff cell `$procdff$1181' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G61' using process `\s1423_bench.$proc$designs_v/s1423.v:973$79'.
+  created $adff cell `$procdff$1182' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G60' using process `\s1423_bench.$proc$designs_v/s1423.v:968$77'.
+  created $adff cell `$procdff$1183' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G59' using process `\s1423_bench.$proc$designs_v/s1423.v:963$75'.
+  created $adff cell `$procdff$1184' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G58' using process `\s1423_bench.$proc$designs_v/s1423.v:958$73'.
+  created $adff cell `$procdff$1185' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G57' using process `\s1423_bench.$proc$designs_v/s1423.v:953$71'.
+  created $adff cell `$procdff$1186' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G56' using process `\s1423_bench.$proc$designs_v/s1423.v:948$69'.
+  created $adff cell `$procdff$1187' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G55' using process `\s1423_bench.$proc$designs_v/s1423.v:943$67'.
+  created $adff cell `$procdff$1188' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G54' using process `\s1423_bench.$proc$designs_v/s1423.v:938$65'.
+  created $adff cell `$procdff$1189' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G53' using process `\s1423_bench.$proc$designs_v/s1423.v:933$63'.
+  created $adff cell `$procdff$1190' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G52' using process `\s1423_bench.$proc$designs_v/s1423.v:928$61'.
+  created $adff cell `$procdff$1191' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G51' using process `\s1423_bench.$proc$designs_v/s1423.v:923$59'.
+  created $adff cell `$procdff$1192' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G50' using process `\s1423_bench.$proc$designs_v/s1423.v:918$57'.
+  created $adff cell `$procdff$1193' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G49' using process `\s1423_bench.$proc$designs_v/s1423.v:913$55'.
+  created $adff cell `$procdff$1194' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G48' using process `\s1423_bench.$proc$designs_v/s1423.v:908$53'.
+  created $adff cell `$procdff$1195' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G47' using process `\s1423_bench.$proc$designs_v/s1423.v:903$51'.
+  created $adff cell `$procdff$1196' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G46' using process `\s1423_bench.$proc$designs_v/s1423.v:898$49'.
+  created $adff cell `$procdff$1197' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G45' using process `\s1423_bench.$proc$designs_v/s1423.v:893$47'.
+  created $adff cell `$procdff$1198' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G44' using process `\s1423_bench.$proc$designs_v/s1423.v:888$45'.
+  created $adff cell `$procdff$1199' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G43' using process `\s1423_bench.$proc$designs_v/s1423.v:883$43'.
+  created $adff cell `$procdff$1200' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G42' using process `\s1423_bench.$proc$designs_v/s1423.v:878$41'.
+  created $adff cell `$procdff$1201' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G41' using process `\s1423_bench.$proc$designs_v/s1423.v:873$39'.
+  created $adff cell `$procdff$1202' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G40' using process `\s1423_bench.$proc$designs_v/s1423.v:868$37'.
+  created $adff cell `$procdff$1203' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G39' using process `\s1423_bench.$proc$designs_v/s1423.v:863$35'.
+  created $adff cell `$procdff$1204' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G38' using process `\s1423_bench.$proc$designs_v/s1423.v:858$33'.
+  created $adff cell `$procdff$1205' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G37' using process `\s1423_bench.$proc$designs_v/s1423.v:853$31'.
+  created $adff cell `$procdff$1206' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G36' using process `\s1423_bench.$proc$designs_v/s1423.v:848$29'.
+  created $adff cell `$procdff$1207' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G35' using process `\s1423_bench.$proc$designs_v/s1423.v:843$27'.
+  created $adff cell `$procdff$1208' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G34' using process `\s1423_bench.$proc$designs_v/s1423.v:838$25'.
+  created $adff cell `$procdff$1209' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G33' using process `\s1423_bench.$proc$designs_v/s1423.v:833$23'.
+  created $adff cell `$procdff$1210' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G32' using process `\s1423_bench.$proc$designs_v/s1423.v:828$21'.
+  created $adff cell `$procdff$1211' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G31' using process `\s1423_bench.$proc$designs_v/s1423.v:823$19'.
+  created $adff cell `$procdff$1212' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G30' using process `\s1423_bench.$proc$designs_v/s1423.v:818$17'.
+  created $adff cell `$procdff$1213' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G29' using process `\s1423_bench.$proc$designs_v/s1423.v:813$15'.
+  created $adff cell `$procdff$1214' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G28' using process `\s1423_bench.$proc$designs_v/s1423.v:808$13'.
+  created $adff cell `$procdff$1215' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G27' using process `\s1423_bench.$proc$designs_v/s1423.v:803$11'.
+  created $adff cell `$procdff$1216' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G26' using process `\s1423_bench.$proc$designs_v/s1423.v:798$9'.
+  created $adff cell `$procdff$1217' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G25' using process `\s1423_bench.$proc$designs_v/s1423.v:793$7'.
+  created $adff cell `$procdff$1218' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G24' using process `\s1423_bench.$proc$designs_v/s1423.v:788$5'.
+  created $adff cell `$procdff$1219' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G23' using process `\s1423_bench.$proc$designs_v/s1423.v:783$3'.
+  created $adff cell `$procdff$1220' with positive edge clock and positive level reset.
+Creating register for signal `\s1423_bench.\G22' using process `\s1423_bench.$proc$designs_v/s1423.v:778$1'.
+  created $adff cell `$procdff$1221' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1143$147'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1138$145'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1133$143'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1128$141'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1123$139'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1118$137'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1113$135'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1108$133'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1103$131'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1098$129'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1093$127'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1088$125'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1083$123'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1078$121'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1073$119'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1068$117'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1063$115'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1058$113'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1053$111'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1048$109'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1043$107'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1038$105'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1033$103'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1028$101'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1023$99'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1018$97'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1013$95'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1008$93'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:1003$91'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:998$89'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:993$87'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:988$85'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:983$83'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:978$81'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:973$79'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:968$77'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:963$75'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:958$73'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:953$71'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:948$69'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:943$67'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:938$65'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:933$63'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:928$61'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:923$59'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:918$57'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:913$55'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:908$53'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:903$51'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:898$49'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:893$47'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:888$45'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:883$43'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:878$41'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:873$39'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:868$37'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:863$35'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:858$33'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:853$31'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:848$29'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:843$27'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:838$25'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:833$23'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:828$21'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:823$19'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:818$17'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:813$15'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:808$13'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:803$11'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:798$9'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:793$7'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:788$5'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:783$3'.
+Removing empty process `s1423_bench.$proc$designs_v/s1423.v:778$1'.
+Cleaned up 0 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+<suppressed ~164 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+<suppressed ~432 debug messages>
+Removed a total of 144 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1423_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1423_bench.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+Removed 15 unused cells and 906 unused wires.
+<suppressed ~31 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1423_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1423_bench.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+5.16. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1423_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1423_bench.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1423_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1423_bench.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~897 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1423_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1423_bench.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1423_bench'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1423_bench..
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1423_bench.
+
+11.9. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: 6bcb58c62a, CPU: user 0.23s system 0.01s, MEM: 17.88 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 32% 10x opt_expr (0 sec), 14% 3x read_verilog (0 sec), ...

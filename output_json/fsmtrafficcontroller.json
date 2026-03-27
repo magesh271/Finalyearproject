@@ -1,0 +1,424 @@
+{
+  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "modules": {
+    "fsm_traffic_controller": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "designs_v/fsmtrafficcontroller.v:3.1-28.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "light": {
+          "direction": "output",
+          "bits": [ 4, 5 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:266:slice$129": {
+          "hide_name": 1,
+          "type": "$_SDFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:11.5-14.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 6 ],
+            "E": [ 7 ],
+            "Q": [ 8 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$130": {
+          "hide_name": 1,
+          "type": "$_SDFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:11.5-14.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 9 ],
+            "E": [ 7 ],
+            "Q": [ 10 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$131": {
+          "hide_name": 1,
+          "type": "$_DFF_P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:25.5-27.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 8 ],
+            "Q": [ 4 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$132": {
+          "hide_name": 1,
+          "type": "$_DFF_P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:25.5-27.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 10 ],
+            "Q": [ 5 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$153": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$155": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$102": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 11 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$106": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 14 ],
+            "B": [ 15 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$108": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 17 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$123": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 10 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:167:logic_reduce$127": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 10 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$104": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$125": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$128": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$147": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 17 ],
+            "S": [ 7 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$148": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 15 ],
+            "S": [ 7 ],
+            "Y": [ 9 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$opt_dff.cc:194:make_patterns_logic$16": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$154": {
+          "hide_name": 1,
+          "bits": [ 11 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$156": {
+          "hide_name": 1,
+          "bits": [ 12 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$105": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:158:logic_reduce$126": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$120": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$99": {
+          "hide_name": 1,
+          "bits": [ 13 ],
+          "attributes": {
+          }
+        },
+        "$procmux$5.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", 15, 17, "0" ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$5.S": {
+          "hide_name": 1,
+          "bits": [ 14, 15, 17 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/fsmtrafficcontroller.v:0.0-0.0|designs_v/fsmtrafficcontroller.v:18.9-22.16|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:4.17-4.20"
+          }
+        },
+        "light": {
+          "hide_name": 0,
+          "bits": [ 4, 5 ],
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:6.23-6.28"
+          }
+        },
+        "next": {
+          "hide_name": 0,
+          "bits": [ 6, 9 ],
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:9.22-9.26"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:5.17-5.20"
+          }
+        },
+        "state": {
+          "hide_name": 0,
+          "bits": [ 8, 10 ],
+          "attributes": {
+            "src": "designs_v/fsmtrafficcontroller.v:9.15-9.20"
+          }
+        }
+      }
+    }
+  }
+}

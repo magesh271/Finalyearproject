@@ -1,0 +1,1899 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/b15.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/b15.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/b15.v
+Parsing SystemVerilog input from `designs_v/b15.v' to AST representation.
+Generating RTLIL representation for module `\b15'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: b15                 
+Automatically selected b15 as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \b15
+
+2.3. Analyzing design hierarchy..
+Top module:  \b15
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $proc$designs_v/b15.v:5399$850 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5399$850 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5389$849 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5389$849 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5379$848 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5379$848 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5369$847 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5369$847 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5359$846 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5359$846 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5331$845 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5331$845 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5321$844 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5321$844 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5311$843 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5311$843 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5301$842 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5301$842 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5291$841 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5291$841 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5263$840 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5263$840 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5253$839 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5253$839 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5243$838 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5243$838 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5233$837 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5233$837 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5223$836 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5223$836 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5195$835 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5195$835 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5185$834 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5185$834 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5175$833 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5175$833 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5165$832 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5165$832 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5155$831 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5155$831 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5127$830 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5127$830 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5117$829 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5117$829 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5107$828 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5107$828 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5097$827 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5097$827 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5087$826 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5087$826 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5059$825 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5059$825 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5049$824 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5049$824 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5039$823 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5039$823 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5029$822 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5029$822 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:5019$821 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:5019$821 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4991$820 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4991$820 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4981$819 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4981$819 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4971$818 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4971$818 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4961$817 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4961$817 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4951$816 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4951$816 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4923$815 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4923$815 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4913$814 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4913$814 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4903$813 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4903$813 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4893$812 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4893$812 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4883$811 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4883$811 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4855$810 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4855$810 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4845$809 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4845$809 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4835$808 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4835$808 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4825$807 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4825$807 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4815$806 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4815$806 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4787$805 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4787$805 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4777$804 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4777$804 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4767$803 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4767$803 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4757$802 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4757$802 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4747$801 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4747$801 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4719$800 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4719$800 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4709$799 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4709$799 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4699$798 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4699$798 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4689$797 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4689$797 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4679$796 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4679$796 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4651$795 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4651$795 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4641$794 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4641$794 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4631$793 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4631$793 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4621$792 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4621$792 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4611$791 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4611$791 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4583$790 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4583$790 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4573$789 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4573$789 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4563$788 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4563$788 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4553$787 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4553$787 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4543$786 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4543$786 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4515$785 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4515$785 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4505$784 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4505$784 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4495$783 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4495$783 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4485$782 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4485$782 in module b15.
+Removed 1 dead cases from process $proc$designs_v/b15.v:4475$781 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:4475$781 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3697$492 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3691$491 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3685$490 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3679$489 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3673$488 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3667$487 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3661$486 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3655$485 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3649$484 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3643$483 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3637$482 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3631$481 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3625$480 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3619$479 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3613$478 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3607$477 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3601$476 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3595$475 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3587$474 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3575$472 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3552$466 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3529$460 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3510$455 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3504$454 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3498$453 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3492$452 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3486$451 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3480$450 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3474$449 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3468$448 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3462$447 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3456$446 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3441$445 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3426$444 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3411$443 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3396$442 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3381$441 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3366$440 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3351$439 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3336$438 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3321$437 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3306$436 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3291$435 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3276$434 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3261$433 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3246$432 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3231$431 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3216$430 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3201$429 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3186$428 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3051$390 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3028$389 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:3005$388 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2982$387 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2959$386 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2936$385 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2913$384 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2890$383 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2867$382 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2844$381 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2821$380 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2798$379 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2775$378 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2752$377 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2729$376 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:2706$375 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1855$93 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1842$92 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1829$91 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1816$90 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1803$89 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1790$88 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1777$87 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1764$86 in module b15.
+Marked 1 switch rules as full_case in process $proc$designs_v/b15.v:1751$85 in module b15.
+Removed a total of 70 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 28 redundant assignments.
+Promoted 137 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\b15.$proc$designs_v/b15.v:0$908'.
+  Set init value: \p1_state2 = 4'1001
+Found init rule in `\b15.$proc$designs_v/b15.v:0$907'.
+  Set init value: \p1_uword = 15'111111111111111
+Found init rule in `\b15.$proc$designs_v/b15.v:0$906'.
+  Set init value: \p1_lword = 16'1111111111111111
+Found init rule in `\b15.$proc$designs_v/b15.v:0$905'.
+  Set init value: \p1_flush = 1'0
+Found init rule in `\b15.$proc$designs_v/b15.v:0$904'.
+  Set init value: \p1_more = 1'0
+Found init rule in `\b15.$proc$designs_v/b15.v:0$903'.
+  Set init value: \p1_phyaddrpointer = 32'10000000000000000000000000000000
+Found init rule in `\b15.$proc$designs_v/b15.v:0$902'.
+  Set init value: \p1_instaddrpointer = 32'10000000000000000000000000000000
+Found init rule in `\b15.$proc$designs_v/b15.v:0$901'.
+  Set init value: \p1_instqueuewr_addr = 5'11111
+Found init rule in `\b15.$proc$designs_v/b15.v:0$900'.
+  Set init value: \p1_instqueuerd_addr = 5'11111
+Found init rule in `\b15.$proc$designs_v/b15.v:0$899'.
+  Set init value: \p1_instqueue = 128'11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3697$492'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3691$491'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3685$490'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3679$489'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3673$488'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3667$487'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3661$486'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3655$485'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3649$484'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3643$483'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3637$482'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3631$481'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3625$480'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3619$479'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3613$478'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3607$477'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3601$476'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3595$475'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3510$455'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3504$454'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3498$453'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3492$452'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3486$451'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3480$450'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3474$449'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3468$448'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3462$447'.
+Found async reset \RESET in `\b15.$proc$designs_v/b15.v:3456$446'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~117 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$908'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$907'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$906'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$905'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$904'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$903'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$902'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$901'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$900'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:0$899'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5399$850'.
+     1/1: $1\n2045_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5389$849'.
+     1/1: $1\n2043_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5379$848'.
+     1/1: $1\n2041_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5369$847'.
+     1/1: $1\n2039_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5359$846'.
+     1/1: $1\n2037_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5331$845'.
+     1/1: $1\n2019_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5321$844'.
+     1/1: $1\n2017_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5311$843'.
+     1/1: $1\n2015_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5301$842'.
+     1/1: $1\n2013_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5291$841'.
+     1/1: $1\n2011_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5263$840'.
+     1/1: $1\n1993_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5253$839'.
+     1/1: $1\n1991_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5243$838'.
+     1/1: $1\n1989_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5233$837'.
+     1/1: $1\n1987_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5223$836'.
+     1/1: $1\n1985_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5195$835'.
+     1/1: $1\n1967_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5185$834'.
+     1/1: $1\n1965_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5175$833'.
+     1/1: $1\n1963_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5165$832'.
+     1/1: $1\n1961_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5155$831'.
+     1/1: $1\n1959_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5127$830'.
+     1/1: $1\n1941_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5117$829'.
+     1/1: $1\n1939_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5107$828'.
+     1/1: $1\n1937_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5097$827'.
+     1/1: $1\n1935_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5087$826'.
+     1/1: $1\n1933_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5059$825'.
+     1/1: $1\n1915_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5049$824'.
+     1/1: $1\n1913_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5039$823'.
+     1/1: $1\n1911_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5029$822'.
+     1/1: $1\n1909_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:5019$821'.
+     1/1: $1\n1907_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4991$820'.
+     1/1: $1\n1889_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4981$819'.
+     1/1: $1\n1887_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4971$818'.
+     1/1: $1\n1885_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4961$817'.
+     1/1: $1\n1883_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4951$816'.
+     1/1: $1\n1881_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4923$815'.
+     1/1: $1\n1863_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4913$814'.
+     1/1: $1\n1861_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4903$813'.
+     1/1: $1\n1859_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4893$812'.
+     1/1: $1\n1857_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4883$811'.
+     1/1: $1\n1855_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4855$810'.
+     1/1: $1\n1837_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4845$809'.
+     1/1: $1\n1835_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4835$808'.
+     1/1: $1\n1833_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4825$807'.
+     1/1: $1\n1831_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4815$806'.
+     1/1: $1\n1829_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4787$805'.
+     1/1: $1\n1811_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4777$804'.
+     1/1: $1\n1809_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4767$803'.
+     1/1: $1\n1807_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4757$802'.
+     1/1: $1\n1805_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4747$801'.
+     1/1: $1\n1803_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4719$800'.
+     1/1: $1\n1785_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4709$799'.
+     1/1: $1\n1783_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4699$798'.
+     1/1: $1\n1781_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4689$797'.
+     1/1: $1\n1779_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4679$796'.
+     1/1: $1\n1777_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4651$795'.
+     1/1: $1\n1759_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4641$794'.
+     1/1: $1\n1757_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4631$793'.
+     1/1: $1\n1755_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4621$792'.
+     1/1: $1\n1753_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4611$791'.
+     1/1: $1\n1751_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4583$790'.
+     1/1: $1\n1733_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4573$789'.
+     1/1: $1\n1731_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4563$788'.
+     1/1: $1\n1729_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4553$787'.
+     1/1: $1\n1727_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4543$786'.
+     1/1: $1\n1725_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4515$785'.
+     1/1: $1\n1707_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4505$784'.
+     1/1: $1\n1705_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4495$783'.
+     1/1: $1\n1703_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4485$782'.
+     1/1: $1\n1701_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:4475$781'.
+     1/1: $1\n1699_o[7:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3697$492'.
+     1/1: $0\n1267_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3691$491'.
+     1/1: $0\n1266_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3685$490'.
+     1/1: $0\n1265_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3679$489'.
+     1/1: $0\n1264_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3673$488'.
+     1/1: $0\n1263_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3667$487'.
+     1/1: $0\n1262_q[29:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3661$486'.
+     1/1: $0\n1261_q[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3655$485'.
+     1/1: $0\n1260_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3649$484'.
+     1/1: $0\n1259_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3643$483'.
+     1/1: $0\n1258_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3637$482'.
+     1/1: $0\n1257_q[2:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3631$481'.
+     1/1: $0\n1256_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3625$480'.
+     1/1: $0\n1255_q[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3619$479'.
+     1/1: $0\n1254_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3613$478'.
+     1/1: $0\n1253_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3607$477'.
+     1/1: $0\n1252_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3601$476'.
+     1/1: $0\n1250_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3595$475'.
+     1/1: $0\n1249_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3587$474'.
+     1/1: $1\n1240_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3575$472'.
+     1/1: $1\n1235_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3552$466'.
+     1/1: $1\n1212_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3529$460'.
+     1/1: $1\n1189_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3510$455'.
+     1/1: $0\n1171_q[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3504$454'.
+     1/1: $0\n1169_q[14:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3498$453'.
+     1/1: $0\n1168_q[15:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3492$452'.
+     1/1: $0\n1167_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3486$451'.
+     1/1: $0\n1166_q[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3480$450'.
+     1/1: $0\n1164_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3474$449'.
+     1/1: $0\n1163_q[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3468$448'.
+     1/1: $0\n1162_q[4:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3462$447'.
+     1/1: $0\n1161_q[4:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3456$446'.
+     1/1: $0\n1160_q[127:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3441$445'.
+     1/1: $1\n1098_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3426$444'.
+     1/1: $1\n1091_o[14:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3411$443'.
+     1/1: $1\n1089_o[15:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3396$442'.
+     1/1: $1\n1087_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3381$441'.
+     1/1: $1\n1085_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3366$440'.
+     1/1: $1\n1081_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3351$439'.
+     1/1: $1\n1079_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3336$438'.
+     1/1: $1\n1077_o[4:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3321$437'.
+     1/1: $1\n1075_o[4:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3306$436'.
+     1/1: $1\n1073_o[127:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3291$435'.
+     1/1: $1\n1071_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3276$434'.
+     1/1: $1\n1068_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3261$433'.
+     1/1: $1\n1066_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3246$432'.
+     1/1: $1\n1064_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3231$431'.
+     1/1: $1\n1061_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3216$430'.
+     1/1: $1\n1057_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3201$429'.
+     1/1: $1\n1053_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3186$428'.
+     1/1: $1\n1046_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3051$390'.
+     1/1: $1\n949_o[3:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3028$389'.
+     1/1: $1\n947_o[14:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:3005$388'.
+     1/1: $1\n946_o[15:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2982$387'.
+     1/1: $1\n945_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2959$386'.
+     1/1: $1\n931_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2936$385'.
+     1/1: $1\n917_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2913$384'.
+     1/1: $1\n916_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2890$383'.
+     1/1: $1\n915_o[4:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2867$382'.
+     1/1: $1\n914_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2844$381'.
+     1/1: $1\n913_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2821$380'.
+     1/1: $1\n912_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2798$379'.
+     1/1: $1\n911_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2775$378'.
+     1/1: $1\n910_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2752$377'.
+     1/1: $1\n909_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2729$376'.
+     1/1: $1\n908_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:2706$375'.
+     1/1: $1\n907_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1913$103'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1908$102'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1903$101'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1898$100'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1893$99'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1888$98'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1883$97'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1878$96'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1873$95'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1868$94'.
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1855$93'.
+     1/1: $1\n173_o[2:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1842$92'.
+     1/1: $1\n169_o[31:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1829$91'.
+     1/1: $1\n166_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1816$90'.
+     1/1: $1\n160_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1803$89'.
+     1/1: $1\n153_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1790$88'.
+     1/1: $1\n151_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1777$87'.
+     1/1: $1\n148_o[0:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1764$86'.
+     1/1: $1\n146_o[29:0]
+Creating decoders for process `\b15.$proc$designs_v/b15.v:1751$85'.
+     1/1: $1\n144_o[3:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\b15.\n2045_o' from process `\b15.$proc$designs_v/b15.v:5399$850'.
+No latch inferred for signal `\b15.\n2043_o' from process `\b15.$proc$designs_v/b15.v:5389$849'.
+No latch inferred for signal `\b15.\n2041_o' from process `\b15.$proc$designs_v/b15.v:5379$848'.
+No latch inferred for signal `\b15.\n2039_o' from process `\b15.$proc$designs_v/b15.v:5369$847'.
+No latch inferred for signal `\b15.\n2037_o' from process `\b15.$proc$designs_v/b15.v:5359$846'.
+No latch inferred for signal `\b15.\n2019_o' from process `\b15.$proc$designs_v/b15.v:5331$845'.
+No latch inferred for signal `\b15.\n2017_o' from process `\b15.$proc$designs_v/b15.v:5321$844'.
+No latch inferred for signal `\b15.\n2015_o' from process `\b15.$proc$designs_v/b15.v:5311$843'.
+No latch inferred for signal `\b15.\n2013_o' from process `\b15.$proc$designs_v/b15.v:5301$842'.
+No latch inferred for signal `\b15.\n2011_o' from process `\b15.$proc$designs_v/b15.v:5291$841'.
+No latch inferred for signal `\b15.\n1993_o' from process `\b15.$proc$designs_v/b15.v:5263$840'.
+No latch inferred for signal `\b15.\n1991_o' from process `\b15.$proc$designs_v/b15.v:5253$839'.
+No latch inferred for signal `\b15.\n1989_o' from process `\b15.$proc$designs_v/b15.v:5243$838'.
+No latch inferred for signal `\b15.\n1987_o' from process `\b15.$proc$designs_v/b15.v:5233$837'.
+No latch inferred for signal `\b15.\n1985_o' from process `\b15.$proc$designs_v/b15.v:5223$836'.
+No latch inferred for signal `\b15.\n1967_o' from process `\b15.$proc$designs_v/b15.v:5195$835'.
+No latch inferred for signal `\b15.\n1965_o' from process `\b15.$proc$designs_v/b15.v:5185$834'.
+No latch inferred for signal `\b15.\n1963_o' from process `\b15.$proc$designs_v/b15.v:5175$833'.
+No latch inferred for signal `\b15.\n1961_o' from process `\b15.$proc$designs_v/b15.v:5165$832'.
+No latch inferred for signal `\b15.\n1959_o' from process `\b15.$proc$designs_v/b15.v:5155$831'.
+No latch inferred for signal `\b15.\n1941_o' from process `\b15.$proc$designs_v/b15.v:5127$830'.
+No latch inferred for signal `\b15.\n1939_o' from process `\b15.$proc$designs_v/b15.v:5117$829'.
+No latch inferred for signal `\b15.\n1937_o' from process `\b15.$proc$designs_v/b15.v:5107$828'.
+No latch inferred for signal `\b15.\n1935_o' from process `\b15.$proc$designs_v/b15.v:5097$827'.
+No latch inferred for signal `\b15.\n1933_o' from process `\b15.$proc$designs_v/b15.v:5087$826'.
+No latch inferred for signal `\b15.\n1915_o' from process `\b15.$proc$designs_v/b15.v:5059$825'.
+No latch inferred for signal `\b15.\n1913_o' from process `\b15.$proc$designs_v/b15.v:5049$824'.
+No latch inferred for signal `\b15.\n1911_o' from process `\b15.$proc$designs_v/b15.v:5039$823'.
+No latch inferred for signal `\b15.\n1909_o' from process `\b15.$proc$designs_v/b15.v:5029$822'.
+No latch inferred for signal `\b15.\n1907_o' from process `\b15.$proc$designs_v/b15.v:5019$821'.
+No latch inferred for signal `\b15.\n1889_o' from process `\b15.$proc$designs_v/b15.v:4991$820'.
+No latch inferred for signal `\b15.\n1887_o' from process `\b15.$proc$designs_v/b15.v:4981$819'.
+No latch inferred for signal `\b15.\n1885_o' from process `\b15.$proc$designs_v/b15.v:4971$818'.
+No latch inferred for signal `\b15.\n1883_o' from process `\b15.$proc$designs_v/b15.v:4961$817'.
+No latch inferred for signal `\b15.\n1881_o' from process `\b15.$proc$designs_v/b15.v:4951$816'.
+No latch inferred for signal `\b15.\n1863_o' from process `\b15.$proc$designs_v/b15.v:4923$815'.
+No latch inferred for signal `\b15.\n1861_o' from process `\b15.$proc$designs_v/b15.v:4913$814'.
+No latch inferred for signal `\b15.\n1859_o' from process `\b15.$proc$designs_v/b15.v:4903$813'.
+No latch inferred for signal `\b15.\n1857_o' from process `\b15.$proc$designs_v/b15.v:4893$812'.
+No latch inferred for signal `\b15.\n1855_o' from process `\b15.$proc$designs_v/b15.v:4883$811'.
+No latch inferred for signal `\b15.\n1837_o' from process `\b15.$proc$designs_v/b15.v:4855$810'.
+No latch inferred for signal `\b15.\n1835_o' from process `\b15.$proc$designs_v/b15.v:4845$809'.
+No latch inferred for signal `\b15.\n1833_o' from process `\b15.$proc$designs_v/b15.v:4835$808'.
+No latch inferred for signal `\b15.\n1831_o' from process `\b15.$proc$designs_v/b15.v:4825$807'.
+No latch inferred for signal `\b15.\n1829_o' from process `\b15.$proc$designs_v/b15.v:4815$806'.
+No latch inferred for signal `\b15.\n1811_o' from process `\b15.$proc$designs_v/b15.v:4787$805'.
+No latch inferred for signal `\b15.\n1809_o' from process `\b15.$proc$designs_v/b15.v:4777$804'.
+No latch inferred for signal `\b15.\n1807_o' from process `\b15.$proc$designs_v/b15.v:4767$803'.
+No latch inferred for signal `\b15.\n1805_o' from process `\b15.$proc$designs_v/b15.v:4757$802'.
+No latch inferred for signal `\b15.\n1803_o' from process `\b15.$proc$designs_v/b15.v:4747$801'.
+No latch inferred for signal `\b15.\n1785_o' from process `\b15.$proc$designs_v/b15.v:4719$800'.
+No latch inferred for signal `\b15.\n1783_o' from process `\b15.$proc$designs_v/b15.v:4709$799'.
+No latch inferred for signal `\b15.\n1781_o' from process `\b15.$proc$designs_v/b15.v:4699$798'.
+No latch inferred for signal `\b15.\n1779_o' from process `\b15.$proc$designs_v/b15.v:4689$797'.
+No latch inferred for signal `\b15.\n1777_o' from process `\b15.$proc$designs_v/b15.v:4679$796'.
+No latch inferred for signal `\b15.\n1759_o' from process `\b15.$proc$designs_v/b15.v:4651$795'.
+No latch inferred for signal `\b15.\n1757_o' from process `\b15.$proc$designs_v/b15.v:4641$794'.
+No latch inferred for signal `\b15.\n1755_o' from process `\b15.$proc$designs_v/b15.v:4631$793'.
+No latch inferred for signal `\b15.\n1753_o' from process `\b15.$proc$designs_v/b15.v:4621$792'.
+No latch inferred for signal `\b15.\n1751_o' from process `\b15.$proc$designs_v/b15.v:4611$791'.
+No latch inferred for signal `\b15.\n1733_o' from process `\b15.$proc$designs_v/b15.v:4583$790'.
+No latch inferred for signal `\b15.\n1731_o' from process `\b15.$proc$designs_v/b15.v:4573$789'.
+No latch inferred for signal `\b15.\n1729_o' from process `\b15.$proc$designs_v/b15.v:4563$788'.
+No latch inferred for signal `\b15.\n1727_o' from process `\b15.$proc$designs_v/b15.v:4553$787'.
+No latch inferred for signal `\b15.\n1725_o' from process `\b15.$proc$designs_v/b15.v:4543$786'.
+No latch inferred for signal `\b15.\n1707_o' from process `\b15.$proc$designs_v/b15.v:4515$785'.
+No latch inferred for signal `\b15.\n1705_o' from process `\b15.$proc$designs_v/b15.v:4505$784'.
+No latch inferred for signal `\b15.\n1703_o' from process `\b15.$proc$designs_v/b15.v:4495$783'.
+No latch inferred for signal `\b15.\n1701_o' from process `\b15.$proc$designs_v/b15.v:4485$782'.
+No latch inferred for signal `\b15.\n1699_o' from process `\b15.$proc$designs_v/b15.v:4475$781'.
+No latch inferred for signal `\b15.\n1240_o' from process `\b15.$proc$designs_v/b15.v:3587$474'.
+No latch inferred for signal `\b15.\n1235_o' from process `\b15.$proc$designs_v/b15.v:3575$472'.
+No latch inferred for signal `\b15.\n1212_o' from process `\b15.$proc$designs_v/b15.v:3552$466'.
+No latch inferred for signal `\b15.\n1189_o' from process `\b15.$proc$designs_v/b15.v:3529$460'.
+No latch inferred for signal `\b15.\n1098_o' from process `\b15.$proc$designs_v/b15.v:3441$445'.
+No latch inferred for signal `\b15.\n1091_o' from process `\b15.$proc$designs_v/b15.v:3426$444'.
+No latch inferred for signal `\b15.\n1089_o' from process `\b15.$proc$designs_v/b15.v:3411$443'.
+No latch inferred for signal `\b15.\n1087_o' from process `\b15.$proc$designs_v/b15.v:3396$442'.
+No latch inferred for signal `\b15.\n1085_o' from process `\b15.$proc$designs_v/b15.v:3381$441'.
+No latch inferred for signal `\b15.\n1081_o' from process `\b15.$proc$designs_v/b15.v:3366$440'.
+No latch inferred for signal `\b15.\n1079_o' from process `\b15.$proc$designs_v/b15.v:3351$439'.
+No latch inferred for signal `\b15.\n1077_o' from process `\b15.$proc$designs_v/b15.v:3336$438'.
+No latch inferred for signal `\b15.\n1075_o' from process `\b15.$proc$designs_v/b15.v:3321$437'.
+No latch inferred for signal `\b15.\n1073_o' from process `\b15.$proc$designs_v/b15.v:3306$436'.
+No latch inferred for signal `\b15.\n1071_o' from process `\b15.$proc$designs_v/b15.v:3291$435'.
+No latch inferred for signal `\b15.\n1068_o' from process `\b15.$proc$designs_v/b15.v:3276$434'.
+No latch inferred for signal `\b15.\n1066_o' from process `\b15.$proc$designs_v/b15.v:3261$433'.
+No latch inferred for signal `\b15.\n1064_o' from process `\b15.$proc$designs_v/b15.v:3246$432'.
+No latch inferred for signal `\b15.\n1061_o' from process `\b15.$proc$designs_v/b15.v:3231$431'.
+No latch inferred for signal `\b15.\n1057_o' from process `\b15.$proc$designs_v/b15.v:3216$430'.
+No latch inferred for signal `\b15.\n1053_o' from process `\b15.$proc$designs_v/b15.v:3201$429'.
+No latch inferred for signal `\b15.\n1046_o' from process `\b15.$proc$designs_v/b15.v:3186$428'.
+No latch inferred for signal `\b15.\n949_o' from process `\b15.$proc$designs_v/b15.v:3051$390'.
+No latch inferred for signal `\b15.\n947_o' from process `\b15.$proc$designs_v/b15.v:3028$389'.
+No latch inferred for signal `\b15.\n946_o' from process `\b15.$proc$designs_v/b15.v:3005$388'.
+No latch inferred for signal `\b15.\n945_o' from process `\b15.$proc$designs_v/b15.v:2982$387'.
+No latch inferred for signal `\b15.\n931_o' from process `\b15.$proc$designs_v/b15.v:2959$386'.
+No latch inferred for signal `\b15.\n917_o' from process `\b15.$proc$designs_v/b15.v:2936$385'.
+No latch inferred for signal `\b15.\n916_o' from process `\b15.$proc$designs_v/b15.v:2913$384'.
+No latch inferred for signal `\b15.\n915_o' from process `\b15.$proc$designs_v/b15.v:2890$383'.
+No latch inferred for signal `\b15.\n914_o' from process `\b15.$proc$designs_v/b15.v:2867$382'.
+No latch inferred for signal `\b15.\n913_o' from process `\b15.$proc$designs_v/b15.v:2844$381'.
+No latch inferred for signal `\b15.\n912_o' from process `\b15.$proc$designs_v/b15.v:2821$380'.
+No latch inferred for signal `\b15.\n911_o' from process `\b15.$proc$designs_v/b15.v:2798$379'.
+No latch inferred for signal `\b15.\n910_o' from process `\b15.$proc$designs_v/b15.v:2775$378'.
+No latch inferred for signal `\b15.\n909_o' from process `\b15.$proc$designs_v/b15.v:2752$377'.
+No latch inferred for signal `\b15.\n908_o' from process `\b15.$proc$designs_v/b15.v:2729$376'.
+No latch inferred for signal `\b15.\n907_o' from process `\b15.$proc$designs_v/b15.v:2706$375'.
+No latch inferred for signal `\b15.\p1_state2' from process `\b15.$proc$designs_v/b15.v:1913$103'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_state2 [0]` in process `\b15.$proc$designs_v/b15.v:1913$103`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_state2 [1]` in process `\b15.$proc$designs_v/b15.v:1913$103`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_state2 [2]` in process `\b15.$proc$designs_v/b15.v:1913$103`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_state2 [3]` in process `\b15.$proc$designs_v/b15.v:1913$103`.
+No latch inferred for signal `\b15.\p1_uword' from process `\b15.$proc$designs_v/b15.v:1908$102'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [0]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [1]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [2]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [3]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [4]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [5]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [6]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [7]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [8]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [9]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [10]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [11]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [12]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [13]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_uword [14]` in process `\b15.$proc$designs_v/b15.v:1908$102`.
+No latch inferred for signal `\b15.\p1_lword' from process `\b15.$proc$designs_v/b15.v:1903$101'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [0]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [1]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [2]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [3]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [4]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [5]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [6]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [7]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [8]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [9]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [10]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [11]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [12]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [13]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [14]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_lword [15]` in process `\b15.$proc$designs_v/b15.v:1903$101`.
+No latch inferred for signal `\b15.\p1_flush' from process `\b15.$proc$designs_v/b15.v:1898$100'.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_flush` in process `\b15.$proc$designs_v/b15.v:1898$100`.
+No latch inferred for signal `\b15.\p1_more' from process `\b15.$proc$designs_v/b15.v:1893$99'.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_more` in process `\b15.$proc$designs_v/b15.v:1893$99`.
+No latch inferred for signal `\b15.\p1_phyaddrpointer' from process `\b15.$proc$designs_v/b15.v:1888$98'.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [0]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [1]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [2]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [3]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [4]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [5]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [6]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [7]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [8]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [9]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [10]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [11]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [12]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [13]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [14]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [15]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [16]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [17]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [18]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [19]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [20]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [21]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [22]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [23]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [24]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [25]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [26]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [27]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [28]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [29]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_phyaddrpointer [30]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_phyaddrpointer [31]` in process `\b15.$proc$designs_v/b15.v:1888$98`.
+No latch inferred for signal `\b15.\p1_instaddrpointer' from process `\b15.$proc$designs_v/b15.v:1883$97'.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [0]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [1]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [2]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [3]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [4]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [5]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [6]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [7]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [8]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [9]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [10]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [11]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [12]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [13]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [14]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [15]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [16]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [17]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [18]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [19]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [20]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [21]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [22]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [23]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [24]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [25]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [26]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [27]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [28]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [29]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'0 for non-memory siginal `\b15.\p1_instaddrpointer [30]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instaddrpointer [31]` in process `\b15.$proc$designs_v/b15.v:1883$97`.
+No latch inferred for signal `\b15.\p1_instqueuewr_addr' from process `\b15.$proc$designs_v/b15.v:1878$96'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuewr_addr [0]` in process `\b15.$proc$designs_v/b15.v:1878$96`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuewr_addr [1]` in process `\b15.$proc$designs_v/b15.v:1878$96`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuewr_addr [2]` in process `\b15.$proc$designs_v/b15.v:1878$96`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuewr_addr [3]` in process `\b15.$proc$designs_v/b15.v:1878$96`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuewr_addr [4]` in process `\b15.$proc$designs_v/b15.v:1878$96`.
+No latch inferred for signal `\b15.\p1_instqueuerd_addr' from process `\b15.$proc$designs_v/b15.v:1873$95'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuerd_addr [0]` in process `\b15.$proc$designs_v/b15.v:1873$95`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuerd_addr [1]` in process `\b15.$proc$designs_v/b15.v:1873$95`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuerd_addr [2]` in process `\b15.$proc$designs_v/b15.v:1873$95`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuerd_addr [3]` in process `\b15.$proc$designs_v/b15.v:1873$95`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueuerd_addr [4]` in process `\b15.$proc$designs_v/b15.v:1873$95`.
+No latch inferred for signal `\b15.\p1_instqueue' from process `\b15.$proc$designs_v/b15.v:1868$94'.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [0]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [1]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [2]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [3]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [4]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [5]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [6]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [7]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [8]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [9]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [10]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [11]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [12]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [13]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [14]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [15]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [16]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [17]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [18]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [19]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [20]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [21]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [22]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [23]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [24]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [25]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [26]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [27]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [28]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [29]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [30]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [31]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [32]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [33]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [34]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [35]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [36]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [37]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [38]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [39]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [40]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [41]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [42]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [43]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [44]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [45]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [46]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [47]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [48]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [49]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [50]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [51]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [52]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [53]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [54]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [55]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [56]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [57]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [58]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [59]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [60]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [61]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [62]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [63]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [64]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [65]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [66]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [67]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [68]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [69]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [70]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [71]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [72]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [73]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [74]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [75]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [76]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [77]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [78]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [79]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [80]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [81]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [82]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [83]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [84]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [85]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [86]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [87]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [88]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [89]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [90]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [91]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [92]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [93]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [94]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [95]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [96]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [97]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [98]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [99]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [100]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [101]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [102]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [103]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [104]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [105]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [106]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [107]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [108]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [109]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [110]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [111]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [112]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [113]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [114]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [115]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [116]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [117]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [118]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [119]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [120]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [121]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [122]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [123]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [124]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [125]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [126]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+Removing init bit 1'1 for non-memory siginal `\b15.\p1_instqueue [127]` in process `\b15.$proc$designs_v/b15.v:1868$94`.
+No latch inferred for signal `\b15.\n173_o' from process `\b15.$proc$designs_v/b15.v:1855$93'.
+No latch inferred for signal `\b15.\n169_o' from process `\b15.$proc$designs_v/b15.v:1842$92'.
+No latch inferred for signal `\b15.\n166_o' from process `\b15.$proc$designs_v/b15.v:1829$91'.
+No latch inferred for signal `\b15.\n160_o' from process `\b15.$proc$designs_v/b15.v:1816$90'.
+No latch inferred for signal `\b15.\n153_o' from process `\b15.$proc$designs_v/b15.v:1803$89'.
+No latch inferred for signal `\b15.\n151_o' from process `\b15.$proc$designs_v/b15.v:1790$88'.
+No latch inferred for signal `\b15.\n148_o' from process `\b15.$proc$designs_v/b15.v:1777$87'.
+No latch inferred for signal `\b15.\n146_o' from process `\b15.$proc$designs_v/b15.v:1764$86'.
+No latch inferred for signal `\b15.\n144_o' from process `\b15.$proc$designs_v/b15.v:1751$85'.
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\b15.\n1267_q' using process `\b15.$proc$designs_v/b15.v:3697$492'.
+  created $adff cell `$procdff$1798' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1266_q' using process `\b15.$proc$designs_v/b15.v:3691$491'.
+  created $adff cell `$procdff$1799' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1265_q' using process `\b15.$proc$designs_v/b15.v:3685$490'.
+  created $adff cell `$procdff$1800' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1264_q' using process `\b15.$proc$designs_v/b15.v:3679$489'.
+  created $adff cell `$procdff$1801' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1263_q' using process `\b15.$proc$designs_v/b15.v:3673$488'.
+  created $adff cell `$procdff$1802' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1262_q' using process `\b15.$proc$designs_v/b15.v:3667$487'.
+  created $adff cell `$procdff$1803' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1261_q' using process `\b15.$proc$designs_v/b15.v:3661$486'.
+  created $adff cell `$procdff$1804' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1260_q' using process `\b15.$proc$designs_v/b15.v:3655$485'.
+  created $adff cell `$procdff$1805' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1259_q' using process `\b15.$proc$designs_v/b15.v:3649$484'.
+  created $adff cell `$procdff$1806' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1258_q' using process `\b15.$proc$designs_v/b15.v:3643$483'.
+  created $adff cell `$procdff$1807' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1257_q' using process `\b15.$proc$designs_v/b15.v:3637$482'.
+  created $adff cell `$procdff$1808' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1256_q' using process `\b15.$proc$designs_v/b15.v:3631$481'.
+  created $adff cell `$procdff$1809' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1255_q' using process `\b15.$proc$designs_v/b15.v:3625$480'.
+  created $adff cell `$procdff$1810' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1254_q' using process `\b15.$proc$designs_v/b15.v:3619$479'.
+  created $adff cell `$procdff$1811' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1253_q' using process `\b15.$proc$designs_v/b15.v:3613$478'.
+  created $adff cell `$procdff$1812' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1252_q' using process `\b15.$proc$designs_v/b15.v:3607$477'.
+  created $adff cell `$procdff$1813' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1250_q' using process `\b15.$proc$designs_v/b15.v:3601$476'.
+  created $adff cell `$procdff$1814' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1249_q' using process `\b15.$proc$designs_v/b15.v:3595$475'.
+  created $adff cell `$procdff$1815' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1171_q' using process `\b15.$proc$designs_v/b15.v:3510$455'.
+  created $adff cell `$procdff$1816' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1169_q' using process `\b15.$proc$designs_v/b15.v:3504$454'.
+  created $adff cell `$procdff$1817' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1168_q' using process `\b15.$proc$designs_v/b15.v:3498$453'.
+  created $adff cell `$procdff$1818' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1167_q' using process `\b15.$proc$designs_v/b15.v:3492$452'.
+  created $adff cell `$procdff$1819' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1166_q' using process `\b15.$proc$designs_v/b15.v:3486$451'.
+  created $adff cell `$procdff$1820' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1164_q' using process `\b15.$proc$designs_v/b15.v:3480$450'.
+  created $adff cell `$procdff$1821' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1163_q' using process `\b15.$proc$designs_v/b15.v:3474$449'.
+  created $adff cell `$procdff$1822' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1162_q' using process `\b15.$proc$designs_v/b15.v:3468$448'.
+  created $adff cell `$procdff$1823' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1161_q' using process `\b15.$proc$designs_v/b15.v:3462$447'.
+  created $adff cell `$procdff$1824' with positive edge clock and positive level reset.
+Creating register for signal `\b15.\n1160_q' using process `\b15.$proc$designs_v/b15.v:3456$446'.
+  created $adff cell `$procdff$1825' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `b15.$proc$designs_v/b15.v:0$908'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$907'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$906'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$905'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$904'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$903'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$902'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$901'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$900'.
+Removing empty process `b15.$proc$designs_v/b15.v:0$899'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5399$850'.
+Removing empty process `b15.$proc$designs_v/b15.v:5399$850'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5389$849'.
+Removing empty process `b15.$proc$designs_v/b15.v:5389$849'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5379$848'.
+Removing empty process `b15.$proc$designs_v/b15.v:5379$848'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5369$847'.
+Removing empty process `b15.$proc$designs_v/b15.v:5369$847'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5359$846'.
+Removing empty process `b15.$proc$designs_v/b15.v:5359$846'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5331$845'.
+Removing empty process `b15.$proc$designs_v/b15.v:5331$845'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5321$844'.
+Removing empty process `b15.$proc$designs_v/b15.v:5321$844'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5311$843'.
+Removing empty process `b15.$proc$designs_v/b15.v:5311$843'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5301$842'.
+Removing empty process `b15.$proc$designs_v/b15.v:5301$842'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5291$841'.
+Removing empty process `b15.$proc$designs_v/b15.v:5291$841'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5263$840'.
+Removing empty process `b15.$proc$designs_v/b15.v:5263$840'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5253$839'.
+Removing empty process `b15.$proc$designs_v/b15.v:5253$839'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5243$838'.
+Removing empty process `b15.$proc$designs_v/b15.v:5243$838'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5233$837'.
+Removing empty process `b15.$proc$designs_v/b15.v:5233$837'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5223$836'.
+Removing empty process `b15.$proc$designs_v/b15.v:5223$836'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5195$835'.
+Removing empty process `b15.$proc$designs_v/b15.v:5195$835'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5185$834'.
+Removing empty process `b15.$proc$designs_v/b15.v:5185$834'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5175$833'.
+Removing empty process `b15.$proc$designs_v/b15.v:5175$833'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5165$832'.
+Removing empty process `b15.$proc$designs_v/b15.v:5165$832'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5155$831'.
+Removing empty process `b15.$proc$designs_v/b15.v:5155$831'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5127$830'.
+Removing empty process `b15.$proc$designs_v/b15.v:5127$830'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5117$829'.
+Removing empty process `b15.$proc$designs_v/b15.v:5117$829'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5107$828'.
+Removing empty process `b15.$proc$designs_v/b15.v:5107$828'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5097$827'.
+Removing empty process `b15.$proc$designs_v/b15.v:5097$827'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5087$826'.
+Removing empty process `b15.$proc$designs_v/b15.v:5087$826'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5059$825'.
+Removing empty process `b15.$proc$designs_v/b15.v:5059$825'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5049$824'.
+Removing empty process `b15.$proc$designs_v/b15.v:5049$824'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5039$823'.
+Removing empty process `b15.$proc$designs_v/b15.v:5039$823'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5029$822'.
+Removing empty process `b15.$proc$designs_v/b15.v:5029$822'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:5019$821'.
+Removing empty process `b15.$proc$designs_v/b15.v:5019$821'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4991$820'.
+Removing empty process `b15.$proc$designs_v/b15.v:4991$820'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4981$819'.
+Removing empty process `b15.$proc$designs_v/b15.v:4981$819'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4971$818'.
+Removing empty process `b15.$proc$designs_v/b15.v:4971$818'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4961$817'.
+Removing empty process `b15.$proc$designs_v/b15.v:4961$817'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4951$816'.
+Removing empty process `b15.$proc$designs_v/b15.v:4951$816'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4923$815'.
+Removing empty process `b15.$proc$designs_v/b15.v:4923$815'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4913$814'.
+Removing empty process `b15.$proc$designs_v/b15.v:4913$814'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4903$813'.
+Removing empty process `b15.$proc$designs_v/b15.v:4903$813'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4893$812'.
+Removing empty process `b15.$proc$designs_v/b15.v:4893$812'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4883$811'.
+Removing empty process `b15.$proc$designs_v/b15.v:4883$811'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4855$810'.
+Removing empty process `b15.$proc$designs_v/b15.v:4855$810'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4845$809'.
+Removing empty process `b15.$proc$designs_v/b15.v:4845$809'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4835$808'.
+Removing empty process `b15.$proc$designs_v/b15.v:4835$808'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4825$807'.
+Removing empty process `b15.$proc$designs_v/b15.v:4825$807'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4815$806'.
+Removing empty process `b15.$proc$designs_v/b15.v:4815$806'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4787$805'.
+Removing empty process `b15.$proc$designs_v/b15.v:4787$805'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4777$804'.
+Removing empty process `b15.$proc$designs_v/b15.v:4777$804'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4767$803'.
+Removing empty process `b15.$proc$designs_v/b15.v:4767$803'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4757$802'.
+Removing empty process `b15.$proc$designs_v/b15.v:4757$802'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4747$801'.
+Removing empty process `b15.$proc$designs_v/b15.v:4747$801'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4719$800'.
+Removing empty process `b15.$proc$designs_v/b15.v:4719$800'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4709$799'.
+Removing empty process `b15.$proc$designs_v/b15.v:4709$799'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4699$798'.
+Removing empty process `b15.$proc$designs_v/b15.v:4699$798'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4689$797'.
+Removing empty process `b15.$proc$designs_v/b15.v:4689$797'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4679$796'.
+Removing empty process `b15.$proc$designs_v/b15.v:4679$796'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4651$795'.
+Removing empty process `b15.$proc$designs_v/b15.v:4651$795'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4641$794'.
+Removing empty process `b15.$proc$designs_v/b15.v:4641$794'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4631$793'.
+Removing empty process `b15.$proc$designs_v/b15.v:4631$793'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4621$792'.
+Removing empty process `b15.$proc$designs_v/b15.v:4621$792'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4611$791'.
+Removing empty process `b15.$proc$designs_v/b15.v:4611$791'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4583$790'.
+Removing empty process `b15.$proc$designs_v/b15.v:4583$790'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4573$789'.
+Removing empty process `b15.$proc$designs_v/b15.v:4573$789'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4563$788'.
+Removing empty process `b15.$proc$designs_v/b15.v:4563$788'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4553$787'.
+Removing empty process `b15.$proc$designs_v/b15.v:4553$787'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4543$786'.
+Removing empty process `b15.$proc$designs_v/b15.v:4543$786'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4515$785'.
+Removing empty process `b15.$proc$designs_v/b15.v:4515$785'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4505$784'.
+Removing empty process `b15.$proc$designs_v/b15.v:4505$784'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4495$783'.
+Removing empty process `b15.$proc$designs_v/b15.v:4495$783'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4485$782'.
+Removing empty process `b15.$proc$designs_v/b15.v:4485$782'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:4475$781'.
+Removing empty process `b15.$proc$designs_v/b15.v:4475$781'.
+Removing empty process `b15.$proc$designs_v/b15.v:3697$492'.
+Removing empty process `b15.$proc$designs_v/b15.v:3691$491'.
+Removing empty process `b15.$proc$designs_v/b15.v:3685$490'.
+Removing empty process `b15.$proc$designs_v/b15.v:3679$489'.
+Removing empty process `b15.$proc$designs_v/b15.v:3673$488'.
+Removing empty process `b15.$proc$designs_v/b15.v:3667$487'.
+Removing empty process `b15.$proc$designs_v/b15.v:3661$486'.
+Removing empty process `b15.$proc$designs_v/b15.v:3655$485'.
+Removing empty process `b15.$proc$designs_v/b15.v:3649$484'.
+Removing empty process `b15.$proc$designs_v/b15.v:3643$483'.
+Removing empty process `b15.$proc$designs_v/b15.v:3637$482'.
+Removing empty process `b15.$proc$designs_v/b15.v:3631$481'.
+Removing empty process `b15.$proc$designs_v/b15.v:3625$480'.
+Removing empty process `b15.$proc$designs_v/b15.v:3619$479'.
+Removing empty process `b15.$proc$designs_v/b15.v:3613$478'.
+Removing empty process `b15.$proc$designs_v/b15.v:3607$477'.
+Removing empty process `b15.$proc$designs_v/b15.v:3601$476'.
+Removing empty process `b15.$proc$designs_v/b15.v:3595$475'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3587$474'.
+Removing empty process `b15.$proc$designs_v/b15.v:3587$474'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3575$472'.
+Removing empty process `b15.$proc$designs_v/b15.v:3575$472'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3552$466'.
+Removing empty process `b15.$proc$designs_v/b15.v:3552$466'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3529$460'.
+Removing empty process `b15.$proc$designs_v/b15.v:3529$460'.
+Removing empty process `b15.$proc$designs_v/b15.v:3510$455'.
+Removing empty process `b15.$proc$designs_v/b15.v:3504$454'.
+Removing empty process `b15.$proc$designs_v/b15.v:3498$453'.
+Removing empty process `b15.$proc$designs_v/b15.v:3492$452'.
+Removing empty process `b15.$proc$designs_v/b15.v:3486$451'.
+Removing empty process `b15.$proc$designs_v/b15.v:3480$450'.
+Removing empty process `b15.$proc$designs_v/b15.v:3474$449'.
+Removing empty process `b15.$proc$designs_v/b15.v:3468$448'.
+Removing empty process `b15.$proc$designs_v/b15.v:3462$447'.
+Removing empty process `b15.$proc$designs_v/b15.v:3456$446'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3441$445'.
+Removing empty process `b15.$proc$designs_v/b15.v:3441$445'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3426$444'.
+Removing empty process `b15.$proc$designs_v/b15.v:3426$444'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3411$443'.
+Removing empty process `b15.$proc$designs_v/b15.v:3411$443'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3396$442'.
+Removing empty process `b15.$proc$designs_v/b15.v:3396$442'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3381$441'.
+Removing empty process `b15.$proc$designs_v/b15.v:3381$441'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3366$440'.
+Removing empty process `b15.$proc$designs_v/b15.v:3366$440'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3351$439'.
+Removing empty process `b15.$proc$designs_v/b15.v:3351$439'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3336$438'.
+Removing empty process `b15.$proc$designs_v/b15.v:3336$438'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3321$437'.
+Removing empty process `b15.$proc$designs_v/b15.v:3321$437'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3306$436'.
+Removing empty process `b15.$proc$designs_v/b15.v:3306$436'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3291$435'.
+Removing empty process `b15.$proc$designs_v/b15.v:3291$435'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3276$434'.
+Removing empty process `b15.$proc$designs_v/b15.v:3276$434'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3261$433'.
+Removing empty process `b15.$proc$designs_v/b15.v:3261$433'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3246$432'.
+Removing empty process `b15.$proc$designs_v/b15.v:3246$432'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3231$431'.
+Removing empty process `b15.$proc$designs_v/b15.v:3231$431'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3216$430'.
+Removing empty process `b15.$proc$designs_v/b15.v:3216$430'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3201$429'.
+Removing empty process `b15.$proc$designs_v/b15.v:3201$429'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3186$428'.
+Removing empty process `b15.$proc$designs_v/b15.v:3186$428'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3051$390'.
+Removing empty process `b15.$proc$designs_v/b15.v:3051$390'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3028$389'.
+Removing empty process `b15.$proc$designs_v/b15.v:3028$389'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:3005$388'.
+Removing empty process `b15.$proc$designs_v/b15.v:3005$388'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2982$387'.
+Removing empty process `b15.$proc$designs_v/b15.v:2982$387'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2959$386'.
+Removing empty process `b15.$proc$designs_v/b15.v:2959$386'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2936$385'.
+Removing empty process `b15.$proc$designs_v/b15.v:2936$385'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2913$384'.
+Removing empty process `b15.$proc$designs_v/b15.v:2913$384'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2890$383'.
+Removing empty process `b15.$proc$designs_v/b15.v:2890$383'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2867$382'.
+Removing empty process `b15.$proc$designs_v/b15.v:2867$382'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2844$381'.
+Removing empty process `b15.$proc$designs_v/b15.v:2844$381'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2821$380'.
+Removing empty process `b15.$proc$designs_v/b15.v:2821$380'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2798$379'.
+Removing empty process `b15.$proc$designs_v/b15.v:2798$379'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2775$378'.
+Removing empty process `b15.$proc$designs_v/b15.v:2775$378'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2752$377'.
+Removing empty process `b15.$proc$designs_v/b15.v:2752$377'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2729$376'.
+Removing empty process `b15.$proc$designs_v/b15.v:2729$376'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:2706$375'.
+Removing empty process `b15.$proc$designs_v/b15.v:2706$375'.
+Removing empty process `b15.$proc$designs_v/b15.v:1913$103'.
+Removing empty process `b15.$proc$designs_v/b15.v:1908$102'.
+Removing empty process `b15.$proc$designs_v/b15.v:1903$101'.
+Removing empty process `b15.$proc$designs_v/b15.v:1898$100'.
+Removing empty process `b15.$proc$designs_v/b15.v:1893$99'.
+Removing empty process `b15.$proc$designs_v/b15.v:1888$98'.
+Removing empty process `b15.$proc$designs_v/b15.v:1883$97'.
+Removing empty process `b15.$proc$designs_v/b15.v:1878$96'.
+Removing empty process `b15.$proc$designs_v/b15.v:1873$95'.
+Removing empty process `b15.$proc$designs_v/b15.v:1868$94'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1855$93'.
+Removing empty process `b15.$proc$designs_v/b15.v:1855$93'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1842$92'.
+Removing empty process `b15.$proc$designs_v/b15.v:1842$92'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1829$91'.
+Removing empty process `b15.$proc$designs_v/b15.v:1829$91'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1816$90'.
+Removing empty process `b15.$proc$designs_v/b15.v:1816$90'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1803$89'.
+Removing empty process `b15.$proc$designs_v/b15.v:1803$89'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1790$88'.
+Removing empty process `b15.$proc$designs_v/b15.v:1790$88'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1777$87'.
+Removing empty process `b15.$proc$designs_v/b15.v:1777$87'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1764$86'.
+Removing empty process `b15.$proc$designs_v/b15.v:1764$86'.
+Found and cleaned up 1 empty switch in `\b15.$proc$designs_v/b15.v:1751$85'.
+Removing empty process `b15.$proc$designs_v/b15.v:1751$85'.
+Cleaned up 117 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+<suppressed ~128 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+<suppressed ~28 debug messages>
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+<suppressed ~2259 debug messages>
+Removed a total of 753 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 1/5 on $pmux $procmux$944.
+    dead port 2/5 on $pmux $procmux$944.
+    dead port 3/5 on $pmux $procmux$944.
+    dead port 4/5 on $pmux $procmux$944.
+    dead port 5/5 on $pmux $procmux$944.
+    dead port 1/5 on $pmux $procmux$939.
+    dead port 2/5 on $pmux $procmux$939.
+    dead port 3/5 on $pmux $procmux$939.
+    dead port 4/5 on $pmux $procmux$939.
+    dead port 5/5 on $pmux $procmux$939.
+    dead port 1/5 on $pmux $procmux$934.
+    dead port 2/5 on $pmux $procmux$934.
+    dead port 3/5 on $pmux $procmux$934.
+    dead port 5/5 on $pmux $procmux$934.
+    dead port 1/5 on $pmux $procmux$954.
+    dead port 2/5 on $pmux $procmux$954.
+    dead port 3/5 on $pmux $procmux$954.
+    dead port 5/5 on $pmux $procmux$954.
+    dead port 1/5 on $pmux $procmux$949.
+    dead port 2/5 on $pmux $procmux$949.
+    dead port 3/5 on $pmux $procmux$949.
+    dead port 4/5 on $pmux $procmux$949.
+    dead port 5/5 on $pmux $procmux$949.
+    dead port 1/2 on $mux $ternary$designs_v/b15.v:2298$217.
+Removed 24 multiplexer ports.
+<suppressed ~65 debug messages>
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+    New ctrl vector for $pmux cell $procmux$1427: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1827 }
+    New ctrl vector for $pmux cell $procmux$1331: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1829 }
+    New ctrl vector for $pmux cell $procmux$1343: { $procmux$1493_CMP $procmux$1492_CMP $procmux$1490_CMP $auto$opt_reduce.cc:134:opt_pmux$1831 $procmux$1488_CMP }
+    New ctrl vector for $pmux cell $procmux$1487: { $procmux$1494_CMP $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1833 }
+    New ctrl vector for $pmux cell $procmux$1367: { $procmux$1496_CMP $procmux$1495_CMP $procmux$1492_CMP $procmux$1490_CMP $auto$opt_reduce.cc:134:opt_pmux$1835 }
+    New ctrl vector for $pmux cell $procmux$1415: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1837 }
+    New ctrl vector for $pmux cell $procmux$1583: { $auto$opt_reduce.cc:134:opt_pmux$1841 $procmux$1707_CMP $procmux$1693_CMP $procmux$1706_CMP $procmux$1691_CMP $procmux$1625_CMP $procmux$1635_CMP $auto$opt_reduce.cc:134:opt_pmux$1839 }
+    New ctrl vector for $pmux cell $procmux$1789: { $auto$opt_reduce.cc:134:opt_pmux$1845 $auto$opt_reduce.cc:134:opt_pmux$1843 }
+    New ctrl vector for $pmux cell $procmux$1403: { $procmux$1497_CMP $procmux$1493_CMP $procmux$1490_CMP $auto$opt_reduce.cc:134:opt_pmux$1847 $procmux$1488_CMP }
+    New ctrl vector for $pmux cell $procmux$1719: { $procmux$1784_CMP $procmux$1783_CMP $auto$opt_reduce.cc:134:opt_pmux$1849 $procmux$1790_CMP }
+    New ctrl vector for $pmux cell $procmux$1319: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1851 }
+    New ctrl vector for $pmux cell $procmux$1475: { $auto$opt_reduce.cc:134:opt_pmux$1857 $procmux$1494_CMP $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1855 $auto$opt_reduce.cc:134:opt_pmux$1853 }
+    New ctrl vector for $pmux cell $procmux$1439: { $procmux$1493_CMP $procmux$1489_CMP $auto$opt_reduce.cc:134:opt_pmux$1859 }
+    New ctrl vector for $pmux cell $procmux$1769: { $procmux$1786_CMP $procmux$1782_CMP $auto$opt_reduce.cc:134:opt_pmux$1861 }
+    New ctrl vector for $pmux cell $procmux$1749: { $auto$opt_reduce.cc:134:opt_pmux$1865 $auto$opt_reduce.cc:134:opt_pmux$1863 }
+    New ctrl vector for $pmux cell $procmux$1391: { $procmux$1496_CMP $procmux$1492_CMP $procmux$1490_CMP $auto$opt_reduce.cc:134:opt_pmux$1867 }
+    New ctrl vector for $pmux cell $procmux$1307: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1869 }
+    New ctrl vector for $pmux cell $procmux$1729: { $auto$opt_reduce.cc:134:opt_pmux$1873 $auto$opt_reduce.cc:134:opt_pmux$1871 $procmux$1790_CMP }
+    New ctrl vector for $pmux cell $procmux$1759: { $procmux$1786_CMP $procmux$1782_CMP $auto$opt_reduce.cc:134:opt_pmux$1875 $procmux$1790_CMP }
+    New ctrl vector for $pmux cell $procmux$1463: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1879 $auto$opt_reduce.cc:134:opt_pmux$1877 }
+    New ctrl vector for $pmux cell $procmux$1355: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1881 $procmux$1488_CMP }
+    New ctrl vector for $pmux cell $procmux$1563: { $auto$opt_reduce.cc:134:opt_pmux$1883 $procmux$1707_CMP $procmux$1693_CMP $procmux$1706_CMP $procmux$1691_CMP $procmux$1625_CMP $procmux$1635_CMP $procmux$1587_CMP $procmux$1586_CMP }
+    New ctrl vector for $pmux cell $procmux$1295: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1885 }
+    New ctrl vector for $pmux cell $procmux$1379: { $procmux$1496_CMP $procmux$1495_CMP $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1887 }
+    New ctrl vector for $pmux cell $procmux$1451: { $procmux$1493_CMP $auto$opt_reduce.cc:134:opt_pmux$1891 $auto$opt_reduce.cc:134:opt_pmux$1889 }
+    New ctrl vector for $pmux cell $procmux$1283: { $procmux$1496_CMP $procmux$1495_CMP $procmux$1494_CMP $procmux$1493_CMP $procmux$1492_CMP $procmux$1491_CMP $procmux$1490_CMP $procmux$1489_CMP $auto$opt_reduce.cc:134:opt_pmux$1893 }
+    New ctrl vector for $pmux cell $procmux$1739: { $auto$opt_reduce.cc:134:opt_pmux$1899 $auto$opt_reduce.cc:134:opt_pmux$1897 $auto$opt_reduce.cc:134:opt_pmux$1895 }
+    New ctrl vector for $pmux cell $procmux$1779: { $procmux$1786_CMP $procmux$1782_CMP $auto$opt_reduce.cc:134:opt_pmux$1901 }
+  Optimizing cells in module \b15.
+Performed a total of 29 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+<suppressed ~339 debug messages>
+Removed a total of 113 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1805 ($adff) from module b15 (D = $procmux$1403_Y, Q = \n1260_q).
+Adding EN signal on $procdff$1816 ($adff) from module b15 (D = $procmux$1283_Y, Q = \n1171_q).
+Adding EN signal on $procdff$1804 ($adff) from module b15 (D = $procmux$1789_Y, Q = \n1261_q).
+Adding EN signal on $procdff$1803 ($adff) from module b15 (D = $procmux$1779_Y, Q = \n1262_q).
+Adding EN signal on $procdff$1802 ($adff) from module b15 (D = $procmux$1769_Y, Q = \n1263_q).
+Adding EN signal on $procdff$1801 ($adff) from module b15 (D = $procmux$1759_Y, Q = \n1264_q).
+Adding EN signal on $procdff$1800 ($adff) from module b15 (D = $procmux$1749_Y, Q = \n1265_q).
+Adding EN signal on $procdff$1799 ($adff) from module b15 (D = $procmux$1739_Y, Q = \n1266_q).
+Adding EN signal on $procdff$1798 ($adff) from module b15 (D = $procmux$1487_Y, Q = \n1267_q).
+Adding EN signal on $procdff$1815 ($adff) from module b15 (D = $procmux$1729_Y, Q = \n1249_q).
+Adding EN signal on $procdff$1814 ($adff) from module b15 (D = $procmux$1475_Y, Q = \n1250_q).
+Adding EN signal on $procdff$1813 ($adff) from module b15 (D = $procmux$1463_Y, Q = \n1252_q).
+Adding EN signal on $procdff$1812 ($adff) from module b15 (D = $procmux$1451_Y, Q = \n1253_q).
+Adding EN signal on $procdff$1811 ($adff) from module b15 (D = $procmux$1439_Y, Q = \n1254_q).
+Adding EN signal on $procdff$1810 ($adff) from module b15 (D = $procmux$1260_Y, Q = \n1255_q).
+Adding EN signal on $procdff$1809 ($adff) from module b15 (D = $procmux$1719_Y, Q = \n1256_q).
+Adding EN signal on $procdff$1808 ($adff) from module b15 (D = $procmux$1709_Y, Q = \n1257_q).
+Adding EN signal on $procdff$1807 ($adff) from module b15 (D = $procmux$1427_Y, Q = \n1258_q).
+Adding EN signal on $procdff$1806 ($adff) from module b15 (D = $procmux$1415_Y, Q = \n1259_q).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [7:0], Q = \n1160_q [7:0]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [15:8], Q = \n1160_q [15:8]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [23:16], Q = \n1160_q [23:16]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [31:24], Q = \n1160_q [31:24]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [39:32], Q = \n1160_q [39:32]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [47:40], Q = \n1160_q [47:40]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [55:48], Q = \n1160_q [55:48]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [63:56], Q = \n1160_q [63:56]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [71:64], Q = \n1160_q [71:64]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [79:72], Q = \n1160_q [79:72]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [87:80], Q = \n1160_q [87:80]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [95:88], Q = \n1160_q [95:88]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [103:96], Q = \n1160_q [103:96]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [111:104], Q = \n1160_q [111:104]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [119:112], Q = \n1160_q [119:112]).
+Adding EN signal on $procdff$1825 ($adff) from module b15 (D = $procmux$1391_Y [127:120], Q = \n1160_q [127:120]).
+Adding EN signal on $procdff$1824 ($adff) from module b15 (D = $procmux$1379_Y, Q = \n1161_q).
+Adding EN signal on $procdff$1823 ($adff) from module b15 (D = $procmux$1367_Y, Q = \n1162_q).
+Adding EN signal on $procdff$1822 ($adff) from module b15 (D = $procmux$1355_Y, Q = \n1163_q).
+Adding EN signal on $procdff$1821 ($adff) from module b15 (D = $procmux$1343_Y, Q = \n1164_q).
+Adding EN signal on $procdff$1820 ($adff) from module b15 (D = $procmux$1331_Y, Q = \n1166_q).
+Adding EN signal on $procdff$1819 ($adff) from module b15 (D = $procmux$1319_Y, Q = \n1167_q).
+Adding EN signal on $procdff$1818 ($adff) from module b15 (D = $procmux$1307_Y, Q = \n1168_q).
+Adding EN signal on $procdff$1817 ($adff) from module b15 (D = $procmux$1295_Y, Q = \n1169_q).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+Removed 7 unused cells and 1714 unused wires.
+<suppressed ~11 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+<suppressed ~56 debug messages>
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~58 debug messages>
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+    New ctrl vector for $pmux cell $procmux$1295: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1307: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1319: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1331: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1343: { $procmux$1289_CMP $procmux$1288_CMP $procmux$1286_CMP $procmux$1284_CMP }
+    New ctrl vector for $pmux cell $procmux$1355: { $procmux$1289_CMP $procmux$1284_CMP }
+    New ctrl vector for $pmux cell $procmux$1367: { $procmux$1292_CMP $procmux$1291_CMP $procmux$1288_CMP $procmux$1286_CMP }
+    New ctrl vector for $pmux cell $procmux$1379: { $procmux$1292_CMP $procmux$1291_CMP $procmux$1289_CMP }
+    New ctrl vector for $pmux cell $procmux$1391: { $procmux$1292_CMP $procmux$1288_CMP $procmux$1286_CMP }
+    New ctrl vector for $pmux cell $procmux$1403: { $procmux$1293_CMP $procmux$1289_CMP $procmux$1286_CMP $procmux$1284_CMP }
+    New ctrl vector for $pmux cell $procmux$1415: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1427: $procmux$1289_CMP
+    New ctrl vector for $pmux cell $procmux$1439: { $procmux$1289_CMP $procmux$1285_CMP }
+    New ctrl vector for $pmux cell $procmux$1451: { $procmux$1289_CMP $auto$opt_reduce.cc:134:opt_pmux$1877 }
+    New ctrl vector for $pmux cell $procmux$1463: { $procmux$1289_CMP $auto$opt_reduce.cc:134:opt_pmux$1877 }
+    New ctrl vector for $pmux cell $procmux$1475: { $procmux$1290_CMP $procmux$1289_CMP $auto$opt_reduce.cc:134:opt_pmux$1855 $auto$opt_reduce.cc:134:opt_pmux$1853 }
+    New ctrl vector for $pmux cell $procmux$1487: { $procmux$1290_CMP $procmux$1289_CMP }
+    New ctrl vector for $pmux cell $procmux$1537: { $procmux$1542_CMP $auto$opt_reduce.cc:134:opt_pmux$2238 $procmux$1520_CMP $procmux$1539_CMP $procmux$1538_CMP }
+    New ctrl vector for $pmux cell $procmux$1547: { $procmux$1542_CMP $auto$opt_reduce.cc:134:opt_pmux$2242 $procmux$1520_CMP $auto$opt_reduce.cc:134:opt_pmux$2240 $procmux$1538_CMP }
+    New ctrl vector for $pmux cell $procmux$1563: { $auto$opt_reduce.cc:134:opt_pmux$1841 $procmux$1542_CMP $auto$opt_reduce.cc:134:opt_pmux$2246 $procmux$1520_CMP $auto$opt_reduce.cc:134:opt_pmux$2244 $procmux$1539_CMP $procmux$1538_CMP }
+    New ctrl vector for $pmux cell $procmux$1583: { $auto$opt_reduce.cc:134:opt_pmux$1841 $procmux$1542_CMP $auto$opt_reduce.cc:134:opt_pmux$2250 $procmux$1520_CMP $auto$opt_reduce.cc:134:opt_pmux$2248 $auto$opt_reduce.cc:134:opt_pmux$1839 }
+    New ctrl vector for $pmux cell $procmux$1611: { $auto$opt_reduce.cc:134:opt_pmux$2252 $procmux$1509_CMP $procmux$1520_CMP }
+    New ctrl vector for $pmux cell $procmux$1648: $auto$opt_reduce.cc:134:opt_pmux$2254
+    New ctrl vector for $pmux cell $procmux$1662: { $auto$opt_reduce.cc:134:opt_pmux$2258 $auto$opt_reduce.cc:134:opt_pmux$2256 }
+    New ctrl vector for $pmux cell $procmux$1676: { $auto$opt_reduce.cc:134:opt_pmux$2262 $auto$opt_reduce.cc:134:opt_pmux$2260 }
+    New ctrl vector for $pmux cell $procmux$1690: { $procmux$1543_CMP $procmux$1509_CMP $auto$opt_reduce.cc:134:opt_pmux$2264 }
+    New ctrl vector for $pmux cell $procmux$1719: { $auto$opt_reduce.cc:134:opt_pmux$2266 $procmux$1710_CMP }
+    New ctrl vector for $pmux cell $procmux$1729: { $auto$opt_reduce.cc:134:opt_pmux$1873 $procmux$1710_CMP }
+    New ctrl vector for $pmux cell $procmux$1739: { $auto$opt_reduce.cc:134:opt_pmux$1845 $auto$opt_reduce.cc:134:opt_pmux$1895 }
+    New ctrl vector for $pmux cell $procmux$1749: $auto$opt_reduce.cc:134:opt_pmux$1845
+    New ctrl vector for $pmux cell $procmux$1759: { $auto$opt_reduce.cc:134:opt_pmux$2268 $procmux$1710_CMP }
+    New ctrl vector for $pmux cell $procmux$1769: $auto$opt_reduce.cc:134:opt_pmux$2270
+    New ctrl vector for $pmux cell $procmux$1779: { $procmux$1716_CMP $procmux$1712_CMP }
+    New ctrl vector for $pmux cell $procmux$1789: $auto$opt_reduce.cc:134:opt_pmux$1845
+  Optimizing cells in module \b15.
+Performed a total of 34 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+<suppressed ~234 debug messages>
+Removed a total of 78 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:266:slice$2185 ($adffe) from module b15 (D = \n1079_o, Q = \n1163_q).
+Adding EN signal on $auto$ff.cc:266:slice$1983 ($adffe) from module b15 (D = \n1064_o, Q = \n1254_q).
+Adding EN signal on $auto$ff.cc:266:slice$1976 ($adffe) from module b15 (D = \n1061_o, Q = \n1253_q).
+Adding EN signal on $auto$ff.cc:266:slice$1969 ($adffe) from module b15 (D = \n1057_o, Q = \n1252_q).
+Adding EN signal on $auto$ff.cc:266:slice$1956 ($adffe) from module b15 (D = \n1053_o, Q = \n1250_q).
+Adding EN signal on $auto$ff.cc:266:slice$1902 ($adffe) from module b15 (D = \n1071_o, Q = \n1260_q).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+Removed 5 unused cells and 75 unused wires.
+<suppressed ~8 debug messages>
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~59 debug messages>
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2306: { $auto$opt_dff.cc:194:make_patterns_logic$1911 $auto$opt_dff.cc:194:make_patterns_logic$1909 $auto$opt_dff.cc:194:make_patterns_logic$1907 $auto$opt_dff.cc:194:make_patterns_logic$1905 $auto$opt_dff.cc:194:make_patterns_logic$1903 $auto$opt_dff.cc:194:make_patterns_logic$2303 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2296: { $auto$opt_dff.cc:194:make_patterns_logic$1911 $auto$opt_dff.cc:194:make_patterns_logic$2291 $auto$opt_dff.cc:194:make_patterns_logic$1970 $auto$opt_dff.cc:194:make_patterns_logic$2293 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2282: { $auto$opt_dff.cc:194:make_patterns_logic$1984 $auto$opt_dff.cc:194:make_patterns_logic$1911 $auto$opt_dff.cc:194:make_patterns_logic$2279 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2277: { $auto$opt_dff.cc:194:make_patterns_logic$2192 $auto$opt_dff.cc:194:make_patterns_logic$2012 $auto$opt_dff.cc:194:make_patterns_logic$2010 $auto$opt_dff.cc:194:make_patterns_logic$2272 $auto$opt_dff.cc:194:make_patterns_logic$2274 $auto$opt_dff.cc:194:make_patterns_logic$2188 $auto$opt_dff.cc:194:make_patterns_logic$2186 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2289: { $auto$opt_dff.cc:194:make_patterns_logic$1911 $auto$opt_dff.cc:194:make_patterns_logic$2284 $auto$opt_dff.cc:194:make_patterns_logic$2286 $auto$opt_dff.cc:194:make_patterns_logic$1970 }
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$2301: { $auto$opt_dff.cc:194:make_patterns_logic$1916 $auto$opt_dff.cc:194:make_patterns_logic$1911 $auto$opt_dff.cc:194:make_patterns_logic$1907 $auto$opt_dff.cc:194:make_patterns_logic$1963 $auto$opt_dff.cc:194:make_patterns_logic$1961 $auto$opt_dff.cc:194:make_patterns_logic$2298 }
+    New ctrl vector for $pmux cell $procmux$1537: { $auto$opt_reduce.cc:134:opt_pmux$2238 $auto$opt_reduce.cc:134:opt_pmux$2308 $procmux$1539_CMP $procmux$1538_CMP }
+    New ctrl vector for $pmux cell $procmux$1547: { $auto$opt_reduce.cc:134:opt_pmux$2238 $auto$opt_reduce.cc:134:opt_pmux$2310 $auto$opt_reduce.cc:134:opt_pmux$2240 $procmux$1538_CMP }
+    New ctrl vector for $pmux cell $procmux$1563: { $auto$opt_reduce.cc:134:opt_pmux$1841 $auto$opt_reduce.cc:134:opt_pmux$2238 $auto$opt_reduce.cc:134:opt_pmux$2312 $auto$opt_reduce.cc:134:opt_pmux$2244 $procmux$1539_CMP $procmux$1538_CMP }
+  Optimizing cells in module \b15.
+Performed a total of 9 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+5.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+Removed 5 unused cells and 10 unused wires.
+<suppressed ~6 debug messages>
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+5.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~61 debug messages>
+
+5.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+Performed a total of 0 changes.
+
+5.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+5.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+5.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+5.30. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~61 debug messages>
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~61 debug messages>
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$neg:A_SIGNED=0:A_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $reduce_or.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$ee721315a7b0169d82611b9aea01747035b97792\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using template $paramod$20d3ee62d72123142eb855d7ddafd835e31ba009\_90_pmux for cells of type $pmux.
+Using template $paramod$c2e415ef15bc3ccd2723772353a6b450d3d76206\_90_pmux for cells of type $pmux.
+Using template $paramod$4d45682f6d5f8751d24fc75184ef72226da353f7\_90_pmux for cells of type $pmux.
+Using template $paramod$8fabc56b80a569262acfc42757a02ca0b8e91278\_90_pmux for cells of type $pmux.
+Using template $paramod$b098bc6f249c0ac91c4d6e19d54b23c285914115\_90_pmux for cells of type $pmux.
+Using template $paramod$c96def1cdcef2eee3c62e5dfb7ba2dd09c9f74dd\_90_pmux for cells of type $pmux.
+Using template $paramod$24fb226dd75c9d3f6955ec2ad61d794776778cf6\_90_pmux for cells of type $pmux.
+Using template $paramod$8e2cd9e836d46c40867c8d0d57053a4e1c3bcdbc\_90_pmux for cells of type $pmux.
+Using template $paramod$fedb90247e1daaa8b0af86a595f377181f141d27\_90_pmux for cells of type $pmux.
+Using template $paramod$e95b69d3115bf069a0763f3951e78119084acbbc\_90_pmux for cells of type $pmux.
+Using template $paramod$54d740639e1393b22262823179ff783ea9f17a35\_90_pmux for cells of type $pmux.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using template $paramod$b3b6ac92d800c6f07aa48f510f923d86a674e5a7\_90_pmux for cells of type $pmux.
+Using template $paramod$21a993a8c398891107be36c3a76332f0d1652884\_90_pmux for cells of type $pmux.
+Using template $paramod$0d149ffe75563ef6fcc1a3dddc59d00af28651a7\_90_pmux for cells of type $pmux.
+Using template $paramod$e1315d5acb461a412426e33a80ee551cb676987f\_90_pmux for cells of type $pmux.
+Using template $paramod$d78e566c506c66d93c09551323305e40fb9dc1b2\_90_pmux for cells of type $pmux.
+Using template $paramod$c6baa65225090ac0a120feab1b920965244aa496\_90_alu for cells of type $alu.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using template $paramod$2653f68ddb8eab7b1907b4a20767b72a824a7a36\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~9488 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+<suppressed ~12665 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+<suppressed ~8157 debug messages>
+Removed a total of 2719 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+Removed 544 unused cells and 10185 unused wires.
+<suppressed ~550 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+<suppressed ~4 debug messages>
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b15..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b15.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b15'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b15..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b15.
+
+11.16. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: f48ac02c6a, CPU: user 2.72s system 0.06s, MEM: 118.01 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 38% 15x opt_expr (1 sec), 14% 1x techmap (0 sec), ...

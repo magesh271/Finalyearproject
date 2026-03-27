@@ -1,0 +1,456 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/s1238.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/s1238.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/s1238.v
+Parsing SystemVerilog input from `designs_v/s1238.v' to AST representation.
+Generating RTLIL representation for module `\s1238_bench'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: s1238_bench         
+Automatically selected s1238_bench as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \s1238_bench
+
+2.3. Analyzing design hierarchy..
+Top module:  \s1238_bench
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:662$35 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:657$33 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:652$31 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:647$29 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:642$27 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:637$25 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:632$23 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:627$21 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:622$19 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:617$17 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:612$15 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:607$13 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:602$11 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:597$9 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:592$7 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:587$5 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:582$3 in module s1238_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s1238.v:577$1 in module s1238_bench.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 18 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:662$35'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:657$33'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:652$31'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:647$29'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:642$27'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:637$25'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:632$23'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:627$21'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:622$19'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:617$17'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:612$15'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:607$13'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:602$11'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:597$9'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:592$7'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:587$5'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:582$3'.
+Found async reset \blif_reset_net in `\s1238_bench.$proc$designs_v/s1238.v:577$1'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:662$35'.
+     1/1: $0\G46[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:657$33'.
+     1/1: $0\G45[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:652$31'.
+     1/1: $0\G44[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:647$29'.
+     1/1: $0\G43[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:642$27'.
+     1/1: $0\G42[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:637$25'.
+     1/1: $0\G41[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:632$23'.
+     1/1: $0\G40[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:627$21'.
+     1/1: $0\G39[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:622$19'.
+     1/1: $0\G38[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:617$17'.
+     1/1: $0\G37[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:612$15'.
+     1/1: $0\G36[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:607$13'.
+     1/1: $0\G35[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:602$11'.
+     1/1: $0\G34[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:597$9'.
+     1/1: $0\G33[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:592$7'.
+     1/1: $0\G32[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:587$5'.
+     1/1: $0\G31[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:582$3'.
+     1/1: $0\G30[0:0]
+Creating decoders for process `\s1238_bench.$proc$designs_v/s1238.v:577$1'.
+     1/1: $0\G29[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\s1238_bench.\G46' using process `\s1238_bench.$proc$designs_v/s1238.v:662$35'.
+  created $adff cell `$procdff$1055' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G45' using process `\s1238_bench.$proc$designs_v/s1238.v:657$33'.
+  created $adff cell `$procdff$1056' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G44' using process `\s1238_bench.$proc$designs_v/s1238.v:652$31'.
+  created $adff cell `$procdff$1057' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G43' using process `\s1238_bench.$proc$designs_v/s1238.v:647$29'.
+  created $adff cell `$procdff$1058' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G42' using process `\s1238_bench.$proc$designs_v/s1238.v:642$27'.
+  created $adff cell `$procdff$1059' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G41' using process `\s1238_bench.$proc$designs_v/s1238.v:637$25'.
+  created $adff cell `$procdff$1060' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G40' using process `\s1238_bench.$proc$designs_v/s1238.v:632$23'.
+  created $adff cell `$procdff$1061' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G39' using process `\s1238_bench.$proc$designs_v/s1238.v:627$21'.
+  created $adff cell `$procdff$1062' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G38' using process `\s1238_bench.$proc$designs_v/s1238.v:622$19'.
+  created $adff cell `$procdff$1063' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G37' using process `\s1238_bench.$proc$designs_v/s1238.v:617$17'.
+  created $adff cell `$procdff$1064' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G36' using process `\s1238_bench.$proc$designs_v/s1238.v:612$15'.
+  created $adff cell `$procdff$1065' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G35' using process `\s1238_bench.$proc$designs_v/s1238.v:607$13'.
+  created $adff cell `$procdff$1066' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G34' using process `\s1238_bench.$proc$designs_v/s1238.v:602$11'.
+  created $adff cell `$procdff$1067' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G33' using process `\s1238_bench.$proc$designs_v/s1238.v:597$9'.
+  created $adff cell `$procdff$1068' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G32' using process `\s1238_bench.$proc$designs_v/s1238.v:592$7'.
+  created $adff cell `$procdff$1069' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G31' using process `\s1238_bench.$proc$designs_v/s1238.v:587$5'.
+  created $adff cell `$procdff$1070' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G30' using process `\s1238_bench.$proc$designs_v/s1238.v:582$3'.
+  created $adff cell `$procdff$1071' with positive edge clock and positive level reset.
+Creating register for signal `\s1238_bench.\G29' using process `\s1238_bench.$proc$designs_v/s1238.v:577$1'.
+  created $adff cell `$procdff$1072' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:662$35'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:657$33'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:652$31'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:647$29'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:642$27'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:637$25'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:632$23'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:627$21'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:622$19'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:617$17'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:612$15'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:607$13'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:602$11'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:597$9'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:592$7'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:587$5'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:582$3'.
+Removing empty process `s1238_bench.$proc$designs_v/s1238.v:577$1'.
+Cleaned up 0 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+<suppressed ~120 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+<suppressed ~477 debug messages>
+Removed a total of 159 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1238_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1238_bench.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+Removed 11 unused cells and 811 unused wires.
+<suppressed ~24 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1238_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1238_bench.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+5.16. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1238_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1238_bench.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1238_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1238_bench.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~837 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s1238_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s1238_bench.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s1238_bench'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s1238_bench..
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s1238_bench.
+
+11.9. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: 7bb8816f7b, CPU: user 0.21s system 0.00s, MEM: 16.00 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 36% 10x opt_expr (0 sec), 14% 8x opt_clean (0 sec), ...

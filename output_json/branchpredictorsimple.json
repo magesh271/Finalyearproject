@@ -1,0 +1,518 @@
+{
+  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "modules": {
+    "branch_predictor_simple": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "designs_v/branchpredictorsimple.v:3.1-20.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "update": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "taken": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "predict": {
+          "direction": "output",
+          "bits": [ 6 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:266:slice$126": {
+          "hide_name": 1,
+          "type": "$_DFF_P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:12.5-19.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 7 ],
+            "Q": [ 6 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$127": {
+          "hide_name": 1,
+          "type": "$_SDFFE_PP1P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:12.5-19.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 8 ],
+            "E": [ 9 ],
+            "Q": [ 10 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$128": {
+          "hide_name": 1,
+          "type": "$_SDFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:12.5-19.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 11 ],
+            "E": [ 9 ],
+            "Q": [ 7 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$183": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "Y": [ 12 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$187": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$110": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.26-15.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "B": [ 13 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$117": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.32-16.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "B": [ 7 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$130": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 17 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$132": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 18 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$115": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.28"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:225:simplemap_logbin$111": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.17-15.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 5 ],
+            "B": [ 14 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:225:simplemap_logbin$118": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "B": [ 15 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$122": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.42|designs_v/branchpredictorsimple.v:16.18-16.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 12 ],
+            "S": [ 17 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$123": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.42|designs_v/branchpredictorsimple.v:16.18-16.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 21 ],
+            "S": [ 17 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$124": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.17-15.36|designs_v/branchpredictorsimple.v:15.13-16.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "B": [ 12 ],
+            "S": [ 16 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$125": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.17-15.36|designs_v/branchpredictorsimple.v:15.13-16.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 23 ],
+            "S": [ 16 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$144": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.45-15.55|/usr/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 10 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$161": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.51-16.61|/usr/bin/../share/yosys/techmap.v:289.13-289.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 13 ],
+            "B": [ 10 ],
+            "Y": [ 21 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$opt_dff.cc:194:make_patterns_logic$23": {
+          "hide_name": 1,
+          "bits": [ 18 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:219:make_patterns_logic$25": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+          }
+        },
+        "$logic_and$designs_v/branchpredictorsimple.v:15$3_Y": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.17-15.36"
+          }
+        },
+        "$logic_and$designs_v/branchpredictorsimple.v:16$7_Y": {
+          "hide_name": 1,
+          "bits": [ 17 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.42"
+          }
+        },
+        "$logic_not$designs_v/branchpredictorsimple.v:16$5_Y": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.22-16.28"
+          }
+        },
+        "$ne$designs_v/branchpredictorsimple.v:15$2_Y": {
+          "hide_name": 1,
+          "bits": [ 14 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:15.26-15.36"
+          }
+        },
+        "$ne$designs_v/branchpredictorsimple.v:16$6_Y": {
+          "hide_name": 1,
+          "bits": [ 15 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:16.32-16.42"
+          }
+        },
+        "$procmux$12_Y": {
+          "hide_name": 1,
+          "bits": [ 8, 11 ],
+          "attributes": {
+          }
+        },
+        "$procmux$9_Y": {
+          "hide_name": 1,
+          "bits": [ 20, 22 ],
+          "attributes": {
+          }
+        },
+        "$techmap$add$designs_v/branchpredictorsimple.v:15$4.$auto$alumacc.cc:485:replace_alu$112.X": {
+          "hide_name": 1,
+          "bits": [ 12, 7 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/branchpredictorsimple.v:15.45-15.55|/usr/bin/../share/yosys/techmap.v:270.23-270.24"
+          }
+        },
+        "$techmap$add$designs_v/branchpredictorsimple.v:15$4.$auto$alumacc.cc:485:replace_alu$112.Y": {
+          "hide_name": 1,
+          "bits": [ 12, 23 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/branchpredictorsimple.v:15.45-15.55|/usr/bin/../share/yosys/techmap.v:270.26-270.27"
+          }
+        },
+        "$techmap$sub$designs_v/branchpredictorsimple.v:16$8.$auto$alumacc.cc:485:replace_alu$119.X": {
+          "hide_name": 1,
+          "bits": [ 10, 13 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/branchpredictorsimple.v:16.51-16.61|/usr/bin/../share/yosys/techmap.v:270.23-270.24"
+          }
+        },
+        "$techmap$sub$designs_v/branchpredictorsimple.v:16$8.$auto$alumacc.cc:485:replace_alu$119.Y": {
+          "hide_name": 1,
+          "bits": [ 12, 21 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/branchpredictorsimple.v:16.51-16.61|/usr/bin/../share/yosys/techmap.v:270.26-270.27"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:4.17-4.20"
+          }
+        },
+        "ctr": {
+          "hide_name": 0,
+          "bits": [ 10, 7 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:10.15-10.18"
+          }
+        },
+        "predict": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:8.17-8.24"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:5.17-5.20"
+          }
+        },
+        "taken": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:7.17-7.22"
+          }
+        },
+        "update": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "designs_v/branchpredictorsimple.v:6.17-6.23"
+          }
+        }
+      }
+    }
+  }
+}

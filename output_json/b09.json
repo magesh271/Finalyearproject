@@ -1,0 +1,6061 @@
+{
+  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "modules": {
+    "b09": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "designs_v/b09.v:3.1-228.10"
+      },
+      "ports": {
+        "reset": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "clock": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "x": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "y": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:266:slice$186": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:223.3-227.23"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 6 ],
+            "E": [ 7 ],
+            "Q": [ 5 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$329": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 8 ],
+            "E": [ 9 ],
+            "Q": [ 10 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$330": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 11 ],
+            "E": [ 9 ],
+            "Q": [ 12 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$331": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 13 ],
+            "E": [ 9 ],
+            "Q": [ 14 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$332": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 15 ],
+            "E": [ 9 ],
+            "Q": [ 16 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$333": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 17 ],
+            "E": [ 9 ],
+            "Q": [ 18 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$334": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 19 ],
+            "E": [ 9 ],
+            "Q": [ 20 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$335": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 21 ],
+            "E": [ 9 ],
+            "Q": [ 22 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$336": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:217.3-221.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 23 ],
+            "E": [ 9 ],
+            "Q": [ 24 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$474": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 25 ],
+            "E": [ 26 ],
+            "Q": [ 27 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$475": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 28 ],
+            "E": [ 26 ],
+            "Q": [ 29 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$476": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 30 ],
+            "E": [ 26 ],
+            "Q": [ 31 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$477": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 32 ],
+            "E": [ 26 ],
+            "Q": [ 33 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$478": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 34 ],
+            "E": [ 26 ],
+            "Q": [ 35 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$479": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 36 ],
+            "E": [ 26 ],
+            "Q": [ 37 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$480": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 38 ],
+            "E": [ 26 ],
+            "Q": [ 39 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$481": {
+          "hide_name": 1,
+          "type": "$_DFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:211.3-215.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 40 ],
+            "E": [ 26 ],
+            "Q": [ 41 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$482": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 42 ],
+            "Q": [ 43 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$483": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 44 ],
+            "Q": [ 45 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$484": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 46 ],
+            "Q": [ 47 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$485": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 48 ],
+            "Q": [ 49 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$486": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 50 ],
+            "Q": [ 51 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$487": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 52 ],
+            "Q": [ 53 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$488": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 54 ],
+            "Q": [ 55 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$489": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 56 ],
+            "Q": [ 57 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$490": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:205.3-209.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 58 ],
+            "Q": [ 59 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$491": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:199.3-203.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 60 ],
+            "Q": [ 61 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$492": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:199.3-203.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 62 ],
+            "Q": [ 63 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$759": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$761": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$781": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$785": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$196": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:97.18-97.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64 ],
+            "B": [ 63 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$217": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:117.18-117.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 65 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$233": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "B": [ 72 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$234": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 74 ],
+            "B": [ 75 ],
+            "Y": [ 76 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$235": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 77 ],
+            "B": [ 78 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$236": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 81 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$238": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73 ],
+            "B": [ 76 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$239": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79 ],
+            "B": [ 82 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$241": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 83 ],
+            "B": [ 84 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$299": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:151.18-151.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 64 ],
+            "B": [ 65 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$316": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 87 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$343": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 88 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$365": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 85 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$367": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 90 ],
+            "B": [ 88 ],
+            "Y": [ 91 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$374": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 92 ],
+            "Y": [ 93 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$391": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 92 ],
+            "B": [ 94 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$393": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 7 ],
+            "B": [ 89 ],
+            "Y": [ 95 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$394": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91 ],
+            "B": [ 93 ],
+            "Y": [ 96 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$396": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 95 ],
+            "B": [ 96 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$407": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 97 ],
+            "B": [ 98 ],
+            "Y": [ 99 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$410": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 99 ],
+            "B": [ 100 ],
+            "Y": [ 101 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$419": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 68 ],
+            "Y": [ 94 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$436": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 102 ],
+            "B": [ 69 ],
+            "Y": [ 103 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$437": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 104 ],
+            "B": [ 105 ],
+            "Y": [ 100 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$439": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 103 ],
+            "B": [ 100 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$452": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "B": [ 105 ],
+            "Y": [ 106 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$454": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 106 ],
+            "Y": [ 92 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$458": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 108 ],
+            "B": [ 109 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$468": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 102 ],
+            "B": [ 98 ],
+            "Y": [ 107 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$469": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 104 ],
+            "B": [ 86 ],
+            "Y": [ 110 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$471": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 107 ],
+            "B": [ 110 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$497": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 111 ],
+            "B": [ 112 ],
+            "Y": [ 113 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$499": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114 ],
+            "B": [ 115 ],
+            "Y": [ 116 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$500": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 117 ],
+            "B": [ 118 ],
+            "Y": [ 119 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$502": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 116 ],
+            "B": [ 119 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$514": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114 ],
+            "B": [ 108 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$515": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 122 ],
+            "B": [ 109 ],
+            "Y": [ 112 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$517": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 121 ],
+            "B": [ 112 ],
+            "Y": [ 123 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$559": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 114 ],
+            "B": [ 67 ],
+            "Y": [ 124 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$562": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 125 ],
+            "B": [ 126 ],
+            "Y": [ 127 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$564": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 128 ],
+            "B": [ 127 ],
+            "Y": [ 129 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$567": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 130 ],
+            "B": [ 131 ],
+            "Y": [ 132 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$569": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "B": [ 132 ],
+            "Y": [ 134 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$572": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 135 ],
+            "B": [ 136 ],
+            "Y": [ 137 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$574": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 138 ],
+            "B": [ 137 ],
+            "Y": [ 139 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$577": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 140 ],
+            "B": [ 141 ],
+            "Y": [ 142 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$579": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 143 ],
+            "B": [ 142 ],
+            "Y": [ 144 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$582": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 145 ],
+            "B": [ 146 ],
+            "Y": [ 147 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$584": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 148 ],
+            "B": [ 147 ],
+            "Y": [ 149 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$587": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 150 ],
+            "B": [ 151 ],
+            "Y": [ 152 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$589": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 153 ],
+            "B": [ 152 ],
+            "Y": [ 154 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$592": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 155 ],
+            "B": [ 156 ],
+            "Y": [ 157 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$594": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158 ],
+            "B": [ 157 ],
+            "Y": [ 159 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$597": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 160 ],
+            "B": [ 161 ],
+            "Y": [ 162 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$599": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 163 ],
+            "B": [ 162 ],
+            "Y": [ 164 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$647": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 165 ],
+            "B": [ 166 ],
+            "Y": [ 167 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$649": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 168 ],
+            "B": [ 167 ],
+            "Y": [ 169 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$652": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 170 ],
+            "B": [ 171 ],
+            "Y": [ 172 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$654": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 173 ],
+            "B": [ 172 ],
+            "Y": [ 174 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$657": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 175 ],
+            "B": [ 176 ],
+            "Y": [ 177 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$659": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 178 ],
+            "B": [ 177 ],
+            "Y": [ 179 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$662": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 180 ],
+            "B": [ 181 ],
+            "Y": [ 182 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$664": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 183 ],
+            "B": [ 182 ],
+            "Y": [ 184 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$667": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 185 ],
+            "B": [ 186 ],
+            "Y": [ 187 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$669": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 188 ],
+            "B": [ 187 ],
+            "Y": [ 189 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$672": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 190 ],
+            "B": [ 191 ],
+            "Y": [ 192 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$674": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 193 ],
+            "B": [ 192 ],
+            "Y": [ 194 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$677": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 195 ],
+            "B": [ 196 ],
+            "Y": [ 197 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$679": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 198 ],
+            "B": [ 197 ],
+            "Y": [ 199 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$682": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 200 ],
+            "B": [ 201 ],
+            "Y": [ 202 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$684": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 203 ],
+            "B": [ 202 ],
+            "Y": [ 204 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$687": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 205 ],
+            "B": [ 206 ],
+            "Y": [ 207 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$689": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 208 ],
+            "B": [ 207 ],
+            "Y": [ 209 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$742": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 210 ],
+            "B": [ 211 ],
+            "Y": [ 212 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$744": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 213 ],
+            "B": [ 212 ],
+            "Y": [ 214 ]
+          }
+        },
+        "$auto$simplemap.cc:167:logic_reduce$174": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:75.17-75.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 63 ],
+            "Y": [ 97 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$175": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:75.17-75.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 97 ],
+            "Y": [ 102 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$198": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:97.18-97.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$219": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:117.18-117.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 70 ],
+            "Y": [ 104 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$301": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:151.18-151.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 86 ],
+            "Y": [ 105 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$412": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101 ],
+            "Y": [ 114 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$441": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 87 ],
+            "Y": [ 108 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$456": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 92 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$473": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 88 ],
+            "Y": [ 109 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$176": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:87.18-87.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ "1" ],
+            "S": [ 43 ],
+            "Y": [ 215 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$185": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:89.18-89.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ "1" ],
+            "S": [ 43 ],
+            "Y": [ 216 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$199": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:107.18-107.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 217 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$200": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 29 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 218 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$201": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 219 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$202": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 220 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$203": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 35 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 221 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$204": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 222 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$205": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 39 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 223 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$206": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 224 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$207": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:109.18-109.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ "x" ],
+            "S": [ 43 ],
+            "Y": [ 225 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$254": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 45 ],
+            "S": [ 85 ],
+            "Y": [ 226 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$255": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 47 ],
+            "S": [ 85 ],
+            "Y": [ 227 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$256": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 49 ],
+            "S": [ 85 ],
+            "Y": [ 228 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$257": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 51 ],
+            "S": [ 85 ],
+            "Y": [ 229 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$258": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 53 ],
+            "S": [ 85 ],
+            "Y": [ 230 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$259": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 55 ],
+            "S": [ 85 ],
+            "Y": [ 231 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$260": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 57 ],
+            "S": [ 85 ],
+            "Y": [ 232 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$261": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:131.18-131.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 59 ],
+            "S": [ 85 ],
+            "Y": [ 233 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$262": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:133.18-133.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 85 ],
+            "Y": [ 234 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$264": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:141.18-141.38"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 85 ],
+            "S": [ 43 ],
+            "Y": [ 235 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$265": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$266": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 237 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$267": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 238 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$268": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 239 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$269": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 240 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$270": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 241 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$271": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 242 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$272": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ "0" ],
+            "S": [ 43 ],
+            "Y": [ 243 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$273": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:143.18-143.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 85 ],
+            "S": [ 43 ],
+            "Y": [ 244 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$274": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 226 ],
+            "S": [ 43 ],
+            "Y": [ 245 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$275": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 227 ],
+            "S": [ 43 ],
+            "Y": [ 246 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$276": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 228 ],
+            "S": [ 43 ],
+            "Y": [ 247 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$277": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 229 ],
+            "S": [ 43 ],
+            "Y": [ 248 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$278": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 230 ],
+            "S": [ 43 ],
+            "Y": [ 249 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$279": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 231 ],
+            "S": [ 43 ],
+            "Y": [ 250 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$280": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 232 ],
+            "S": [ 43 ],
+            "Y": [ 251 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$281": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:145.18-145.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 233 ],
+            "S": [ 43 ],
+            "Y": [ 252 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$282": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 45 ],
+            "S": [ 43 ],
+            "Y": [ 253 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$283": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 47 ],
+            "S": [ 43 ],
+            "Y": [ 254 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$284": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 49 ],
+            "S": [ 43 ],
+            "Y": [ 255 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$285": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 51 ],
+            "S": [ 43 ],
+            "Y": [ 256 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$286": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 53 ],
+            "S": [ 43 ],
+            "Y": [ 257 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$287": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 55 ],
+            "S": [ 43 ],
+            "Y": [ 258 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$288": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 57 ],
+            "S": [ 43 ],
+            "Y": [ 259 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$289": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:147.18-147.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 59 ],
+            "S": [ 43 ],
+            "Y": [ 260 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$290": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:149.18-149.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1" ],
+            "B": [ 234 ],
+            "S": [ 43 ],
+            "Y": [ 261 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$511": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 120 ],
+            "S": [ 123 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$512": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 113 ],
+            "S": [ 123 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$550": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 262 ],
+            "S": [ 124 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$551": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 263 ],
+            "S": [ 124 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$552": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 264 ],
+            "S": [ 124 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$553": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 265 ],
+            "S": [ 124 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$554": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 266 ],
+            "S": [ 124 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$555": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 267 ],
+            "S": [ 124 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$556": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 268 ],
+            "S": [ 124 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$557": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 269 ],
+            "S": [ 124 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$632": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 164 ],
+            "S": [ 123 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$633": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 159 ],
+            "S": [ 123 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$634": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 154 ],
+            "S": [ 123 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$635": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 149 ],
+            "S": [ 123 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$636": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 144 ],
+            "S": [ 123 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$637": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 139 ],
+            "S": [ 123 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$638": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 134 ],
+            "S": [ 123 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$639": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 129 ],
+            "S": [ 123 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$726": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 209 ],
+            "S": [ 123 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$727": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 204 ],
+            "S": [ 123 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$728": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 199 ],
+            "S": [ 123 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$729": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 194 ],
+            "S": [ 123 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$730": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 189 ],
+            "S": [ 123 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$731": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 184 ],
+            "S": [ 123 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$732": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 179 ],
+            "S": [ 123 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$733": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 174 ],
+            "S": [ 123 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$734": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 169 ],
+            "S": [ 123 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$749": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 214 ],
+            "S": [ 123 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$222": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ 10 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$223": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 12 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$224": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ 14 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$225": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 16 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$226": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 18 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$227": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 20 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$228": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 22 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$229": {
+          "hide_name": 1,
+          "type": "$_XOR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:123.18-123.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 24 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$503": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 261 ],
+            "B": [ 109 ],
+            "Y": [ 118 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$505": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 122 ],
+            "Y": [ 117 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$507": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "B": [ 108 ],
+            "Y": [ 115 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$508": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 108 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$534": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 253 ],
+            "B": [ 67 ],
+            "Y": [ 262 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$535": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 254 ],
+            "B": [ 67 ],
+            "Y": [ 263 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$536": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 255 ],
+            "B": [ 67 ],
+            "Y": [ 264 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$537": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 256 ],
+            "B": [ 67 ],
+            "Y": [ 265 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$538": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 257 ],
+            "B": [ 67 ],
+            "Y": [ 266 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$539": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 258 ],
+            "B": [ 67 ],
+            "Y": [ 267 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$540": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 259 ],
+            "B": [ 67 ],
+            "Y": [ 268 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$541": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 260 ],
+            "B": [ 67 ],
+            "Y": [ 269 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$600": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 245 ],
+            "B": [ 109 ],
+            "Y": [ 161 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$601": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 246 ],
+            "B": [ 109 ],
+            "Y": [ 156 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$602": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 247 ],
+            "B": [ 109 ],
+            "Y": [ 151 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$603": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 248 ],
+            "B": [ 109 ],
+            "Y": [ 146 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$604": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 249 ],
+            "B": [ 109 ],
+            "Y": [ 141 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$605": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 250 ],
+            "B": [ 109 ],
+            "Y": [ 136 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$606": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 251 ],
+            "B": [ 109 ],
+            "Y": [ 131 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$607": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 252 ],
+            "B": [ 109 ],
+            "Y": [ 126 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$608": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 218 ],
+            "B": [ 122 ],
+            "Y": [ 160 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$609": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 219 ],
+            "B": [ 122 ],
+            "Y": [ 155 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$610": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 220 ],
+            "B": [ 122 ],
+            "Y": [ 150 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$611": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 221 ],
+            "B": [ 122 ],
+            "Y": [ 145 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$612": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 222 ],
+            "B": [ 122 ],
+            "Y": [ 140 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$613": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 223 ],
+            "B": [ 122 ],
+            "Y": [ 135 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$614": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 224 ],
+            "B": [ 122 ],
+            "Y": [ 130 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$615": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 225 ],
+            "B": [ 122 ],
+            "Y": [ 125 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$616": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 253 ],
+            "B": [ 108 ],
+            "Y": [ 163 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$617": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 254 ],
+            "B": [ 108 ],
+            "Y": [ 158 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$618": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 255 ],
+            "B": [ 108 ],
+            "Y": [ 153 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$619": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 256 ],
+            "B": [ 108 ],
+            "Y": [ 148 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$620": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 257 ],
+            "B": [ 108 ],
+            "Y": [ 143 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$621": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 258 ],
+            "B": [ 108 ],
+            "Y": [ 138 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$622": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 259 ],
+            "B": [ 108 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$623": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 260 ],
+            "B": [ 108 ],
+            "Y": [ 128 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$690": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 236 ],
+            "B": [ 109 ],
+            "Y": [ 206 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$691": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 237 ],
+            "B": [ 109 ],
+            "Y": [ 201 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$692": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 238 ],
+            "B": [ 109 ],
+            "Y": [ 196 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$693": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 239 ],
+            "B": [ 109 ],
+            "Y": [ 191 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$694": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 240 ],
+            "B": [ 109 ],
+            "Y": [ 186 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$695": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 241 ],
+            "B": [ 109 ],
+            "Y": [ 181 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$696": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 242 ],
+            "B": [ 109 ],
+            "Y": [ 176 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$697": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 243 ],
+            "B": [ 109 ],
+            "Y": [ 171 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$698": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 244 ],
+            "B": [ 109 ],
+            "Y": [ 166 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$699": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "B": [ 122 ],
+            "Y": [ 205 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$700": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 122 ],
+            "Y": [ 200 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$701": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "B": [ 122 ],
+            "Y": [ 195 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$702": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 51 ],
+            "B": [ 122 ],
+            "Y": [ 190 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$703": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 122 ],
+            "Y": [ 185 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$704": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 122 ],
+            "Y": [ 180 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$705": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 57 ],
+            "B": [ 122 ],
+            "Y": [ 175 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$706": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 122 ],
+            "Y": [ 170 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$707": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 122 ],
+            "Y": [ 165 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$708": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 236 ],
+            "B": [ 108 ],
+            "Y": [ 208 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$709": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 237 ],
+            "B": [ 108 ],
+            "Y": [ 203 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$710": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 238 ],
+            "B": [ 108 ],
+            "Y": [ 198 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$711": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 239 ],
+            "B": [ 108 ],
+            "Y": [ 193 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$712": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 240 ],
+            "B": [ 108 ],
+            "Y": [ 188 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$713": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 241 ],
+            "B": [ 108 ],
+            "Y": [ 183 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$714": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 242 ],
+            "B": [ 108 ],
+            "Y": [ 178 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$715": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 243 ],
+            "B": [ 108 ],
+            "Y": [ 173 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$716": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 216 ],
+            "B": [ 108 ],
+            "Y": [ 168 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$745": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 235 ],
+            "B": [ 109 ],
+            "Y": [ 211 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$746": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 217 ],
+            "B": [ 122 ],
+            "Y": [ 210 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$747": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 215 ],
+            "B": [ 108 ],
+            "Y": [ 213 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$opt_dff.cc:194:make_patterns_logic$71": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:194:make_patterns_logic$79": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:194:make_patterns_logic$81": {
+          "hide_name": 1,
+          "bits": [ 91 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:194:make_patterns_logic$83": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:194:make_patterns_logic$90": {
+          "hide_name": 1,
+          "bits": [ 94 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:219:make_patterns_logic$85": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:219:make_patterns_logic$94": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2401:Not$93": {
+          "hide_name": 1,
+          "bits": [ 92 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$756": {
+          "hide_name": 1,
+          "bits": [ 64 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$758": {
+          "hide_name": 1,
+          "bits": [ 65 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$764": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$766": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$768": {
+          "hide_name": 1,
+          "bits": [ 70 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$770": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$772": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$774": {
+          "hide_name": 1,
+          "bits": [ 97 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$786": {
+          "hide_name": 1,
+          "bits": [ 68 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$232": {
+          "hide_name": 1,
+          "bits": [ 73, 76, 79, 82 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$237": {
+          "hide_name": 1,
+          "bits": [ 83, 84 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$364": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$392": {
+          "hide_name": 1,
+          "bits": [ 95, 96 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$406": {
+          "hide_name": 1,
+          "bits": [ 99, 100 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$435": {
+          "hide_name": 1,
+          "bits": [ 103, 100 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$450": {
+          "hide_name": 1,
+          "bits": [ 107, 106 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$467": {
+          "hide_name": 1,
+          "bits": [ 107, 110 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$493": {
+          "hide_name": 1,
+          "bits": [ 111, 112 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$498": {
+          "hide_name": 1,
+          "bits": [ 116, 119 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$513": {
+          "hide_name": 1,
+          "bits": [ 121, 112 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$560": {
+          "hide_name": 1,
+          "bits": [ 128, 127 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$565": {
+          "hide_name": 1,
+          "bits": [ 133, 132 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$570": {
+          "hide_name": 1,
+          "bits": [ 138, 137 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$575": {
+          "hide_name": 1,
+          "bits": [ 143, 142 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$580": {
+          "hide_name": 1,
+          "bits": [ 148, 147 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$585": {
+          "hide_name": 1,
+          "bits": [ 153, 152 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$590": {
+          "hide_name": 1,
+          "bits": [ 158, 157 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$595": {
+          "hide_name": 1,
+          "bits": [ 163, 162 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$645": {
+          "hide_name": 1,
+          "bits": [ 168, 167 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$650": {
+          "hide_name": 1,
+          "bits": [ 173, 172 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$655": {
+          "hide_name": 1,
+          "bits": [ 178, 177 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$660": {
+          "hide_name": 1,
+          "bits": [ 183, 182 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$665": {
+          "hide_name": 1,
+          "bits": [ 188, 187 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$670": {
+          "hide_name": 1,
+          "bits": [ 193, 192 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$675": {
+          "hide_name": 1,
+          "bits": [ 198, 197 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$680": {
+          "hide_name": 1,
+          "bits": [ 203, 202 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$685": {
+          "hide_name": 1,
+          "bits": [ 208, 207 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$740": {
+          "hide_name": 1,
+          "bits": [ 213, 212 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:240:simplemap_eqne$220": {
+          "hide_name": 1,
+          "bits": [ 71, 72, 74, 75, 77, 78, 80, 81 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$404": {
+          "hide_name": 1,
+          "bits": [ 101 ],
+          "attributes": {
+          }
+        },
+        "$procmux$36.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ 114, "0", 115, 111, 117, 122, 118, 109 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$36.S": {
+          "hide_name": 1,
+          "bits": [ 114, 108, 122, 109 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "$procmux$36.Y_B": {
+          "hide_name": 1,
+          "bits": [ 120, 113 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:578.19-578.22"
+          }
+        },
+        "$procmux$42.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", 262, 263, 264, 265, 266, 267, 268, 269 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$42.S": {
+          "hide_name": 1,
+          "bits": [ 114, 67 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "$procmux$48.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", 163, 158, 153, 148, 143, 138, 133, 128, 160, 155, 150, 145, 140, 135, 130, 125, 161, 156, 151, 146, 141, 136, 131, 126 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$48.Y_B": {
+          "hide_name": 1,
+          "bits": [ 164, 159, 154, 149, 144, 139, 134, 129 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:173.5-179.12|/usr/bin/../share/yosys/techmap.v:578.19-578.22"
+          }
+        },
+        "$procmux$54.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", "0", 208, 203, 198, 193, 188, 183, 178, 173, 168, 205, 200, 195, 190, 185, 180, 175, 170, 165, 206, 201, 196, 191, 186, 181, 176, 171, 166 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$54.Y_B": {
+          "hide_name": 1,
+          "bits": [ 209, 204, 199, 194, 189, 184, 179, 174, 169 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:164.5-170.12|/usr/bin/../share/yosys/techmap.v:578.19-578.22"
+          }
+        },
+        "$procmux$60.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", 213, 210, 211 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$60.Y_B": {
+          "hide_name": 1,
+          "bits": [ 214 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:155.5-161.12|/usr/bin/../share/yosys/techmap.v:578.19-578.22"
+          }
+        },
+        "$techmap$procmux$36.$reduce_or$/usr/bin/../share/yosys/techmap.v:597$302_Y": {
+          "hide_name": 1,
+          "bits": [ 123 ],
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:191.5-197.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          }
+        },
+        "$techmap$procmux$42.$reduce_or$/usr/bin/../share/yosys/techmap.v:597$317_Y": {
+          "hide_name": 1,
+          "bits": [ 124 ],
+          "attributes": {
+            "src": "designs_v/b09.v:0.0-0.0|designs_v/b09.v:182.5-188.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          }
+        },
+        "clock": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "designs_v/b09.v:5.11-5.16"
+          }
+        },
+        "d_in": {
+          "hide_name": 0,
+          "bits": [ 43, 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:8.14-8.18"
+          }
+        },
+        "d_out": {
+          "hide_name": 0,
+          "bits": [ 27, 29, 31, 33, 35, 37, 39, 41 ],
+          "attributes": {
+            "src": "designs_v/b09.v:9.14-9.19"
+          }
+        },
+        "n100_q": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/b09.v:61.7-61.13"
+          }
+        },
+        "n10_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:16.14-16.19"
+          }
+        },
+        "n11_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59, 4 ],
+          "attributes": {
+            "src": "designs_v/b09.v:17.14-17.19"
+          }
+        },
+        "n13_o": {
+          "hide_name": 0,
+          "bits": [ 215 ],
+          "attributes": {
+            "src": "designs_v/b09.v:18.8-18.13"
+          }
+        },
+        "n15_o": {
+          "hide_name": 0,
+          "bits": [ 236, 237, 238, 239, 240, 241, 242, 243, 216 ],
+          "attributes": {
+            "src": "designs_v/b09.v:19.14-19.19"
+          }
+        },
+        "n16_o": {
+          "hide_name": 0,
+          "bits": [ 253, 254, 255, 256, 257, 258, 259, 260 ],
+          "attributes": {
+            "src": "designs_v/b09.v:20.14-20.19"
+          }
+        },
+        "n17_o": {
+          "hide_name": 0,
+          "bits": [ 253, 254, 255, 256, 257, 258, 259, 260 ],
+          "attributes": {
+            "src": "designs_v/b09.v:21.14-21.19"
+          }
+        },
+        "n1_stato": {
+          "hide_name": 0,
+          "bits": [ 61, 63 ],
+          "attributes": {
+            "src": "designs_v/b09.v:11.13-11.21"
+          }
+        },
+        "n20_o": {
+          "hide_name": 0,
+          "bits": [ 66, 43 ],
+          "attributes": {
+            "src": "designs_v/b09.v:22.14-22.19"
+          }
+        },
+        "n22_o": {
+          "hide_name": 0,
+          "bits": [ 98 ],
+          "attributes": {
+            "src": "designs_v/b09.v:23.8-23.13"
+          }
+        },
+        "n23_o": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "designs_v/b09.v:24.8-24.13"
+          }
+        },
+        "n24_o": {
+          "hide_name": 0,
+          "bits": [ 29, 31, 33, 35, 37, 39, 41 ],
+          "attributes": {
+            "src": "designs_v/b09.v:25.14-25.19"
+          }
+        },
+        "n26_o": {
+          "hide_name": 0,
+          "bits": [ 29, 31, 33, 35, 37, 39, 41, "0" ],
+          "attributes": {
+            "src": "designs_v/b09.v:26.14-26.19"
+          }
+        },
+        "n27_o": {
+          "hide_name": 0,
+          "bits": [ 27 ],
+          "attributes": {
+            "src": "designs_v/b09.v:27.8-27.13"
+          }
+        },
+        "n29_o": {
+          "hide_name": 0,
+          "bits": [ 217 ],
+          "attributes": {
+            "src": "designs_v/b09.v:28.8-28.13"
+          }
+        },
+        "n30_o": {
+          "hide_name": 0,
+          "bits": [ 218, 219, 220, 221, 222, 223, 224, 225 ],
+          "attributes": {
+            "src": "designs_v/b09.v:29.14-29.19"
+          }
+        },
+        "n33_o": {
+          "hide_name": 0,
+          "bits": [ 43, "1" ],
+          "attributes": {
+            "src": "designs_v/b09.v:30.14-30.19"
+          }
+        },
+        "n34_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:31.14-31.19"
+          }
+        },
+        "n35_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59, 4 ],
+          "attributes": {
+            "src": "designs_v/b09.v:32.14-32.19"
+          }
+        },
+        "n37_o": {
+          "hide_name": 0,
+          "bits": [ 104 ],
+          "attributes": {
+            "src": "designs_v/b09.v:33.8-33.13"
+          }
+        },
+        "n38_o": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "designs_v/b09.v:34.8-34.13"
+          }
+        },
+        "n39_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:35.14-35.19"
+          }
+        },
+        "n40_o": {
+          "hide_name": 0,
+          "bits": [ 234 ],
+          "attributes": {
+            "src": "designs_v/b09.v:36.8-36.13"
+          }
+        },
+        "n41_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:37.14-37.19"
+          }
+        },
+        "n44_o": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "src": "designs_v/b09.v:38.8-38.13"
+          }
+        },
+        "n47_o": {
+          "hide_name": 0,
+          "bits": [ "0", "0", "0", "0", "0", "0", "0", "0", 85 ],
+          "attributes": {
+            "src": "designs_v/b09.v:39.14-39.19"
+          }
+        },
+        "n48_o": {
+          "hide_name": 0,
+          "bits": [ 226, 227, 228, 229, 230, 231, 232, 233 ],
+          "attributes": {
+            "src": "designs_v/b09.v:40.14-40.19"
+          }
+        },
+        "n51_o": {
+          "hide_name": 0,
+          "bits": [ 234, "1" ],
+          "attributes": {
+            "src": "designs_v/b09.v:41.14-41.19"
+          }
+        },
+        "n52_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:42.14-42.19"
+          }
+        },
+        "n53_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:43.14-43.19"
+          }
+        },
+        "n54_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59, 4 ],
+          "attributes": {
+            "src": "designs_v/b09.v:44.14-44.19"
+          }
+        },
+        "n56_o": {
+          "hide_name": 0,
+          "bits": [ 235 ],
+          "attributes": {
+            "src": "designs_v/b09.v:45.8-45.13"
+          }
+        },
+        "n57_o": {
+          "hide_name": 0,
+          "bits": [ 236, 237, 238, 239, 240, 241, 242, 243, 244 ],
+          "attributes": {
+            "src": "designs_v/b09.v:46.14-46.19"
+          }
+        },
+        "n58_o": {
+          "hide_name": 0,
+          "bits": [ 245, 246, 247, 248, 249, 250, 251, 252 ],
+          "attributes": {
+            "src": "designs_v/b09.v:47.14-47.19"
+          }
+        },
+        "n59_o": {
+          "hide_name": 0,
+          "bits": [ 253, 254, 255, 256, 257, 258, 259, 260 ],
+          "attributes": {
+            "src": "designs_v/b09.v:48.14-48.19"
+          }
+        },
+        "n61_o": {
+          "hide_name": 0,
+          "bits": [ 261, "1" ],
+          "attributes": {
+            "src": "designs_v/b09.v:49.14-49.19"
+          }
+        },
+        "n63_o": {
+          "hide_name": 0,
+          "bits": [ 105 ],
+          "attributes": {
+            "src": "designs_v/b09.v:50.8-50.13"
+          }
+        },
+        "n64_o": {
+          "hide_name": 0,
+          "bits": [ 102, 98, 104, 105 ],
+          "attributes": {
+            "src": "designs_v/b09.v:51.14-51.19"
+          }
+        },
+        "n67_o": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "designs_v/b09.v:52.7-52.12"
+          }
+        },
+        "n6_o": {
+          "hide_name": 0,
+          "bits": [ 102 ],
+          "attributes": {
+            "src": "designs_v/b09.v:12.8-12.12"
+          }
+        },
+        "n70_o": {
+          "hide_name": 0,
+          "bits": [ 42, 44, 46, 48, 50, 52, 54, 56, 58 ],
+          "attributes": {
+            "src": "designs_v/b09.v:53.13-53.18"
+          }
+        },
+        "n73_o": {
+          "hide_name": 0,
+          "bits": [ 25, 28, 30, 32, 34, 36, 38, 40 ],
+          "attributes": {
+            "src": "designs_v/b09.v:54.13-54.18"
+          }
+        },
+        "n76_o": {
+          "hide_name": 0,
+          "bits": [ 8, 11, 13, 15, 17, 19, 21, 23 ],
+          "attributes": {
+            "src": "designs_v/b09.v:55.13-55.18"
+          }
+        },
+        "n79_o": {
+          "hide_name": 0,
+          "bits": [ 60, 62 ],
+          "attributes": {
+            "src": "designs_v/b09.v:56.13-56.18"
+          }
+        },
+        "n7_o": {
+          "hide_name": 0,
+          "bits": [ 43 ],
+          "attributes": {
+            "src": "designs_v/b09.v:13.8-13.12"
+          }
+        },
+        "n8_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:14.14-14.18"
+          }
+        },
+        "n96_q": {
+          "hide_name": 0,
+          "bits": [ 61, 63 ],
+          "attributes": {
+            "src": "designs_v/b09.v:57.13-57.18"
+          }
+        },
+        "n97_q": {
+          "hide_name": 0,
+          "bits": [ 43, 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:58.13-58.18"
+          }
+        },
+        "n98_q": {
+          "hide_name": 0,
+          "bits": [ 27, 29, 31, 33, 35, 37, 39, 41 ],
+          "attributes": {
+            "src": "designs_v/b09.v:59.13-59.18"
+          }
+        },
+        "n99_q": {
+          "hide_name": 0,
+          "bits": [ 10, 12, 14, 16, 18, 20, 22, 24 ],
+          "attributes": {
+            "src": "designs_v/b09.v:60.13-60.18"
+          }
+        },
+        "n9_o": {
+          "hide_name": 0,
+          "bits": [ 45, 47, 49, 51, 53, 55, 57, 59 ],
+          "attributes": {
+            "src": "designs_v/b09.v:15.14-15.18"
+          }
+        },
+        "old": {
+          "hide_name": 0,
+          "bits": [ 10, 12, 14, 16, 18, 20, 22, 24 ],
+          "attributes": {
+            "src": "designs_v/b09.v:10.14-10.17"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "designs_v/b09.v:4.11-4.16"
+          }
+        },
+        "x": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "designs_v/b09.v:6.11-6.12"
+          }
+        },
+        "y": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/b09.v:7.11-7.12"
+          }
+        }
+      }
+    }
+  }
+}

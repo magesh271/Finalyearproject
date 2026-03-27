@@ -1,0 +1,1507 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/s5378.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/s5378.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/s5378.v
+Parsing SystemVerilog input from `designs_v/s5378.v' to AST representation.
+Generating RTLIL representation for module `\s5378_bench'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: s5378_bench         
+Automatically selected s5378_bench as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \s5378_bench
+
+2.3. Analyzing design hierarchy..
+Top module:  \s5378_bench
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3885$327 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3880$325 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3875$323 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3870$321 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3865$319 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3860$317 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3855$315 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3850$313 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3845$311 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3840$309 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3835$307 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3830$305 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3825$303 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3820$301 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3815$299 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3810$297 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3805$295 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3800$293 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3795$291 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3790$289 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3785$287 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3780$285 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3775$283 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3770$281 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3765$279 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3760$277 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3755$275 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3750$273 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3745$271 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3740$269 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3735$267 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3730$265 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3725$263 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3720$261 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3715$259 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3710$257 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3705$255 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3700$253 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3695$251 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3690$249 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3685$247 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3680$245 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3675$243 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3670$241 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3665$239 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3660$237 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3655$235 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3650$233 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3645$231 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3640$229 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3635$227 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3630$225 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3625$223 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3620$221 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3615$219 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3610$217 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3605$215 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3600$213 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3595$211 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3590$209 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3585$207 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3580$205 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3575$203 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3570$201 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3565$199 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3560$197 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3555$195 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3550$193 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3545$191 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3540$189 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3535$187 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3530$185 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3525$183 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3520$181 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3515$179 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3510$177 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3505$175 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3500$173 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3495$171 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3490$169 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3485$167 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3480$165 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3475$163 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3470$161 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3465$159 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3460$157 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3455$155 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3450$153 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3445$151 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3440$149 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3435$147 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3430$145 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3425$143 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3420$141 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3415$139 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3410$137 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3405$135 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3400$133 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3395$131 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3390$129 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3385$127 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3380$125 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3375$123 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3370$121 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3365$119 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3360$117 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3355$115 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3350$113 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3345$111 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3340$109 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3335$107 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3330$105 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3325$103 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3320$101 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3315$99 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3310$97 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3305$95 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3300$93 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3295$91 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3290$89 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3285$87 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3280$85 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3275$83 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3270$81 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3265$79 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3260$77 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3255$75 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3250$73 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3245$71 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3240$69 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3235$67 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3230$65 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3225$63 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3220$61 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3215$59 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3210$57 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3205$55 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3200$53 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3195$51 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3190$49 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3185$47 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3180$45 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3175$43 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3170$41 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3165$39 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3160$37 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3155$35 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3150$33 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3145$31 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3140$29 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3135$27 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3130$25 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3125$23 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3120$21 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3115$19 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3110$17 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3105$15 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3100$13 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3095$11 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3090$9 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3085$7 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3080$5 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3075$3 in module s5378_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s5378.v:3070$1 in module s5378_bench.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 164 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3885$327'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3880$325'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3875$323'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3870$321'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3865$319'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3860$317'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3855$315'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3850$313'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3845$311'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3840$309'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3835$307'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3830$305'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3825$303'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3820$301'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3815$299'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3810$297'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3805$295'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3800$293'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3795$291'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3790$289'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3785$287'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3780$285'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3775$283'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3770$281'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3765$279'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3760$277'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3755$275'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3750$273'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3745$271'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3740$269'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3735$267'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3730$265'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3725$263'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3720$261'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3715$259'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3710$257'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3705$255'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3700$253'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3695$251'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3690$249'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3685$247'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3680$245'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3675$243'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3670$241'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3665$239'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3660$237'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3655$235'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3650$233'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3645$231'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3640$229'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3635$227'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3630$225'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3625$223'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3620$221'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3615$219'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3610$217'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3605$215'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3600$213'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3595$211'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3590$209'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3585$207'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3580$205'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3575$203'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3570$201'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3565$199'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3560$197'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3555$195'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3550$193'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3545$191'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3540$189'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3535$187'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3530$185'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3525$183'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3520$181'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3515$179'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3510$177'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3505$175'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3500$173'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3495$171'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3490$169'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3485$167'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3480$165'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3475$163'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3470$161'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3465$159'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3460$157'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3455$155'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3450$153'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3445$151'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3440$149'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3435$147'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3430$145'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3425$143'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3420$141'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3415$139'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3410$137'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3405$135'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3400$133'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3395$131'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3390$129'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3385$127'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3380$125'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3375$123'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3370$121'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3365$119'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3360$117'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3355$115'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3350$113'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3345$111'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3340$109'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3335$107'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3330$105'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3325$103'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3320$101'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3315$99'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3310$97'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3305$95'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3300$93'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3295$91'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3290$89'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3285$87'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3280$85'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3275$83'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3270$81'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3265$79'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3260$77'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3255$75'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3250$73'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3245$71'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3240$69'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3235$67'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3230$65'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3225$63'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3220$61'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3215$59'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3210$57'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3205$55'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3200$53'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3195$51'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3190$49'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3185$47'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3180$45'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3175$43'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3170$41'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3165$39'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3160$37'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3155$35'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3150$33'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3145$31'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3140$29'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3135$27'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3130$25'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3125$23'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3120$21'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3115$19'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3110$17'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3105$15'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3100$13'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3095$11'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3090$9'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3085$7'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3080$5'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3075$3'.
+Found async reset \blif_reset_net in `\s5378_bench.$proc$designs_v/s5378.v:3070$1'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3885$327'.
+     1/1: $0\n1588gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3880$325'.
+     1/1: $0\n1596gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3875$323'.
+     1/1: $0\n1462gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3870$321'.
+     1/1: $0\n1525gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3865$319'.
+     1/1: $0\n1456gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3860$317'.
+     1/1: $0\n1340gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3855$315'.
+     1/1: $0\n1807gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3850$313'.
+     1/1: $0\n1675gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3845$311'.
+     1/1: $0\n1748gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3840$309'.
+     1/1: $0\n1336gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3835$307'.
+     1/1: $0\n1771gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3830$305'.
+     1/1: $0\n2514gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3825$303'.
+     1/1: $0\n2458gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3820$301'.
+     1/1: $0\n148gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3815$299'.
+     1/1: $0\n470gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3810$297'.
+     1/1: $0\n256gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3805$295'.
+     1/1: $0\n384gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3800$293'.
+     1/1: $0\n327gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3795$291'.
+     1/1: $0\n463gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3790$289'.
+     1/1: $0\n388gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3785$287'.
+     1/1: $0\n331gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3780$285'.
+     1/1: $0\n152gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3775$283'.
+     1/1: $0\n156gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3770$281'.
+     1/1: $0\n2644gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3765$279'.
+     1/1: $0\n1975gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3760$277'.
+     1/1: $0\n2117gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3755$275'.
+     1/1: $0\n2121gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3750$273'.
+     1/1: $0\n2125gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3745$271'.
+     1/1: $0\n2110gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3740$269'.
+     1/1: $0\n2033gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3735$267'.
+     1/1: $0\n2266gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3730$265'.
+     1/1: $0\n2099gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3725$263'.
+     1/1: $0\n2025gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3720$261'.
+     1/1: $0\n2037gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3715$259'.
+     1/1: $0\n2044gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3710$257'.
+     1/1: $0\n2040gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3705$255'.
+     1/1: $0\n2454gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3700$253'.
+     1/1: $0\n2169gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3695$251'.
+     1/1: $0\n2176gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3690$249'.
+     1/1: $0\n2095gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3685$247'.
+     1/1: $0\n2446gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3680$245'.
+     1/1: $0\n2450gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3675$243'.
+     1/1: $0\n2309gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3670$241'.
+     1/1: $0\n1678gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3665$239'.
+     1/1: $0\n1508gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3660$237'.
+     1/1: $0\n2592gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3655$235'.
+     1/1: $0\n1871gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3650$233'.
+     1/1: $0\n1775gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3645$231'.
+     1/1: $0\n1312gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3640$229'.
+     1/1: $0\n1363gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3635$227'.
+     1/1: $0\n1316gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3630$225'.
+     1/1: $0\n1433gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3625$223'.
+     1/1: $0\n2182gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3620$221'.
+     1/1: $0\n2262gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3615$219'.
+     1/1: $0\n2135gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3610$217'.
+     1/1: $0\n2190gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3605$215'.
+     1/1: $0\n2179gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3600$213'.
+     1/1: $0\n1740gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3595$211'.
+     1/1: $0\n1332gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3590$209'.
+     1/1: $0\n2091gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3585$207'.
+     1/1: $0\n1496gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3580$205'.
+     1/1: $0\n1394gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3575$203'.
+     1/1: $0\n2021gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3570$201'.
+     1/1: $0\n1389gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3565$199'.
+     1/1: $0\n2347gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3560$197'.
+     1/1: $0\n2407gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3555$195'.
+     1/1: $0\n2440gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3550$193'.
+     1/1: $0\n2394gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3545$191'.
+     1/1: $0\n2403gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3540$189'.
+     1/1: $0\n1850gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3535$187'.
+     1/1: $0\n1899gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3530$185'.
+     1/1: $0\n2139gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3525$183'.
+     1/1: $0\n2061gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3520$181'.
+     1/1: $0\n2143gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3515$179'.
+     1/1: $0\n2084gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3510$177'.
+     1/1: $0\n1767gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3505$175'.
+     1/1: $0\n1834gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3500$173'.
+     1/1: $0\n2506gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3495$171'.
+     1/1: $0\n2634gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3490$169'.
+     1/1: $0\n2502gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3485$167'.
+     1/1: $0\n2339gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3480$165'.
+     1/1: $0\n2270gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3475$163'.
+     1/1: $0\n2390gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3470$161'.
+     1/1: $0\n2495gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3465$159'.
+     1/1: $0\n2658gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3460$157'.
+     1/1: $0\n2640gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3455$155'.
+     1/1: $0\n2588gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3450$153'.
+     1/1: $0\n2599gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3445$151'.
+     1/1: $0\n314gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3440$149'.
+     1/1: $0\n318gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3435$147'.
+     1/1: $0\n322gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3430$145'.
+     1/1: $0\n366gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3425$143'.
+     1/1: $0\n561gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3420$141'.
+     1/1: $0\n777gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3415$139'.
+     1/1: $0\n553gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3410$137'.
+     1/1: $0\n659gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3405$135'.
+     1/1: $0\n667gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3400$133'.
+     1/1: $0\n2518gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3395$131'.
+     1/1: $0\n1197gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3390$129'.
+     1/1: $0\n1045gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3385$127'.
+     1/1: $0\n1135gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3380$125'.
+     1/1: $0\n931gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3375$123'.
+     1/1: $0\n1226gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3370$121'.
+     1/1: $0\n1282gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3365$119'.
+     1/1: $0\n1072gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3360$117'.
+     1/1: $0\n1121gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3355$115'.
+     1/1: $0\n1035gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3350$113'.
+     1/1: $0\n2155gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3345$111'.
+     1/1: $0\n1763gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3340$109'.
+     1/1: $0\n1880gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3335$107'.
+     1/1: $0\n2102gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3330$105'.
+     1/1: $0\n2543gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3325$103'.
+     1/1: $0\n2630gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3320$101'.
+     1/1: $0\n2622gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3315$99'.
+     1/1: $0\n2490gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3310$97'.
+     1/1: $0\n2626gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3305$95'.
+     1/1: $0\n2207gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3300$93'.
+     1/1: $0\n2562gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3295$91'.
+     1/1: $0\n2203gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3290$89'.
+     1/1: $0\n2343gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3285$87'.
+     1/1: $0\n2399gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3280$85'.
+     1/1: $0\n2464gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3275$83'.
+     1/1: $0\n699gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3270$81'.
+     1/1: $0\n684gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3265$79'.
+     1/1: $0\n584gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3260$77'.
+     1/1: $0\n883gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3255$75'.
+     1/1: $0\n820gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3250$73'.
+     1/1: $0\n824gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3245$71'.
+     1/1: $0\n580gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3240$69'.
+     1/1: $0\n816gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3235$67'.
+     1/1: $0\n680gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3230$65'.
+     1/1: $0\n2526gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3225$63'.
+     1/1: $0\n614gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3220$61'.
+     1/1: $0\n830gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3215$59'.
+     1/1: $0\n838gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3210$57'.
+     1/1: $0\n707gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3205$55'.
+     1/1: $0\n834gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3200$53'.
+     1/1: $0\n2468gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3195$51'.
+     1/1: $0\n1148gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3190$49'.
+     1/1: $0\n1080gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3185$47'.
+     1/1: $0\n865gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3180$45'.
+     1/1: $0\n1241gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3175$43'.
+     1/1: $0\n1294gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3170$41'.
+     1/1: $0\n861gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3165$39'.
+     1/1: $0\n957gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3160$37'.
+     1/1: $0\n1068gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3155$35'.
+     1/1: $0\n2476gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3150$33'.
+     1/1: $0\n1829gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3145$31'.
+     1/1: $0\n2029gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3140$29'.
+     1/1: $0\n1821gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3135$27'.
+     1/1: $0\n2319gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3130$25'.
+     1/1: $0\n2472gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3125$23'.
+     1/1: $0\n2522gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3120$21'.
+     1/1: $0\n341gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3115$19'.
+     1/1: $0\n842gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3110$17'.
+     1/1: $0\n337gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3105$15'.
+     1/1: $0\n160gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3100$13'.
+     1/1: $0\n271gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3095$11'.
+     1/1: $0\n2510gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3090$9'.
+     1/1: $0\n846gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3085$7'.
+     1/1: $0\n919gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3080$5'.
+     1/1: $0\n402gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3075$3'.
+     1/1: $0\n398gat[0:0]
+Creating decoders for process `\s5378_bench.$proc$designs_v/s5378.v:3070$1'.
+     1/1: $0\n673gat[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\s5378_bench.\n1588gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3885$327'.
+  created $adff cell `$procdff$5333' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1596gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3880$325'.
+  created $adff cell `$procdff$5334' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1462gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3875$323'.
+  created $adff cell `$procdff$5335' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1525gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3870$321'.
+  created $adff cell `$procdff$5336' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1456gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3865$319'.
+  created $adff cell `$procdff$5337' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1340gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3860$317'.
+  created $adff cell `$procdff$5338' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1807gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3855$315'.
+  created $adff cell `$procdff$5339' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1675gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3850$313'.
+  created $adff cell `$procdff$5340' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1748gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3845$311'.
+  created $adff cell `$procdff$5341' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1336gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3840$309'.
+  created $adff cell `$procdff$5342' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1771gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3835$307'.
+  created $adff cell `$procdff$5343' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2514gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3830$305'.
+  created $adff cell `$procdff$5344' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2458gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3825$303'.
+  created $adff cell `$procdff$5345' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n148gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3820$301'.
+  created $adff cell `$procdff$5346' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n470gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3815$299'.
+  created $adff cell `$procdff$5347' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n256gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3810$297'.
+  created $adff cell `$procdff$5348' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n384gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3805$295'.
+  created $adff cell `$procdff$5349' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n327gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3800$293'.
+  created $adff cell `$procdff$5350' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n463gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3795$291'.
+  created $adff cell `$procdff$5351' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n388gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3790$289'.
+  created $adff cell `$procdff$5352' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n331gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3785$287'.
+  created $adff cell `$procdff$5353' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n152gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3780$285'.
+  created $adff cell `$procdff$5354' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n156gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3775$283'.
+  created $adff cell `$procdff$5355' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2644gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3770$281'.
+  created $adff cell `$procdff$5356' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1975gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3765$279'.
+  created $adff cell `$procdff$5357' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2117gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3760$277'.
+  created $adff cell `$procdff$5358' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2121gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3755$275'.
+  created $adff cell `$procdff$5359' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2125gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3750$273'.
+  created $adff cell `$procdff$5360' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2110gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3745$271'.
+  created $adff cell `$procdff$5361' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2033gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3740$269'.
+  created $adff cell `$procdff$5362' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2266gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3735$267'.
+  created $adff cell `$procdff$5363' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2099gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3730$265'.
+  created $adff cell `$procdff$5364' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2025gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3725$263'.
+  created $adff cell `$procdff$5365' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2037gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3720$261'.
+  created $adff cell `$procdff$5366' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2044gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3715$259'.
+  created $adff cell `$procdff$5367' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2040gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3710$257'.
+  created $adff cell `$procdff$5368' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2454gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3705$255'.
+  created $adff cell `$procdff$5369' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2169gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3700$253'.
+  created $adff cell `$procdff$5370' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2176gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3695$251'.
+  created $adff cell `$procdff$5371' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2095gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3690$249'.
+  created $adff cell `$procdff$5372' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2446gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3685$247'.
+  created $adff cell `$procdff$5373' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2450gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3680$245'.
+  created $adff cell `$procdff$5374' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2309gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3675$243'.
+  created $adff cell `$procdff$5375' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1678gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3670$241'.
+  created $adff cell `$procdff$5376' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1508gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3665$239'.
+  created $adff cell `$procdff$5377' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2592gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3660$237'.
+  created $adff cell `$procdff$5378' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1871gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3655$235'.
+  created $adff cell `$procdff$5379' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1775gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3650$233'.
+  created $adff cell `$procdff$5380' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1312gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3645$231'.
+  created $adff cell `$procdff$5381' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1363gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3640$229'.
+  created $adff cell `$procdff$5382' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1316gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3635$227'.
+  created $adff cell `$procdff$5383' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1433gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3630$225'.
+  created $adff cell `$procdff$5384' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2182gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3625$223'.
+  created $adff cell `$procdff$5385' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2262gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3620$221'.
+  created $adff cell `$procdff$5386' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2135gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3615$219'.
+  created $adff cell `$procdff$5387' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2190gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3610$217'.
+  created $adff cell `$procdff$5388' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2179gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3605$215'.
+  created $adff cell `$procdff$5389' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1740gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3600$213'.
+  created $adff cell `$procdff$5390' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1332gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3595$211'.
+  created $adff cell `$procdff$5391' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2091gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3590$209'.
+  created $adff cell `$procdff$5392' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1496gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3585$207'.
+  created $adff cell `$procdff$5393' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1394gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3580$205'.
+  created $adff cell `$procdff$5394' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2021gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3575$203'.
+  created $adff cell `$procdff$5395' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1389gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3570$201'.
+  created $adff cell `$procdff$5396' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2347gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3565$199'.
+  created $adff cell `$procdff$5397' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2407gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3560$197'.
+  created $adff cell `$procdff$5398' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2440gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3555$195'.
+  created $adff cell `$procdff$5399' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2394gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3550$193'.
+  created $adff cell `$procdff$5400' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2403gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3545$191'.
+  created $adff cell `$procdff$5401' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1850gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3540$189'.
+  created $adff cell `$procdff$5402' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1899gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3535$187'.
+  created $adff cell `$procdff$5403' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2139gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3530$185'.
+  created $adff cell `$procdff$5404' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2061gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3525$183'.
+  created $adff cell `$procdff$5405' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2143gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3520$181'.
+  created $adff cell `$procdff$5406' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2084gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3515$179'.
+  created $adff cell `$procdff$5407' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1767gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3510$177'.
+  created $adff cell `$procdff$5408' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1834gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3505$175'.
+  created $adff cell `$procdff$5409' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2506gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3500$173'.
+  created $adff cell `$procdff$5410' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2634gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3495$171'.
+  created $adff cell `$procdff$5411' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2502gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3490$169'.
+  created $adff cell `$procdff$5412' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2339gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3485$167'.
+  created $adff cell `$procdff$5413' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2270gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3480$165'.
+  created $adff cell `$procdff$5414' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2390gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3475$163'.
+  created $adff cell `$procdff$5415' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2495gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3470$161'.
+  created $adff cell `$procdff$5416' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2658gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3465$159'.
+  created $adff cell `$procdff$5417' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2640gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3460$157'.
+  created $adff cell `$procdff$5418' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2588gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3455$155'.
+  created $adff cell `$procdff$5419' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2599gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3450$153'.
+  created $adff cell `$procdff$5420' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n314gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3445$151'.
+  created $adff cell `$procdff$5421' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n318gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3440$149'.
+  created $adff cell `$procdff$5422' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n322gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3435$147'.
+  created $adff cell `$procdff$5423' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n366gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3430$145'.
+  created $adff cell `$procdff$5424' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n561gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3425$143'.
+  created $adff cell `$procdff$5425' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n777gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3420$141'.
+  created $adff cell `$procdff$5426' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n553gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3415$139'.
+  created $adff cell `$procdff$5427' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n659gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3410$137'.
+  created $adff cell `$procdff$5428' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n667gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3405$135'.
+  created $adff cell `$procdff$5429' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2518gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3400$133'.
+  created $adff cell `$procdff$5430' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1197gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3395$131'.
+  created $adff cell `$procdff$5431' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1045gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3390$129'.
+  created $adff cell `$procdff$5432' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1135gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3385$127'.
+  created $adff cell `$procdff$5433' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n931gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3380$125'.
+  created $adff cell `$procdff$5434' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1226gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3375$123'.
+  created $adff cell `$procdff$5435' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1282gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3370$121'.
+  created $adff cell `$procdff$5436' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1072gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3365$119'.
+  created $adff cell `$procdff$5437' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1121gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3360$117'.
+  created $adff cell `$procdff$5438' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1035gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3355$115'.
+  created $adff cell `$procdff$5439' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2155gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3350$113'.
+  created $adff cell `$procdff$5440' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1763gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3345$111'.
+  created $adff cell `$procdff$5441' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1880gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3340$109'.
+  created $adff cell `$procdff$5442' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2102gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3335$107'.
+  created $adff cell `$procdff$5443' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2543gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3330$105'.
+  created $adff cell `$procdff$5444' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2630gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3325$103'.
+  created $adff cell `$procdff$5445' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2622gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3320$101'.
+  created $adff cell `$procdff$5446' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2490gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3315$99'.
+  created $adff cell `$procdff$5447' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2626gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3310$97'.
+  created $adff cell `$procdff$5448' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2207gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3305$95'.
+  created $adff cell `$procdff$5449' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2562gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3300$93'.
+  created $adff cell `$procdff$5450' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2203gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3295$91'.
+  created $adff cell `$procdff$5451' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2343gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3290$89'.
+  created $adff cell `$procdff$5452' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2399gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3285$87'.
+  created $adff cell `$procdff$5453' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2464gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3280$85'.
+  created $adff cell `$procdff$5454' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n699gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3275$83'.
+  created $adff cell `$procdff$5455' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n684gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3270$81'.
+  created $adff cell `$procdff$5456' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n584gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3265$79'.
+  created $adff cell `$procdff$5457' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n883gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3260$77'.
+  created $adff cell `$procdff$5458' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n820gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3255$75'.
+  created $adff cell `$procdff$5459' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n824gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3250$73'.
+  created $adff cell `$procdff$5460' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n580gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3245$71'.
+  created $adff cell `$procdff$5461' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n816gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3240$69'.
+  created $adff cell `$procdff$5462' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n680gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3235$67'.
+  created $adff cell `$procdff$5463' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2526gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3230$65'.
+  created $adff cell `$procdff$5464' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n614gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3225$63'.
+  created $adff cell `$procdff$5465' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n830gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3220$61'.
+  created $adff cell `$procdff$5466' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n838gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3215$59'.
+  created $adff cell `$procdff$5467' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n707gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3210$57'.
+  created $adff cell `$procdff$5468' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n834gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3205$55'.
+  created $adff cell `$procdff$5469' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2468gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3200$53'.
+  created $adff cell `$procdff$5470' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1148gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3195$51'.
+  created $adff cell `$procdff$5471' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1080gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3190$49'.
+  created $adff cell `$procdff$5472' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n865gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3185$47'.
+  created $adff cell `$procdff$5473' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1241gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3180$45'.
+  created $adff cell `$procdff$5474' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1294gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3175$43'.
+  created $adff cell `$procdff$5475' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n861gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3170$41'.
+  created $adff cell `$procdff$5476' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n957gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3165$39'.
+  created $adff cell `$procdff$5477' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1068gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3160$37'.
+  created $adff cell `$procdff$5478' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2476gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3155$35'.
+  created $adff cell `$procdff$5479' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1829gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3150$33'.
+  created $adff cell `$procdff$5480' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2029gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3145$31'.
+  created $adff cell `$procdff$5481' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n1821gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3140$29'.
+  created $adff cell `$procdff$5482' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2319gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3135$27'.
+  created $adff cell `$procdff$5483' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2472gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3130$25'.
+  created $adff cell `$procdff$5484' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2522gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3125$23'.
+  created $adff cell `$procdff$5485' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n341gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3120$21'.
+  created $adff cell `$procdff$5486' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n842gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3115$19'.
+  created $adff cell `$procdff$5487' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n337gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3110$17'.
+  created $adff cell `$procdff$5488' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n160gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3105$15'.
+  created $adff cell `$procdff$5489' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n271gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3100$13'.
+  created $adff cell `$procdff$5490' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n2510gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3095$11'.
+  created $adff cell `$procdff$5491' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n846gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3090$9'.
+  created $adff cell `$procdff$5492' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n919gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3085$7'.
+  created $adff cell `$procdff$5493' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n402gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3080$5'.
+  created $adff cell `$procdff$5494' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n398gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3075$3'.
+  created $adff cell `$procdff$5495' with positive edge clock and positive level reset.
+Creating register for signal `\s5378_bench.\n673gat' using process `\s5378_bench.$proc$designs_v/s5378.v:3070$1'.
+  created $adff cell `$procdff$5496' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3885$327'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3880$325'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3875$323'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3870$321'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3865$319'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3860$317'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3855$315'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3850$313'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3845$311'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3840$309'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3835$307'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3830$305'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3825$303'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3820$301'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3815$299'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3810$297'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3805$295'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3800$293'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3795$291'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3790$289'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3785$287'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3780$285'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3775$283'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3770$281'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3765$279'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3760$277'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3755$275'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3750$273'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3745$271'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3740$269'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3735$267'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3730$265'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3725$263'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3720$261'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3715$259'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3710$257'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3705$255'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3700$253'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3695$251'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3690$249'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3685$247'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3680$245'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3675$243'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3670$241'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3665$239'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3660$237'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3655$235'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3650$233'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3645$231'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3640$229'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3635$227'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3630$225'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3625$223'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3620$221'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3615$219'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3610$217'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3605$215'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3600$213'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3595$211'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3590$209'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3585$207'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3580$205'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3575$203'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3570$201'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3565$199'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3560$197'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3555$195'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3550$193'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3545$191'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3540$189'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3535$187'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3530$185'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3525$183'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3520$181'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3515$179'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3510$177'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3505$175'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3500$173'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3495$171'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3490$169'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3485$167'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3480$165'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3475$163'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3470$161'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3465$159'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3460$157'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3455$155'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3450$153'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3445$151'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3440$149'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3435$147'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3430$145'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3425$143'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3420$141'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3415$139'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3410$137'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3405$135'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3400$133'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3395$131'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3390$129'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3385$127'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3380$125'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3375$123'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3370$121'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3365$119'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3360$117'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3355$115'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3350$113'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3345$111'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3340$109'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3335$107'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3330$105'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3325$103'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3320$101'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3315$99'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3310$97'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3305$95'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3300$93'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3295$91'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3290$89'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3285$87'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3280$85'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3275$83'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3270$81'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3265$79'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3260$77'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3255$75'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3250$73'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3245$71'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3240$69'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3235$67'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3230$65'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3225$63'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3220$61'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3215$59'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3210$57'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3205$55'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3200$53'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3195$51'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3190$49'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3185$47'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3180$45'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3175$43'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3170$41'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3165$39'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3160$37'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3155$35'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3150$33'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3145$31'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3140$29'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3135$27'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3130$25'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3125$23'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3120$21'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3115$19'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3110$17'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3105$15'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3100$13'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3095$11'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3090$9'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3085$7'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3080$5'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3075$3'.
+Removing empty process `s5378_bench.$proc$designs_v/s5378.v:3070$1'.
+Cleaned up 0 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+<suppressed ~1834 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+<suppressed ~3972 debug messages>
+Removed a total of 1324 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+Setting constant 1-bit at position 0 on $procdff$5375 ($adff) from module s5378_bench.
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+Removed 273 unused cells and 5119 unused wires.
+<suppressed ~553 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+<suppressed ~2 debug messages>
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+Removed 0 unused cells and 88 unused wires.
+<suppressed ~88 debug messages>
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+5.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+5.23. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~1970 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s5378_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s5378_bench.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s5378_bench'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s5378_bench..
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s5378_bench.
+
+11.9. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: e615dc6fe3, CPU: user 0.98s system 0.01s, MEM: 41.27 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 28% 11x opt_expr (0 sec), 17% 10x opt_merge (0 sec), ...

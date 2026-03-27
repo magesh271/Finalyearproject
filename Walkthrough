@@ -1,0 +1,211 @@
+# MasterRTL: Pre-Synthesis PPA Estimation — Project Walkthrough
+
+## Overview
+
+This project replicates the **MasterRTL** paper's methodology for pre-synthesis Power, Performance, and Area (PPA) estimation of RTL designs. It converts Verilog HDL into a Structural Object Graph (SOG) representation, extracts ML-ready features, and trains models to predict PPA — achieving results in seconds vs. hours with Synopsys DC+PT.
+
+**Paper Reference:** *Transferable Pre-synthesis PPA Estimation for RTL Designs with Data Augmentation Techniques* (TCAD 2025)
+
+---
+
+## Project Structure
+
+```
+project_root/
+│
+├── designs_v/                  # 64 input RTL Verilog designs (.v)
+│   ├── adder32.v, aes_core.v, picorv32.v, tv80.v, ...
+│   ├── b01.v – b22.v          # ITC'99 benchmarks
+│   └── s641.v – s38584.v      # ISCAS'89 benchmarks
+│
+├── output_json/                # 66 pre-built Yosys SOG JSON netlists
+├── graph_data/sog_anchored/    # Pickled NetworkX DAGs with liberty-anchored delays
+├── sog_logs/                   # Yosys synthesis logs per design
+│
+├── NangateOpenCellLibrary_typical.lib   # NanGate 45nm liberty file
+│
+├── step1_yosys_sog.py          # §II-A: RTL → SOG JSON via Yosys
+├── step2_parse_liberty.py      # §II-B: Parse .lib for area/delay anchors
+├── step3_build_sog_graph.py    # §II-A+B: JSON → DAG with CK/Q splitting
+├── step4a_extract_timing_features.py   # §II-B: Timing features
+├── step4b_extract_power_features.py    # §II-C: Power features (toggle rate)
+├── step4c_extract_area_features.py     # §II-D: Area features
+│
+├── X_dataset_timing.csv        # Extracted timing features (all designs)
+├── X_dataset_power.csv         # Extracted power features (all designs)
+├── X_dataset_area.csv          # Extracted area features (all designs)
+├── dataset_timing.csv          # Ground-truth timing labels (Synopsys PT)
+├── dataset_power.csv           # Ground-truth power labels (Synopsys PT)
+├── dataset_area_scale.csv      # Ground-truth area labels (Synopsys DC)
+│
+├── ml/                         # ML training pipelines
+│   ├── area/
+│   │   ├── 1_align_area_data.py    # Clean + align X/Y datasets
+│   │   ├── 2_train_area_model.py   # XGBoost 10-fold CV
+│   │   ├── 3_train_area_ridge.py   # Ridge baseline
+│   │   ├── 4_train_area_rf.py      # Random Forest baseline
+│   │   ├── 5_train_area_svr.py     # SVR baseline
+│   │   └── area_aligned.csv        # Final aligned dataset
+│   ├── timing/
+│   │   ├── 1_align_timing_data.py
+│   │   ├── 2_train_timing_model.py   # XGBoost
+│   │   ├── 3–5_train_timing_*.py     # Ridge, RF, SVR baselines
+│   │   └── timing_aligned.csv
+│   └── power/
+│       ├── 1_align_power_data.py
+│       ├── 2_train_power_model.py     # XGBoost
+│       ├── 3–5_train_power_*.py       # Ridge, RF, SVR baselines
+│       └── power_aligned.csv
+│
+├── masterrtl_demo.py           # All-in-one: RTL → SOG → Features → PPA prediction
+│
+├── synopsys/                   # Synopsys ground-truth generation scripts
+│   ├── run_all.sh              # Batch DC+PT runner
+│   ├── run_dc_seq.tcl          # Design Compiler synthesis TCL
+│   └── run_pt_seq.tcl          # PrimeTime STA + power TCL
+│
+└── testing/                    # Test designs (fifo.v, uart.v)
+```
+
+---
+
+## How to Run
+
+### Prerequisites
+
+```bash
+# Python packages (required for all steps)
+pip install networkx pandas numpy scikit-learn xgboost scipy
+
+# Yosys (required ONLY for Step 1 — Linux/WSL only)
+sudo apt-get install -y yosys
+```
+
+> **Note:** Step 1 requires Yosys (Linux/WSL). The `output_json/` folder already contains pre-built SOG JSONs for all 64 designs, so you can skip Step 1 on Windows and start from Step 3.
+
+### Option A: Step-by-Step Pipeline
+
+Run from the `project_root/` directory:
+
+```bash
+# Step 1: RTL → SOG JSON (requires Yosys — skip if output_json/ already populated)
+python step1_yosys_sog.py
+
+# Step 3: JSON → DAG graphs with liberty anchoring
+python step3_build_sog_graph.py
+
+# Step 4: Feature extraction (timing, power, area)
+python step4a_extract_timing_features.py
+python step4b_extract_power_features.py
+python step4c_extract_area_features.py
+
+# Step 5: Align extracted features (X) with Synopsys labels (Y)
+cd ml/area   && python 1_align_area_data.py   && cd ../..
+cd ml/timing && python 1_align_timing_data.py && cd ../..
+cd ml/power  && python 1_align_power_data.py  && cd ../..
+
+# Step 6: Train ML models (XGBoost with 10-fold CV)
+cd ml/area   && python 2_train_area_model.py   && cd ../..
+cd ml/timing && python 2_train_timing_model.py && cd ../..
+cd ml/power  && python 2_train_power_model.py  && cd ../..
+```
+
+### Option B: Quick Demo (single design)
+
+```bash
+# With Yosys installed:
+python masterrtl_demo.py --rtl ./designs_v/adder32.v
+
+# Without Yosys (use pre-built JSON):
+python masterrtl_demo.py --json ./output_json/adder32.json
+```
+
+This runs the full pipeline end-to-end and outputs a PPA report for one design.
+
+---
+
+## Pipeline Step Details
+
+### Step 1 — SOG Generation (`step1_yosys_sog.py`)
+- Reads `.v` files from `designs_v/`
+- Runs Yosys: `read_verilog → hierarchy → proc → flatten → opt → fsm → opt → memory → opt → techmap → opt → write_json`
+- **No `abc` or `dfflibmap`** — keeps generic SOG operators (`$_AND_`, `$_OR_`, `$_XOR_`, `$_NOT_`, `$_MUX_`, `$_DFF_`)
+- Output: `output_json/*.json`
+
+### Step 2 — Liberty Parsing (`step2_parse_liberty.py`)
+- Parses `NangateOpenCellLibrary_typical.lib` (NanGate 45nm)
+- Extracts area (µm²) and delay (ns) for each standard cell
+- Maps SOG operators to representative cells (AND2 → `$_AND_`, INV → `$_NOT_`, etc.)
+- Used as a module by Step 3
+
+### Step 3 — DAG Construction (`step3_build_sog_graph.py`)
+- Builds NetworkX directed graph from SOG JSON
+- **Fan-out-dependent delay:** `delay = base_delay + fanout_coeff × fan_out`
+- **CK/Q register splitting**: DFFs split into `_CK_` (output) and `_Q_` (input) nodes — structurally breaks feedback loops
+- DFS back-edge removal as fallback for remaining cycles
+- Output: `graph_data/sog_anchored/*.gpickle`
+
+### Step 4a — Timing Features (`step4a_extract_timing_features.py`)
+- Topological delay propagation with **DFF-boundary reset** (register-to-register paths)
+- Traces back critical paths from slowest endpoints
+- Features: `path_length_nodes`, `accumulated_delay_ns`, per-operator counts
+- Output: `X_dataset_timing.csv`
+
+### Step 4b — Power Features (`step4b_extract_power_features.py`)
+- **Boolean probability propagation**: AND → P_a × P_b, OR → 1-(1-P_a)(1-P_b), etc.
+- Toggle rate: `TR = P × (1-P)` (matches MasterRTL repo)
+- Initial probability: `0.08` (DC SAIF default)
+- Module-level decomposition from Verilog hierarchy
+- Features: `sum_toggle`, `avg_toggle`, `sum(fanout × toggle)`, operator counts
+- Output: `X_dataset_power.csv`
+
+### Step 4c — Area Features (`step4c_extract_area_features.py`)
+- Sequential area: sum of DFF/DLATCH node areas from liberty
+- Combinational area: sum of remaining node areas
+- Features: `calc_comb_area`, `calc_seq_area`, `total_nodes`, `total_edges`, operator counts
+- Output: `X_dataset_area.csv`
+
+### Step 5 — Dataset Alignment (`ml/*/1_align_*_data.py`)
+- Cleans raw X features and Y labels (from Synopsys DC/PT)
+- Handles design name mapping (e.g., `16bitadder` → `adder_16bit`)
+- Disambiguates counter variants by size
+- Removes outlier designs
+- Output: `*_aligned.csv`
+
+### Step 6 — Model Training (`ml/*/2_train_*_model.py`)
+- **XGBoost** with 10-fold cross-validation (primary model)
+- Additional baselines: Ridge, Random Forest, SVR (scripts 3–5)
+- Metrics: Pearson R, MAPE, RRSE, MAE
+- Area model uses composite approach: sequential (direct calc) + combinational (XGBoost)
+
+---
+
+## Fixes Applied (vs. Initial Implementation)
+
+| Fix | File | Description |
+|---|---|---|
+| CK/Q Register Splitting | `step3_build_sog_graph.py` | Replaced DFS back-edge removal with proper `_CK_`/`_Q_` node splitting (matches repo's `node_split()`) |
+| Toggle Rate Formula | `step4b_extract_power_features.py` | `2*P*(1-P)` → `P*(1-P)` (matches repo) |
+| Initial Toggle Rate | `step4b_extract_power_features.py` | `0.5` → `0.08` (matches repo's DC SAIF default) |
+| Yosys Command Order | `step1_yosys_sog.py` | Added `fsm; opt`, reordered `flatten` before `memory` (matches repo's `.ys` script) |
+| is_sequential() CK/Q | `step4a`, `step4b`, `step4c` | Updated to detect CK/Q split node names |
+
+---
+
+## Ground-Truth Data (Synopsys)
+
+The `synopsys/` folder contains TCL scripts for generating Y labels:
+- **Design Compiler** (`run_dc_seq.tcl`): Synthesis → area reports, gate-level netlist
+- **PrimeTime** (`run_pt_seq.tcl`): STA → timing reports, power analysis
+- **Batch runner** (`run_all.sh`): Automates DC+PT for all designs with 0.3ns clock period
+
+> These require Synopsys DC and PT licenses. Pre-computed labels are already in `dataset_*.csv`.
+
+---
+
+## Key Design Decisions
+
+- **Node delay model**: Liberty-based fan-out-dependent delays (paper-justified)
+- **JSON → Graph**: Direct Yosys JSON parsing (no `write_verilog` + Pyverilog — functionally equivalent)
+- **64 RTL designs**: Mix of ITC'99, ISCAS'89, and custom designs (adders, counters, AES, PicoRV32, TV80, etc.)
+- **4 ML algorithms**: XGBoost (primary), Ridge, Random Forest, SVR for comparison

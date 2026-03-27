@@ -1,0 +1,21 @@
+
+============================================================
+  MasterRTL: INSTANT PPA PREDICTION
+============================================================
+  Design : uart
+  Output : /mnt/c/Users/bhara/OneDrive/Desktop/project_root/testing
+
+  AREA
+    Total Area     :       285.18 um2
+    Comb  Area     :        56.49 um2
+    Seq   Area     :       228.69 um2  (29 DFFs x 7.886)
+
+  TIMING
+    Critical Path  :       0.7401 ns
+
+  POWER
+    Total Power    :   2.2522e-04 W
+
+  Prediction time  : 0.71 seconds
+  vs Synopsys DC+PT: ~30 min to 4 hours
+============================================================

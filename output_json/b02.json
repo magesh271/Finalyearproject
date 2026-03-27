@@ -1,0 +1,2071 @@
+{
+  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "modules": {
+    "b02": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "designs_v/b02.v:3.1-96.10"
+      },
+      "ports": {
+        "reset": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "clock": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "linea": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "u": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:266:slice$393": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:91.3-95.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 6 ],
+            "Q": [ 5 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$394": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:85.3-89.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 7 ],
+            "Q": [ 8 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$395": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:85.3-89.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 9 ],
+            "Q": [ 10 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$396": {
+          "hide_name": 1,
+          "type": "$_DFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:85.3-89.22"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 3 ],
+            "D": [ 11 ],
+            "Q": [ 12 ],
+            "R": [ 2 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$467": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12 ],
+            "Y": [ 13 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$469": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "Y": [ 14 ]
+          }
+        },
+        "$auto$opt_expr.cc:607:replace_const_cells$475": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "Y": [ 15 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$127": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 17 ],
+            "Y": [ 18 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$141": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:40.18-40.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "B": [ 12 ],
+            "Y": [ 20 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$157": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:46.18-46.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 12 ],
+            "Y": [ 22 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$168": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:48.18-48.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 14 ],
+            "Y": [ 23 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$170": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:48.18-48.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 23 ],
+            "B": [ 12 ],
+            "Y": [ 24 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$181": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:50.18-50.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 10 ],
+            "Y": [ 25 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$183": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:50.18-50.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 13 ],
+            "Y": [ 26 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$194": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:52.18-52.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 15 ],
+            "B": [ 10 ],
+            "Y": [ 19 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$196": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:52.18-52.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 19 ],
+            "B": [ 13 ],
+            "Y": [ 27 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$210": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:58.18-58.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 8 ],
+            "B": [ 14 ],
+            "Y": [ 21 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$212": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:58.18-58.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 21 ],
+            "B": [ 13 ],
+            "Y": [ 28 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$216": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 16 ],
+            "B": [ 29 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$217": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ 32 ],
+            "Y": [ 33 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$218": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 35 ],
+            "Y": [ 36 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$220": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 30 ],
+            "B": [ 33 ],
+            "Y": [ 37 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$222": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 37 ],
+            "B": [ 36 ],
+            "Y": [ 38 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$246": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 39 ],
+            "B": [ 40 ],
+            "Y": [ 41 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$250": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 41 ],
+            "B": [ 42 ],
+            "Y": [ 43 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$253": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 43 ],
+            "B": [ 44 ],
+            "Y": [ 45 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$273": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46 ],
+            "B": [ 20 ],
+            "Y": [ 47 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$277": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 47 ],
+            "B": [ 42 ],
+            "Y": [ 48 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$280": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 48 ],
+            "B": [ 44 ],
+            "Y": [ 49 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$295": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 46 ],
+            "B": [ 40 ],
+            "Y": [ 50 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$296": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 51 ],
+            "Y": [ 52 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$297": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 54 ],
+            "Y": [ 55 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$299": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 52 ],
+            "Y": [ 56 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$300": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 57 ],
+            "Y": [ 44 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$302": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 56 ],
+            "B": [ 44 ],
+            "Y": [ 58 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$318": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 24 ],
+            "Y": [ 60 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$321": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 60 ],
+            "Y": [ 61 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$324": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 44 ],
+            "Y": [ 62 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$341": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "B": [ 54 ],
+            "Y": [ 63 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$344": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 63 ],
+            "B": [ 57 ],
+            "Y": [ 64 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$346": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 64 ],
+            "Y": [ 66 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$363": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 53 ],
+            "B": [ 27 ],
+            "Y": [ 67 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$365": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 50 ],
+            "B": [ 42 ],
+            "Y": [ 65 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$366": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 67 ],
+            "B": [ 57 ],
+            "Y": [ 68 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$368": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 68 ],
+            "Y": [ 69 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$384": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 59 ],
+            "B": [ 51 ],
+            "Y": [ 42 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$388": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 55 ],
+            "B": [ 28 ],
+            "Y": [ 70 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$390": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 65 ],
+            "B": [ 70 ],
+            "Y": [ 71 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$399": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 72 ],
+            "B": [ 32 ],
+            "Y": [ 73 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$400": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 34 ],
+            "B": [ 74 ],
+            "Y": [ 75 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$402": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 76 ],
+            "B": [ 73 ],
+            "Y": [ 77 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$404": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 77 ],
+            "B": [ 75 ],
+            "Y": [ 78 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$410": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 79 ],
+            "B": [ 31 ],
+            "Y": [ 80 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$412": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80 ],
+            "B": [ 34 ],
+            "Y": [ 81 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$414": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 76 ],
+            "Y": [ 82 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$418": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:593.20-593.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 82 ],
+            "B": [ 83 ],
+            "Y": [ 84 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$443": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 18 ],
+            "B": [ 29 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$447": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 85 ],
+            "B": [ 33 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$449": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 86 ],
+            "B": [ 36 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$456": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 38 ],
+            "B": [ 17 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$auto$simplemap.cc:167:logic_reduce$124": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:34.17-34.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 25 ],
+            "B": [ 12 ],
+            "Y": [ 39 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$125": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:34.17-34.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 39 ],
+            "Y": [ 46 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$143": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:40.18-40.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 20 ],
+            "Y": [ 40 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$159": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:46.18-46.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "Y": [ 59 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$172": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:48.18-48.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 24 ],
+            "Y": [ 51 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$185": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:50.18-50.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 26 ],
+            "Y": [ 53 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$198": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:52.18-52.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 27 ],
+            "Y": [ 54 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$214": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:58.18-58.36"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 28 ],
+            "Y": [ 57 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$255": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45 ],
+            "Y": [ 16 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$282": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 49 ],
+            "Y": [ 29 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$304": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 58 ],
+            "Y": [ 31 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$326": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 62 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$348": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 66 ],
+            "Y": [ 17 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$370": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 69 ],
+            "Y": [ 34 ]
+          }
+        },
+        "$auto$simplemap.cc:196:simplemap_lognot$392": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 71 ],
+            "Y": [ 35 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$144": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:44.18-44.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$439": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 84 ],
+            "S": [ 87 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$440": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 81 ],
+            "S": [ 87 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$441": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 78 ],
+            "S": [ 87 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$454": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12|/usr/bin/../share/yosys/techmap.v:597.13-597.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ 17 ],
+            "S": [ 88 ],
+            "Y": [ 6 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$423": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 35 ],
+            "Y": [ 74 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$430": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 31 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$432": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 31 ],
+            "Y": [ 72 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$434": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 89 ],
+            "B": [ 29 ],
+            "Y": [ 79 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$435": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 29 ],
+            "Y": [ 76 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$rtlil.cc:2600:NotGate$458": {
+          "hide_name": 1,
+          "bits": [ 14 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$460": {
+          "hide_name": 1,
+          "bits": [ 15 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$462": {
+          "hide_name": 1,
+          "bits": [ 39 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$468": {
+          "hide_name": 1,
+          "bits": [ 13 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$478": {
+          "hide_name": 1,
+          "bits": [ 26 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$480": {
+          "hide_name": 1,
+          "bits": [ 20 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$482": {
+          "hide_name": 1,
+          "bits": [ 22 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$484": {
+          "hide_name": 1,
+          "bits": [ 24 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$486": {
+          "hide_name": 1,
+          "bits": [ 27 ],
+          "attributes": {
+          }
+        },
+        "$auto$rtlil.cc:2600:NotGate$488": {
+          "hide_name": 1,
+          "bits": [ 28 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$138": {
+          "hide_name": 1,
+          "bits": [ 19 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$154": {
+          "hide_name": 1,
+          "bits": [ 21 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$167": {
+          "hide_name": 1,
+          "bits": [ 23 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$180": {
+          "hide_name": 1,
+          "bits": [ 25 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$215": {
+          "hide_name": 1,
+          "bits": [ 30, 33, 36 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$219": {
+          "hide_name": 1,
+          "bits": [ 37 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$245": {
+          "hide_name": 1,
+          "bits": [ 41, 42, 55 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$249": {
+          "hide_name": 1,
+          "bits": [ 43, 44 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$272": {
+          "hide_name": 1,
+          "bits": [ 47, 42, 55 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$276": {
+          "hide_name": 1,
+          "bits": [ 48, 44 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$294": {
+          "hide_name": 1,
+          "bits": [ 50, 52, 55 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$298": {
+          "hide_name": 1,
+          "bits": [ 56, 44 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$316": {
+          "hide_name": 1,
+          "bits": [ 50, 60, 55 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$320": {
+          "hide_name": 1,
+          "bits": [ 61, 44 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$338": {
+          "hide_name": 1,
+          "bits": [ 50, 42, 63 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$342": {
+          "hide_name": 1,
+          "bits": [ 65, 64 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$360": {
+          "hide_name": 1,
+          "bits": [ 50, 42, 67 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$364": {
+          "hide_name": 1,
+          "bits": [ 65, 68 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$386": {
+          "hide_name": 1,
+          "bits": [ 65, 70 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$397": {
+          "hide_name": 1,
+          "bits": [ 76, 73, 75 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$401": {
+          "hide_name": 1,
+          "bits": [ 77 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$409": {
+          "hide_name": 1,
+          "bits": [ 80 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$413": {
+          "hide_name": 1,
+          "bits": [ 82, 83, "0" ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$442": {
+          "hide_name": 1,
+          "bits": [ 85, 33, 36 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:117:simplemap_reduce$446": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$243": {
+          "hide_name": 1,
+          "bits": [ 45 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$270": {
+          "hide_name": 1,
+          "bits": [ 49 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$292": {
+          "hide_name": 1,
+          "bits": [ 58 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$314": {
+          "hide_name": 1,
+          "bits": [ 62 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$336": {
+          "hide_name": 1,
+          "bits": [ 66 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$358": {
+          "hide_name": 1,
+          "bits": [ 69 ],
+          "attributes": {
+          }
+        },
+        "$auto$simplemap.cc:246:simplemap_eqne$380": {
+          "hide_name": 1,
+          "bits": [ 71 ],
+          "attributes": {
+          }
+        },
+        "$procmux$21.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ 18, "0", "0", 76, 79, 76, 83, 31, 72, "0", "0", 32, "0", 34, 34, "0", "0", 74 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$21.S": {
+          "hide_name": 1,
+          "bits": [ 18, 29, 31, 32, 34, 35 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "$procmux$21.Y_B": {
+          "hide_name": 1,
+          "bits": [ 84, 81, 78 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:578.19-578.22"
+          }
+        },
+        "$procmux$22_CMP": {
+          "hide_name": 1,
+          "bits": [ 16 ],
+          "attributes": {
+          }
+        },
+        "$procmux$30.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", 17 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$30.S": {
+          "hide_name": 1,
+          "bits": [ 38, 17 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "$techmap$procmux$21.$reduce_or$/usr/bin/../share/yosys/techmap.v:597$223_Y": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:74.5-83.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          }
+        },
+        "$techmap$procmux$30.$reduce_or$/usr/bin/../share/yosys/techmap.v:597$256_Y": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+            "src": "designs_v/b02.v:0.0-0.0|designs_v/b02.v:62.5-71.12|/usr/bin/../share/yosys/techmap.v:597.13-597.15"
+          }
+        },
+        "clock": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "designs_v/b02.v:5.11-5.16"
+          }
+        },
+        "linea": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "designs_v/b02.v:6.11-6.16"
+          }
+        },
+        "n10_o": {
+          "hide_name": 0,
+          "bits": [ 4, 89, 4 ],
+          "attributes": {
+            "src": "designs_v/b02.v:11.14-11.19"
+          }
+        },
+        "n12_o": {
+          "hide_name": 0,
+          "bits": [ 40 ],
+          "attributes": {
+            "src": "designs_v/b02.v:12.8-12.13"
+          }
+        },
+        "n16_o": {
+          "hide_name": 0,
+          "bits": [ 89, "1", 4 ],
+          "attributes": {
+            "src": "designs_v/b02.v:14.14-14.19"
+          }
+        },
+        "n18_o": {
+          "hide_name": 0,
+          "bits": [ 59 ],
+          "attributes": {
+            "src": "designs_v/b02.v:15.8-15.13"
+          }
+        },
+        "n1_stato": {
+          "hide_name": 0,
+          "bits": [ 8, 10, 12 ],
+          "attributes": {
+            "src": "designs_v/b02.v:8.13-8.21"
+          }
+        },
+        "n20_o": {
+          "hide_name": 0,
+          "bits": [ 51 ],
+          "attributes": {
+            "src": "designs_v/b02.v:16.8-16.13"
+          }
+        },
+        "n22_o": {
+          "hide_name": 0,
+          "bits": [ 53 ],
+          "attributes": {
+            "src": "designs_v/b02.v:17.8-17.13"
+          }
+        },
+        "n24_o": {
+          "hide_name": 0,
+          "bits": [ 54 ],
+          "attributes": {
+            "src": "designs_v/b02.v:18.8-18.13"
+          }
+        },
+        "n28_o": {
+          "hide_name": 0,
+          "bits": [ "0", "0", 89 ],
+          "attributes": {
+            "src": "designs_v/b02.v:20.14-20.19"
+          }
+        },
+        "n30_o": {
+          "hide_name": 0,
+          "bits": [ 57 ],
+          "attributes": {
+            "src": "designs_v/b02.v:21.8-21.13"
+          }
+        },
+        "n31_o": {
+          "hide_name": 0,
+          "bits": [ 46, 40, 59, 51, 53, 54, 57 ],
+          "attributes": {
+            "src": "designs_v/b02.v:22.14-22.19"
+          }
+        },
+        "n40_o": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "designs_v/b02.v:23.7-23.12"
+          }
+        },
+        "n46_o": {
+          "hide_name": 0,
+          "bits": [ 7, 9, 11 ],
+          "attributes": {
+            "src": "designs_v/b02.v:24.13-24.18"
+          }
+        },
+        "n54_q": {
+          "hide_name": 0,
+          "bits": [ 8, 10, 12 ],
+          "attributes": {
+            "src": "designs_v/b02.v:25.13-25.18"
+          }
+        },
+        "n55_q": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/b02.v:26.7-26.12"
+          }
+        },
+        "n6_o": {
+          "hide_name": 0,
+          "bits": [ 46 ],
+          "attributes": {
+            "src": "designs_v/b02.v:9.8-9.12"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "designs_v/b02.v:4.11-4.16"
+          }
+        },
+        "u": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/b02.v:7.11-7.12"
+          }
+        }
+      }
+    }
+  }
+}

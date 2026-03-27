@@ -1,0 +1,21 @@
+
+============================================================
+  MasterRTL: INSTANT PPA PREDICTION
+============================================================
+  Design : fifo
+  Output : /mnt/c/Users/bhara/OneDrive/Desktop/project_root/testing
+
+  AREA
+    Total Area     :       451.79 um2
+    Comb  Area     :       451.79 um2
+    Seq   Area     :         0.00 um2  (0 DFFs x 7.886)
+
+  TIMING
+    Critical Path  :       1.0319 ns
+
+  POWER
+    Total Power    :   1.9206e-04 W
+
+  Prediction time  : 0.74 seconds
+  vs Synopsys DC+PT: ~30 min to 4 hours
+============================================================

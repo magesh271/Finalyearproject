@@ -1,0 +1,241 @@
+{
+  "creator": "Yosys 0.33 (git sha1 2584903a060)",
+  "modules": {
+    "fsm_dma_ctrl": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "designs_v/fsmdmactrl.v:3.1-21.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "rst": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "start": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "busy": {
+          "direction": "output",
+          "bits": [ 5 ]
+        }
+      },
+      "cells": {
+        "$auto$ff.cc:266:slice$111": {
+          "hide_name": 1,
+          "type": "$_SDFF_PP0_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:12.5-20.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 4 ],
+            "Q": [ 6 ],
+            "R": [ 7 ]
+          }
+        },
+        "$auto$ff.cc:266:slice$119": {
+          "hide_name": 1,
+          "type": "$_SDFFE_PP0P_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:12.5-20.8"
+          },
+          "port_directions": {
+            "C": "input",
+            "D": "input",
+            "E": "input",
+            "Q": "output",
+            "R": "input"
+          },
+          "connections": {
+            "C": [ 2 ],
+            "D": [ 8 ],
+            "E": [ 9 ],
+            "Q": [ 5 ],
+            "R": [ 3 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$121": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 3 ],
+            "B": [ 6 ],
+            "Y": [ 7 ]
+          }
+        },
+        "$auto$simplemap.cc:126:simplemap_reduce$128": {
+          "hide_name": 1,
+          "type": "$_OR_",
+          "parameters": {
+          },
+          "attributes": {
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 4 ],
+            "B": [ 6 ],
+            "Y": [ 9 ]
+          }
+        },
+        "$auto$simplemap.cc:267:simplemap_mux$117": {
+          "hide_name": 1,
+          "type": "$_MUX_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:16.27-16.32|designs_v/fsmdmactrl.v:16.23-16.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "x" ],
+            "B": [ "1" ],
+            "S": [ 4 ],
+            "Y": [ 10 ]
+          }
+        },
+        "$auto$simplemap.cc:38:simplemap_not$118": {
+          "hide_name": 1,
+          "type": "$_NOT_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:0.0-0.0|designs_v/fsmdmactrl.v:15.13-18.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 6 ],
+            "Y": [ 11 ]
+          }
+        },
+        "$auto$simplemap.cc:75:simplemap_bitop$131": {
+          "hide_name": 1,
+          "type": "$_AND_",
+          "parameters": {
+          },
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:0.0-0.0|designs_v/fsmdmactrl.v:15.13-18.20|/usr/bin/../share/yosys/techmap.v:585.44-585.84"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 10 ],
+            "B": [ 11 ],
+            "Y": [ 8 ]
+          }
+        }
+      },
+      "netnames": {
+        "$auto$opt_dff.cc:194:make_patterns_logic$27": {
+          "hide_name": 1,
+          "bits": [ 9 ],
+          "attributes": {
+          }
+        },
+        "$auto$opt_dff.cc:253:combine_resets$23": {
+          "hide_name": 1,
+          "bits": [ 7 ],
+          "attributes": {
+          }
+        },
+        "$procmux$10.B": {
+          "hide_name": 1,
+          "bits": [ "0", 10 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/fsmdmactrl.v:0.0-0.0|designs_v/fsmdmactrl.v:15.13-18.20|/usr/bin/../share/yosys/techmap.v:571.28-571.29"
+          }
+        },
+        "$procmux$10.B_AND_S": {
+          "hide_name": 1,
+          "bits": [ "0", 8 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/fsmdmactrl.v:0.0-0.0|designs_v/fsmdmactrl.v:15.13-18.20|/usr/bin/../share/yosys/techmap.v:583.28-583.35"
+          }
+        },
+        "$procmux$10.S": {
+          "hide_name": 1,
+          "bits": [ 6, 11 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "designs_v/fsmdmactrl.v:0.0-0.0|designs_v/fsmdmactrl.v:15.13-18.20|/usr/bin/../share/yosys/techmap.v:573.22-573.23"
+          }
+        },
+        "busy": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:7.17-7.21"
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:4.17-4.20"
+          }
+        },
+        "rst": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:5.17-5.20"
+          }
+        },
+        "start": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:6.17-6.22"
+          }
+        },
+        "state": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "designs_v/fsmdmactrl.v:10.9-10.14"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,764 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/b13.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/b13.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/b13.v
+Parsing SystemVerilog input from `designs_v/b13.v' to AST representation.
+Generating RTLIL representation for module `\b13'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: b13                 
+Automatically selected b13 as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \b13
+
+2.3. Analyzing design hierarchy..
+Top module:  \b13
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:760$122 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:754$121 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:748$120 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:742$119 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:736$118 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:730$117 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:724$116 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:718$115 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:710$113 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:704$112 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:698$111 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:692$110 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:686$109 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:678$107 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:670$105 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:664$104 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:658$103 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:652$102 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:646$101 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:640$100 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:634$99 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:628$98 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:622$97 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:589$89 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:574$88 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:559$87 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:479$60 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:470$59 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:461$58 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:452$57 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:426$48 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:417$47 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:408$46 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:399$45 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:390$44 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:349$26 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:336$25 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:323$24 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:310$23 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:297$22 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:284$21 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:271$20 in module b13.
+Marked 1 switch rules as full_case in process $proc$designs_v/b13.v:258$19 in module b13.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 24 redundant assignments.
+Promoted 21 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\b13.$proc$designs_v/b13.v:0$123'.
+  Set init value: \n7_conta_tmp = 4'1000
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:760$122'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:754$121'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:748$120'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:742$119'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:736$118'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:730$117'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:724$116'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:718$115'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:710$113'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:704$112'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:698$111'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:692$110'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:686$109'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:678$107'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:670$105'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:664$104'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:658$103'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:652$102'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:646$101'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:640$100'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:634$99'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:628$98'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:622$97'.
+Found async reset \reset in `\b13.$proc$designs_v/b13.v:349$26'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~19 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\b13.$proc$designs_v/b13.v:0$123'.
+Creating decoders for process `\b13.$proc$designs_v/b13.v:760$122'.
+     1/1: $0\n347_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:754$121'.
+     1/1: $0\n346_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:748$120'.
+     1/1: $0\n345_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:742$119'.
+     1/1: $0\n344_q[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:736$118'.
+     1/1: $0\n343_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:730$117'.
+     1/1: $0\n342_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:724$116'.
+     1/1: $0\n341_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:718$115'.
+     1/1: $0\n340_q[9:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:710$113'.
+     1/1: $0\n338_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:704$112'.
+     1/1: $0\n337_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:698$111'.
+     1/1: $0\n336_q[1:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:692$110'.
+     1/1: $0\n335_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:686$109'.
+     1/1: $0\n334_q[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:678$107'.
+     1/1: $0\n332_q[7:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:670$105'.
+     1/1: $0\n330_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:664$104'.
+     1/1: $0\n329_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:658$103'.
+     1/1: $0\n328_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:652$102'.
+     1/1: $0\n327_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:646$101'.
+     1/1: $0\n326_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:640$100'.
+     1/1: $0\n325_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:634$99'.
+     1/1: $0\n324_q[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:628$98'.
+     1/1: $0\n323_q[1:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:622$97'.
+     1/1: $0\n322_q[2:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:589$89'.
+     1/1: $1\n289_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:574$88'.
+     1/1: $1\n285_o[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:559$87'.
+     1/1: $1\n273_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:479$60'.
+     1/1: $1\n181_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:470$59'.
+     1/1: $1\n179_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:461$58'.
+     1/1: $1\n176_o[1:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:452$57'.
+     1/1: $1\n173_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:426$48'.
+     1/1: $1\n134_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:417$47'.
+     1/1: $1\n132_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:408$46'.
+     1/1: $1\n131_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:399$45'.
+     1/1: $1\n130_o[1:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:390$44'.
+     1/1: $1\n127_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:349$26'.
+     1/1: $0\n90_q[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:336$25'.
+     1/1: $1\n67_o[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:323$24'.
+     1/1: $1\n66_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:310$23'.
+     1/1: $1\n64_o[2:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:297$22'.
+     1/1: $1\n57_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:284$21'.
+     1/1: $1\n55_o[3:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:271$20'.
+     1/1: $1\n54_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:258$19'.
+     1/1: $1\n52_o[0:0]
+Creating decoders for process `\b13.$proc$designs_v/b13.v:212$1'.
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\b13.\n289_o' from process `\b13.$proc$designs_v/b13.v:589$89'.
+No latch inferred for signal `\b13.\n285_o' from process `\b13.$proc$designs_v/b13.v:574$88'.
+No latch inferred for signal `\b13.\n273_o' from process `\b13.$proc$designs_v/b13.v:559$87'.
+No latch inferred for signal `\b13.\n181_o' from process `\b13.$proc$designs_v/b13.v:479$60'.
+No latch inferred for signal `\b13.\n179_o' from process `\b13.$proc$designs_v/b13.v:470$59'.
+No latch inferred for signal `\b13.\n176_o' from process `\b13.$proc$designs_v/b13.v:461$58'.
+No latch inferred for signal `\b13.\n173_o' from process `\b13.$proc$designs_v/b13.v:452$57'.
+No latch inferred for signal `\b13.\n134_o' from process `\b13.$proc$designs_v/b13.v:426$48'.
+No latch inferred for signal `\b13.\n132_o' from process `\b13.$proc$designs_v/b13.v:417$47'.
+No latch inferred for signal `\b13.\n131_o' from process `\b13.$proc$designs_v/b13.v:408$46'.
+No latch inferred for signal `\b13.\n130_o' from process `\b13.$proc$designs_v/b13.v:399$45'.
+No latch inferred for signal `\b13.\n127_o' from process `\b13.$proc$designs_v/b13.v:390$44'.
+No latch inferred for signal `\b13.\n67_o' from process `\b13.$proc$designs_v/b13.v:336$25'.
+No latch inferred for signal `\b13.\n66_o' from process `\b13.$proc$designs_v/b13.v:323$24'.
+No latch inferred for signal `\b13.\n64_o' from process `\b13.$proc$designs_v/b13.v:310$23'.
+No latch inferred for signal `\b13.\n57_o' from process `\b13.$proc$designs_v/b13.v:297$22'.
+No latch inferred for signal `\b13.\n55_o' from process `\b13.$proc$designs_v/b13.v:284$21'.
+No latch inferred for signal `\b13.\n54_o' from process `\b13.$proc$designs_v/b13.v:271$20'.
+No latch inferred for signal `\b13.\n52_o' from process `\b13.$proc$designs_v/b13.v:258$19'.
+No latch inferred for signal `\b13.\n7_conta_tmp' from process `\b13.$proc$designs_v/b13.v:212$1'.
+Removing init bit 1'0 for non-memory siginal `\b13.\n7_conta_tmp [0]` in process `\b13.$proc$designs_v/b13.v:212$1`.
+Removing init bit 1'0 for non-memory siginal `\b13.\n7_conta_tmp [1]` in process `\b13.$proc$designs_v/b13.v:212$1`.
+Removing init bit 1'0 for non-memory siginal `\b13.\n7_conta_tmp [2]` in process `\b13.$proc$designs_v/b13.v:212$1`.
+Removing init bit 1'1 for non-memory siginal `\b13.\n7_conta_tmp [3]` in process `\b13.$proc$designs_v/b13.v:212$1`.
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\b13.\n347_q' using process `\b13.$proc$designs_v/b13.v:760$122'.
+  created $adff cell `$procdff$254' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n346_q' using process `\b13.$proc$designs_v/b13.v:754$121'.
+  created $adff cell `$procdff$255' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n345_q' using process `\b13.$proc$designs_v/b13.v:748$120'.
+  created $adff cell `$procdff$256' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n344_q' using process `\b13.$proc$designs_v/b13.v:742$119'.
+  created $adff cell `$procdff$257' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n343_q' using process `\b13.$proc$designs_v/b13.v:736$118'.
+  created $adff cell `$procdff$258' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n342_q' using process `\b13.$proc$designs_v/b13.v:730$117'.
+  created $adff cell `$procdff$259' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n341_q' using process `\b13.$proc$designs_v/b13.v:724$116'.
+  created $adff cell `$procdff$260' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n340_q' using process `\b13.$proc$designs_v/b13.v:718$115'.
+  created $adff cell `$procdff$261' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n338_q' using process `\b13.$proc$designs_v/b13.v:710$113'.
+  created $adff cell `$procdff$262' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n337_q' using process `\b13.$proc$designs_v/b13.v:704$112'.
+  created $adff cell `$procdff$263' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n336_q' using process `\b13.$proc$designs_v/b13.v:698$111'.
+  created $adff cell `$procdff$264' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n335_q' using process `\b13.$proc$designs_v/b13.v:692$110'.
+  created $adff cell `$procdff$265' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n334_q' using process `\b13.$proc$designs_v/b13.v:686$109'.
+  created $adff cell `$procdff$266' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n332_q' using process `\b13.$proc$designs_v/b13.v:678$107'.
+  created $adff cell `$procdff$267' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n330_q' using process `\b13.$proc$designs_v/b13.v:670$105'.
+  created $adff cell `$procdff$268' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n329_q' using process `\b13.$proc$designs_v/b13.v:664$104'.
+  created $adff cell `$procdff$269' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n328_q' using process `\b13.$proc$designs_v/b13.v:658$103'.
+  created $adff cell `$procdff$270' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n327_q' using process `\b13.$proc$designs_v/b13.v:652$102'.
+  created $adff cell `$procdff$271' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n326_q' using process `\b13.$proc$designs_v/b13.v:646$101'.
+  created $adff cell `$procdff$272' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n325_q' using process `\b13.$proc$designs_v/b13.v:640$100'.
+  created $adff cell `$procdff$273' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n324_q' using process `\b13.$proc$designs_v/b13.v:634$99'.
+  created $adff cell `$procdff$274' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n323_q' using process `\b13.$proc$designs_v/b13.v:628$98'.
+  created $adff cell `$procdff$275' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n322_q' using process `\b13.$proc$designs_v/b13.v:622$97'.
+  created $adff cell `$procdff$276' with positive edge clock and positive level reset.
+Creating register for signal `\b13.\n90_q' using process `\b13.$proc$designs_v/b13.v:349$26'.
+  created $adff cell `$procdff$277' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `b13.$proc$designs_v/b13.v:0$123'.
+Removing empty process `b13.$proc$designs_v/b13.v:760$122'.
+Removing empty process `b13.$proc$designs_v/b13.v:754$121'.
+Removing empty process `b13.$proc$designs_v/b13.v:748$120'.
+Removing empty process `b13.$proc$designs_v/b13.v:742$119'.
+Removing empty process `b13.$proc$designs_v/b13.v:736$118'.
+Removing empty process `b13.$proc$designs_v/b13.v:730$117'.
+Removing empty process `b13.$proc$designs_v/b13.v:724$116'.
+Removing empty process `b13.$proc$designs_v/b13.v:718$115'.
+Removing empty process `b13.$proc$designs_v/b13.v:710$113'.
+Removing empty process `b13.$proc$designs_v/b13.v:704$112'.
+Removing empty process `b13.$proc$designs_v/b13.v:698$111'.
+Removing empty process `b13.$proc$designs_v/b13.v:692$110'.
+Removing empty process `b13.$proc$designs_v/b13.v:686$109'.
+Removing empty process `b13.$proc$designs_v/b13.v:678$107'.
+Removing empty process `b13.$proc$designs_v/b13.v:670$105'.
+Removing empty process `b13.$proc$designs_v/b13.v:664$104'.
+Removing empty process `b13.$proc$designs_v/b13.v:658$103'.
+Removing empty process `b13.$proc$designs_v/b13.v:652$102'.
+Removing empty process `b13.$proc$designs_v/b13.v:646$101'.
+Removing empty process `b13.$proc$designs_v/b13.v:640$100'.
+Removing empty process `b13.$proc$designs_v/b13.v:634$99'.
+Removing empty process `b13.$proc$designs_v/b13.v:628$98'.
+Removing empty process `b13.$proc$designs_v/b13.v:622$97'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:589$89'.
+Removing empty process `b13.$proc$designs_v/b13.v:589$89'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:574$88'.
+Removing empty process `b13.$proc$designs_v/b13.v:574$88'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:559$87'.
+Removing empty process `b13.$proc$designs_v/b13.v:559$87'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:479$60'.
+Removing empty process `b13.$proc$designs_v/b13.v:479$60'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:470$59'.
+Removing empty process `b13.$proc$designs_v/b13.v:470$59'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:461$58'.
+Removing empty process `b13.$proc$designs_v/b13.v:461$58'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:452$57'.
+Removing empty process `b13.$proc$designs_v/b13.v:452$57'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:426$48'.
+Removing empty process `b13.$proc$designs_v/b13.v:426$48'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:417$47'.
+Removing empty process `b13.$proc$designs_v/b13.v:417$47'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:408$46'.
+Removing empty process `b13.$proc$designs_v/b13.v:408$46'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:399$45'.
+Removing empty process `b13.$proc$designs_v/b13.v:399$45'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:390$44'.
+Removing empty process `b13.$proc$designs_v/b13.v:390$44'.
+Removing empty process `b13.$proc$designs_v/b13.v:349$26'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:336$25'.
+Removing empty process `b13.$proc$designs_v/b13.v:336$25'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:323$24'.
+Removing empty process `b13.$proc$designs_v/b13.v:323$24'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:310$23'.
+Removing empty process `b13.$proc$designs_v/b13.v:310$23'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:297$22'.
+Removing empty process `b13.$proc$designs_v/b13.v:297$22'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:284$21'.
+Removing empty process `b13.$proc$designs_v/b13.v:284$21'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:271$20'.
+Removing empty process `b13.$proc$designs_v/b13.v:271$20'.
+Found and cleaned up 1 empty switch in `\b13.$proc$designs_v/b13.v:258$19'.
+Removing empty process `b13.$proc$designs_v/b13.v:258$19'.
+Removing empty process `b13.$proc$designs_v/b13.v:212$1'.
+Cleaned up 19 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+<suppressed ~16 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+<suppressed ~132 debug messages>
+Removed a total of 44 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~26 debug messages>
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+    New ctrl vector for $pmux cell $procmux$125: { $procmux$159_CMP $auto$opt_reduce.cc:134:opt_pmux$279 }
+  Optimizing cells in module \b13.
+Performed a total of 1 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$271 ($adff) from module b13 (D = $procmux$176_Y, Q = \n327_q).
+Adding EN signal on $procdff$272 ($adff) from module b13 (D = $procmux$217_Y, Q = \n326_q).
+Adding EN signal on $procdff$273 ($adff) from module b13 (D = $procmux$185_Y, Q = \n325_q).
+Adding EN signal on $procdff$274 ($adff) from module b13 (D = $ternary$designs_v/b13.v:379$39_Y, Q = \n324_q).
+Adding EN signal on $procdff$275 ($adff) from module b13 (D = $procmux$194_Y, Q = \n323_q).
+Adding EN signal on $procdff$276 ($adff) from module b13 (D = $procmux$221_Y, Q = \n322_q).
+Adding EN signal on $procdff$277 ($adff) from module b13 (D = $procmux$209_Y, Q = \n90_q).
+Adding EN signal on $procdff$255 ($adff) from module b13 (D = $ternary$designs_v/b13.v:514$74_Y, Q = \n346_q).
+Adding EN signal on $procdff$256 ($adff) from module b13 (D = $procmux$231_Y, Q = \n345_q).
+Adding EN signal on $procdff$257 ($adff) from module b13 (D = $ternary$designs_v/b13.v:241$11_Y, Q = \n344_q).
+Adding EN signal on $procdff$258 ($adff) from module b13 (D = \n106_o, Q = \n343_q).
+Adding EN signal on $procdff$259 ($adff) from module b13 (D = $procmux$245_Y, Q = \n342_q).
+Adding EN signal on $procdff$260 ($adff) from module b13 (D = $procmux$251_Y, Q = \n341_q).
+Adding EN signal on $procdff$261 ($adff) from module b13 (D = $ternary$designs_v/b13.v:716$114_Y, Q = \n340_q).
+Adding EN signal on $procdff$262 ($adff) from module b13 (D = $procmux$161_Y, Q = \n338_q).
+Adding EN signal on $procdff$263 ($adff) from module b13 (D = $procmux$166_Y, Q = \n337_q).
+Adding EN signal on $procdff$264 ($adff) from module b13 (D = $procmux$170_Y, Q = \n336_q).
+Adding EN signal on $procdff$266 ($adff) from module b13 (D = $ternary$designs_v/b13.v:684$108_Y, Q = \n334_q).
+Adding EN signal on $procdff$267 ($adff) from module b13 (D = $ternary$designs_v/b13.v:676$106_Y, Q = \n332_q).
+Adding EN signal on $procdff$268 ($adff) from module b13 (D = $ternary$designs_v/b13.v:496$65_Y, Q = \n330_q).
+Adding EN signal on $procdff$270 ($adff) from module b13 (D = $procmux$181_Y, Q = \n328_q).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+Removed 7 unused cells and 210 unused wires.
+<suppressed ~15 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+<suppressed ~19 debug messages>
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $auto$ff.cc:266:slice$330 ($adffe) from module b13 (D = 1'1, Q = \n343_q).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+Removed 1 unused cells and 9 unused wires.
+<suppressed ~3 debug messages>
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+    New input vector for $reduce_and cell $auto$opt_dff.cc:220:make_patterns_logic$383: { $procmux$183_CMP $auto$rtlil.cc:2401:Not$381 \n327_q }
+  Optimizing cells in module \b13.
+Performed a total of 1 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+5.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+5.23. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.24. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+5.25. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+5.26. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+5.27. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.28. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+5.29. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+5.30. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $mux.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=32:B_SIGNED=0:B_WIDTH=32:Y_WIDTH=32:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $adffe.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Running "alumacc" on wrapper $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$gt:A_SIGNED=1:A_WIDTH=32:B_SIGNED=1:B_WIDTH=32:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$274c8d34472ef950383656115be6e1c8ace5024c\_90_pmux for cells of type $pmux.
+Using template $paramod$7433a73939f62b85caa06b2dbffe4eadcc0f64ca\_90_pmux for cells of type $pmux.
+Using template $paramod$068ad458e7761d78e5eed8238508872e7b0aef95\_90_pmux for cells of type $pmux.
+Using template $paramod$e1315d5acb461a412426e33a80ee551cb676987f\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $adff.
+Using template $paramod$fbc7873bff55778c0b3173955b7e4bce1d9d6834\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod$2653f68ddb8eab7b1907b4a20767b72a824a7a36\_90_alu for cells of type $alu.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000100000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~1076 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+<suppressed ~1320 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+<suppressed ~612 debug messages>
+Removed a total of 204 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+Removed 24 unused cells and 917 unused wires.
+<suppressed ~26 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \b13..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \b13.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\b13'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \b13..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module b13.
+
+11.16. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: 2628a259ea, CPU: user 0.20s system 0.00s, MEM: 19.88 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 30% 15x opt_expr (0 sec), 19% 1x techmap (0 sec), ...

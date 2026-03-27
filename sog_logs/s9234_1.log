@@ -1,0 +1,1834 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog -sv designs_v/s9234_1.v; hierarchy -auto-top; proc; flatten; opt; fsm; opt; memory; opt; techmap; opt; write_json output_json/s9234_1.json' --
+
+1. Executing Verilog-2005 frontend: designs_v/s9234_1.v
+Parsing SystemVerilog input from `designs_v/s9234_1.v' to AST representation.
+Generating RTLIL representation for module `\s9234_1_bench'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Finding top of design hierarchy..
+root of   0 design levels: s9234_1_bench       
+Automatically selected s9234_1_bench as design top module.
+
+2.2. Analyzing design hierarchy..
+Top module:  \s9234_1_bench
+
+2.3. Analyzing design hierarchy..
+Top module:  \s9234_1_bench
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6977$421 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6972$419 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6967$417 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6962$415 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6957$413 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6952$411 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6947$409 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6942$407 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6937$405 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6932$403 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6927$401 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6922$399 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6917$397 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6912$395 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6907$393 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6902$391 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6897$389 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6892$387 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6887$385 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6882$383 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6877$381 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6872$379 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6867$377 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6862$375 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6857$373 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6852$371 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6847$369 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6842$367 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6837$365 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6832$363 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6827$361 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6822$359 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6817$357 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6812$355 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6807$353 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6802$351 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6797$349 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6792$347 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6787$345 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6782$343 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6777$341 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6772$339 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6767$337 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6762$335 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6757$333 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6752$331 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6747$329 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6742$327 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6737$325 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6732$323 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6727$321 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6722$319 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6717$317 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6712$315 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6707$313 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6702$311 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6697$309 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6692$307 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6687$305 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6682$303 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6677$301 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6672$299 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6667$297 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6662$295 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6657$293 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6652$291 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6647$289 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6642$287 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6637$285 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6632$283 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6627$281 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6622$279 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6617$277 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6612$275 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6607$273 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6602$271 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6597$269 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6592$267 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6587$265 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6582$263 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6577$261 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6572$259 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6567$257 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6562$255 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6557$253 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6552$251 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6547$249 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6542$247 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6537$245 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6532$243 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6527$241 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6522$239 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6517$237 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6512$235 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6507$233 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6502$231 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6497$229 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6492$227 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6487$225 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6482$223 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6477$221 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6472$219 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6467$217 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6462$215 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6457$213 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6452$211 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6447$209 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6442$207 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6437$205 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6432$203 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6427$201 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6422$199 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6417$197 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6412$195 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6407$193 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6402$191 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6397$189 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6392$187 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6387$185 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6382$183 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6377$181 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6372$179 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6367$177 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6362$175 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6357$173 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6352$171 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6347$169 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6342$167 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6337$165 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6332$163 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6327$161 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6322$159 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6317$157 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6312$155 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6307$153 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6302$151 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6297$149 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6292$147 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6287$145 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6282$143 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6277$141 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6272$139 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6267$137 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6262$135 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6257$133 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6252$131 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6247$129 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6242$127 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6237$125 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6232$123 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6227$121 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6222$119 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6217$117 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6212$115 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6207$113 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6202$111 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6197$109 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6192$107 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6187$105 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6182$103 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6177$101 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6172$99 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6167$97 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6162$95 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6157$93 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6152$91 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6147$89 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6142$87 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6137$85 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6132$83 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6127$81 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6122$79 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6117$77 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6112$75 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6107$73 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6102$71 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6097$69 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6092$67 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6087$65 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6082$63 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6077$61 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6072$59 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6067$57 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6062$55 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6057$53 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6052$51 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6047$49 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6042$47 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6037$45 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6032$43 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6027$41 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6022$39 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6017$37 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6012$35 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6007$33 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:6002$31 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5997$29 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5992$27 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5987$25 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5982$23 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5977$21 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5972$19 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5967$17 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5962$15 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5957$13 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5952$11 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5947$9 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5942$7 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5937$5 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5932$3 in module s9234_1_bench.
+Marked 1 switch rules as full_case in process $proc$designs_v/s9234_1.v:5927$1 in module s9234_1_bench.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 211 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6977$421'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6972$419'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6967$417'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6962$415'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6957$413'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6952$411'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6947$409'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6942$407'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6937$405'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6932$403'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6927$401'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6922$399'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6917$397'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6912$395'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6907$393'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6902$391'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6897$389'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6892$387'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6887$385'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6882$383'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6877$381'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6872$379'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6867$377'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6862$375'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6857$373'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6852$371'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6847$369'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6842$367'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6837$365'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6832$363'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6827$361'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6822$359'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6817$357'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6812$355'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6807$353'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6802$351'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6797$349'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6792$347'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6787$345'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6782$343'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6777$341'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6772$339'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6767$337'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6762$335'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6757$333'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6752$331'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6747$329'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6742$327'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6737$325'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6732$323'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6727$321'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6722$319'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6717$317'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6712$315'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6707$313'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6702$311'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6697$309'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6692$307'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6687$305'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6682$303'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6677$301'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6672$299'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6667$297'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6662$295'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6657$293'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6652$291'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6647$289'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6642$287'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6637$285'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6632$283'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6627$281'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6622$279'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6617$277'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6612$275'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6607$273'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6602$271'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6597$269'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6592$267'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6587$265'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6582$263'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6577$261'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6572$259'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6567$257'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6562$255'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6557$253'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6552$251'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6547$249'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6542$247'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6537$245'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6532$243'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6527$241'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6522$239'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6517$237'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6512$235'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6507$233'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6502$231'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6497$229'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6492$227'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6487$225'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6482$223'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6477$221'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6472$219'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6467$217'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6462$215'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6457$213'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6452$211'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6447$209'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6442$207'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6437$205'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6432$203'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6427$201'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6422$199'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6417$197'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6412$195'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6407$193'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6402$191'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6397$189'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6392$187'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6387$185'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6382$183'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6377$181'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6372$179'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6367$177'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6362$175'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6357$173'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6352$171'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6347$169'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6342$167'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6337$165'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6332$163'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6327$161'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6322$159'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6317$157'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6312$155'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6307$153'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6302$151'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6297$149'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6292$147'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6287$145'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6282$143'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6277$141'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6272$139'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6267$137'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6262$135'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6257$133'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6252$131'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6247$129'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6242$127'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6237$125'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6232$123'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6227$121'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6222$119'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6217$117'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6212$115'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6207$113'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6202$111'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6197$109'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6192$107'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6187$105'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6182$103'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6177$101'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6172$99'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6167$97'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6162$95'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6157$93'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6152$91'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6147$89'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6142$87'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6137$85'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6132$83'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6127$81'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6122$79'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6117$77'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6112$75'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6107$73'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6102$71'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6097$69'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6092$67'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6087$65'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6082$63'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6077$61'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6072$59'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6067$57'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6062$55'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6057$53'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6052$51'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6047$49'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6042$47'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6037$45'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6032$43'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6027$41'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6022$39'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6017$37'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6012$35'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6007$33'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:6002$31'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5997$29'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5992$27'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5987$25'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5982$23'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5977$21'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5972$19'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5967$17'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5962$15'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5957$13'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5952$11'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5947$9'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5942$7'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5937$5'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5932$3'.
+Found async reset \blif_reset_net in `\s9234_1_bench.$proc$designs_v/s9234_1.v:5927$1'.
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6977$421'.
+     1/1: $0\g59[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6972$419'.
+     1/1: $0\g1[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6967$417'.
+     1/1: $0\g691[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6962$415'.
+     1/1: $0\g694[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6957$413'.
+     1/1: $0\g64[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6952$411'.
+     1/1: $0\g532[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6947$409'.
+     1/1: $0\g512[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6942$407'.
+     1/1: $0\g161[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6937$405'.
+     1/1: $0\g127[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6932$403'.
+     1/1: $0\g277[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6927$401'.
+     1/1: $0\g692[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6922$399'.
+     1/1: $0\g152[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6917$397'.
+     1/1: $0\g49[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6912$395'.
+     1/1: $0\g266[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6907$393'.
+     1/1: $0\g434[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6902$391'.
+     1/1: $0\g414[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6897$389'.
+     1/1: $0\g382[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6892$387'.
+     1/1: $0\g135[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6887$385'.
+     1/1: $0\g193[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6882$383'.
+     1/1: $0\g699[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6877$381'.
+     1/1: $0\g485[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6872$379'.
+     1/1: $0\g582[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6867$377'.
+     1/1: $0\g677[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6862$375'.
+     1/1: $0\g19[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6857$373'.
+     1/1: $0\g7[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6852$371'.
+     1/1: $0\g131[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6847$369'.
+     1/1: $0\g111[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6842$367'.
+     1/1: $0\g260[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6837$365'.
+     1/1: $0\g524[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6832$363'.
+     1/1: $0\g114[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6827$361'.
+     1/1: $0\g666[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6822$359'.
+     1/1: $0\g197[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6817$357'.
+     1/1: $0\g205[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6812$355'.
+     1/1: $0\g500[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6807$353'.
+     1/1: $0\g236[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6802$351'.
+     1/1: $0\g406[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6797$349'.
+     1/1: $0\g370[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6792$347'.
+     1/1: $0\g548[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6787$345'.
+     1/1: $0\g508[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6782$343'.
+     1/1: $0\g378[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6777$341'.
+     1/1: $0\g650[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6772$339'.
+     1/1: $0\g658[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6767$337'.
+     1/1: $0\g204[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6762$335'.
+     1/1: $0\g25[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6757$333'.
+     1/1: $0\g230[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6752$331'.
+     1/1: $0\g394[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6747$329'.
+     1/1: $0\g210[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6742$327'.
+     1/1: $0\g422[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6737$325'.
+     1/1: $0\g139[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6732$323'.
+     1/1: $0\g668[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6727$321'.
+     1/1: $0\g119[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6722$319'.
+     1/1: $0\g184[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6717$317'.
+     1/1: $0\g578[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6712$315'.
+     1/1: $0\g242[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6707$313'.
+     1/1: $0\g218[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6702$311'.
+     1/1: $0\g79[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6697$309'.
+     1/1: $0\g616[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6692$307'.
+     1/1: $0\g489[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6687$305'.
+     1/1: $0\g286[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6682$303'.
+     1/1: $0\g594[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6677$301'.
+     1/1: $0\g54[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6672$299'.
+     1/1: $0\g122[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6667$297'.
+     1/1: $0\g478[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6662$295'.
+     1/1: $0\g675[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6657$293'.
+     1/1: $0\g209[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6652$291'.
+     1/1: $0\g148[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6647$289'.
+     1/1: $0\g610[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6642$287'.
+     1/1: $0\g663[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6637$285'.
+     1/1: $0\g280[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6632$283'.
+     1/1: $0\g642[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6627$281'.
+     1/1: $0\g602[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6622$279'.
+     1/1: $0\g638[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6617$277'.
+     1/1: $0\g288[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6612$275'.
+     1/1: $0\g686[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6607$273'.
+     1/1: $0\g170[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6602$271'.
+     1/1: $0\g492[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6597$269'.
+     1/1: $0\g279[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6592$267'.
+     1/1: $0\g366[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6587$265'.
+     1/1: $0\g667[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6582$263'.
+     1/1: $0\g672[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6577$261'.
+     1/1: $0\g143[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6572$259'.
+     1/1: $0\g680[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6567$257'.
+     1/1: $0\g14[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6562$255'.
+     1/1: $0\g10[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6557$253'.
+     1/1: $0\g613[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6552$251'.
+     1/1: $0\g283[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6547$249'.
+     1/1: $0\g688[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6542$247'.
+     1/1: $0\g28[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6537$245'.
+     1/1: $0\g679[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6532$243'.
+     1/1: $0\g628[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6527$241'.
+     1/1: $0\g345[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6522$239'.
+     1/1: $0\g336[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6517$237'.
+     1/1: $0\g287[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6512$235'.
+     1/1: $0\g2[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6507$233'.
+     1/1: $0\g290[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6502$231'.
+     1/1: $0\g341[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6497$229'.
+     1/1: $0\g254[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6492$227'.
+     1/1: $0\g545[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6487$225'.
+     1/1: $0\g353[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6482$223'.
+     1/1: $0\g683[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6477$221'.
+     1/1: $0\g536[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6472$219'.
+     1/1: $0\g516[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6467$217'.
+     1/1: $0\g696[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6462$215'.
+     1/1: $0\g338[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6457$213'.
+     1/1: $0\g74[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6452$211'.
+     1/1: $0\g541[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6447$209'.
+     1/1: $0\g166[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6442$207'.
+     1/1: $0\g665[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6437$205'.
+     1/1: $0\g504[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6432$203'.
+     1/1: $0\g386[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6427$201'.
+     1/1: $0\g357[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6422$199'.
+     1/1: $0\g687[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6417$197'.
+     1/1: $0\g6[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6412$195'.
+     1/1: $0\g374[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6407$193'.
+     1/1: $0\g445[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6402$191'.
+     1/1: $0\g690[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6397$189'.
+     1/1: $0\g293[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6392$187'.
+     1/1: $0\g654[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6387$185'.
+     1/1: $0\g698[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6382$183'.
+     1/1: $0\g326[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6377$181'.
+     1/1: $0\g29[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6372$179'.
+     1/1: $0\g571[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6367$177'.
+     1/1: $0\g586[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6362$175'.
+     1/1: $0\g211[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6357$173'.
+     1/1: $0\g349[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6352$171'.
+     1/1: $0\g664[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6347$169'.
+     1/1: $0\g441[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6342$167'.
+     1/1: $0\g574[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6337$165'.
+     1/1: $0\g269[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6332$163'.
+     1/1: $0\g453[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6327$161'.
+     1/1: $0\g662[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6322$159'.
+     1/1: $0\g33[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6317$157'.
+     1/1: $0\g430[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6312$155'.
+     1/1: $0\g410[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6307$153'.
+     1/1: $0\g212[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6302$151'.
+     1/1: $0\g297[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6297$149'.
+     1/1: $0\g402[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6292$147'.
+     1/1: $0\g418[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6287$145'.
+     1/1: $0\g285[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6282$143'.
+     1/1: $0\g328[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6277$141'.
+     1/1: $0\g471[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6272$139'.
+     1/1: $0\g486[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6267$137'.
+     1/1: $0\g457[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6262$135'.
+     1/1: $0\g337[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6257$133'.
+     1/1: $0\g693[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6252$131'.
+     1/1: $0\g69[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6247$129'.
+     1/1: $0\g631[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6242$127'.
+     1/1: $0\g15[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6237$125'.
+     1/1: $0\g175[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6232$123'.
+     1/1: $0\g281[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6227$121'.
+     1/1: $0\g520[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6222$119'.
+     1/1: $0\g669[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6217$117'.
+     1/1: $0\g634[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6212$115'.
+     1/1: $0\g426[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6207$113'.
+     1/1: $0\g284[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6202$111'.
+     1/1: $0\g528[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6197$109'.
+     1/1: $0\g118[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6192$107'.
+     1/1: $0\g449[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6187$105'.
+     1/1: $0\g206[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6182$103'.
+     1/1: $0\g697[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6177$101'.
+     1/1: $0\g282[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6172$99'.
+     1/1: $0\g157[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6167$97'.
+     1/1: $0\g43[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6162$95'.
+     1/1: $0\g685[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6157$93'.
+     1/1: $0\g224[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6152$91'.
+     1/1: $0\g323[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6147$89'.
+     1/1: $0\g3[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6142$87'.
+     1/1: $0\g276[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6137$85'.
+     1/1: $0\g437[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6132$83'.
+     1/1: $0\g681[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6127$81'.
+     1/1: $0\g625[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6122$79'.
+     1/1: $0\g390[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6117$77'.
+     1/1: $0\g248[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6112$75'.
+     1/1: $0\g208[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6107$73'.
+     1/1: $0\g619[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6102$71'.
+     1/1: $0\g684[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6097$69'.
+     1/1: $0\g398[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6092$67'.
+     1/1: $0\g289[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6087$65'.
+     1/1: $0\g361[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6082$63'.
+     1/1: $0\g327[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6077$61'.
+     1/1: $0\g646[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6072$59'.
+     1/1: $0\g188[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6067$57'.
+     1/1: $0\g606[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6062$55'.
+     1/1: $0\g11[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6057$53'.
+     1/1: $0\g682[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6052$51'.
+     1/1: $0\g551[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6047$49'.
+     1/1: $0\g590[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6042$47'.
+     1/1: $0\g48[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6037$45'.
+     1/1: $0\g179[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6032$43'.
+     1/1: $0\g496[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6027$41'.
+     1/1: $0\g554[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6022$39'.
+     1/1: $0\g598[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6017$37'.
+     1/1: $0\g128[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6012$35'.
+     1/1: $0\g278[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6007$33'.
+     1/1: $0\g117[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6002$31'.
+     1/1: $0\g622[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5997$29'.
+     1/1: $0\g676[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5992$27'.
+     1/1: $0\g291[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5987$25'.
+     1/1: $0\g84[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5982$23'.
+     1/1: $0\g465[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5977$21'.
+     1/1: $0\g24[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5972$19'.
+     1/1: $0\g689[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5967$17'.
+     1/1: $0\g331[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5962$15'.
+     1/1: $0\g292[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5957$13'.
+     1/1: $0\g18[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5952$11'.
+     1/1: $0\g461[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5947$9'.
+     1/1: $0\g695[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5942$7'.
+     1/1: $0\g207[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5937$5'.
+     1/1: $0\g123[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5932$3'.
+     1/1: $0\g332[0:0]
+Creating decoders for process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5927$1'.
+     1/1: $0\g678[0:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\s9234_1_bench.\g59' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6977$421'.
+  created $adff cell `$procdff$7811' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g1' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6972$419'.
+  created $adff cell `$procdff$7812' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g691' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6967$417'.
+  created $adff cell `$procdff$7813' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g694' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6962$415'.
+  created $adff cell `$procdff$7814' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g64' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6957$413'.
+  created $adff cell `$procdff$7815' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g532' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6952$411'.
+  created $adff cell `$procdff$7816' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g512' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6947$409'.
+  created $adff cell `$procdff$7817' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g161' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6942$407'.
+  created $adff cell `$procdff$7818' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g127' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6937$405'.
+  created $adff cell `$procdff$7819' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g277' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6932$403'.
+  created $adff cell `$procdff$7820' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g692' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6927$401'.
+  created $adff cell `$procdff$7821' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g152' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6922$399'.
+  created $adff cell `$procdff$7822' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g49' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6917$397'.
+  created $adff cell `$procdff$7823' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g266' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6912$395'.
+  created $adff cell `$procdff$7824' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g434' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6907$393'.
+  created $adff cell `$procdff$7825' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g414' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6902$391'.
+  created $adff cell `$procdff$7826' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g382' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6897$389'.
+  created $adff cell `$procdff$7827' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g135' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6892$387'.
+  created $adff cell `$procdff$7828' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g193' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6887$385'.
+  created $adff cell `$procdff$7829' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g699' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6882$383'.
+  created $adff cell `$procdff$7830' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g485' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6877$381'.
+  created $adff cell `$procdff$7831' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g582' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6872$379'.
+  created $adff cell `$procdff$7832' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g677' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6867$377'.
+  created $adff cell `$procdff$7833' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g19' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6862$375'.
+  created $adff cell `$procdff$7834' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g7' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6857$373'.
+  created $adff cell `$procdff$7835' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g131' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6852$371'.
+  created $adff cell `$procdff$7836' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g111' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6847$369'.
+  created $adff cell `$procdff$7837' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g260' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6842$367'.
+  created $adff cell `$procdff$7838' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g524' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6837$365'.
+  created $adff cell `$procdff$7839' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g114' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6832$363'.
+  created $adff cell `$procdff$7840' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g666' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6827$361'.
+  created $adff cell `$procdff$7841' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g197' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6822$359'.
+  created $adff cell `$procdff$7842' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g205' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6817$357'.
+  created $adff cell `$procdff$7843' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g500' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6812$355'.
+  created $adff cell `$procdff$7844' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g236' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6807$353'.
+  created $adff cell `$procdff$7845' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g406' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6802$351'.
+  created $adff cell `$procdff$7846' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g370' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6797$349'.
+  created $adff cell `$procdff$7847' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g548' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6792$347'.
+  created $adff cell `$procdff$7848' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g508' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6787$345'.
+  created $adff cell `$procdff$7849' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g378' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6782$343'.
+  created $adff cell `$procdff$7850' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g650' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6777$341'.
+  created $adff cell `$procdff$7851' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g658' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6772$339'.
+  created $adff cell `$procdff$7852' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g204' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6767$337'.
+  created $adff cell `$procdff$7853' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g25' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6762$335'.
+  created $adff cell `$procdff$7854' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g230' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6757$333'.
+  created $adff cell `$procdff$7855' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g394' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6752$331'.
+  created $adff cell `$procdff$7856' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g210' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6747$329'.
+  created $adff cell `$procdff$7857' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g422' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6742$327'.
+  created $adff cell `$procdff$7858' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g139' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6737$325'.
+  created $adff cell `$procdff$7859' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g668' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6732$323'.
+  created $adff cell `$procdff$7860' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g119' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6727$321'.
+  created $adff cell `$procdff$7861' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g184' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6722$319'.
+  created $adff cell `$procdff$7862' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g578' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6717$317'.
+  created $adff cell `$procdff$7863' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g242' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6712$315'.
+  created $adff cell `$procdff$7864' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g218' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6707$313'.
+  created $adff cell `$procdff$7865' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g79' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6702$311'.
+  created $adff cell `$procdff$7866' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g616' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6697$309'.
+  created $adff cell `$procdff$7867' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g489' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6692$307'.
+  created $adff cell `$procdff$7868' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g286' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6687$305'.
+  created $adff cell `$procdff$7869' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g594' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6682$303'.
+  created $adff cell `$procdff$7870' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g54' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6677$301'.
+  created $adff cell `$procdff$7871' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g122' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6672$299'.
+  created $adff cell `$procdff$7872' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g478' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6667$297'.
+  created $adff cell `$procdff$7873' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g675' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6662$295'.
+  created $adff cell `$procdff$7874' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g209' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6657$293'.
+  created $adff cell `$procdff$7875' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g148' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6652$291'.
+  created $adff cell `$procdff$7876' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g610' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6647$289'.
+  created $adff cell `$procdff$7877' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g663' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6642$287'.
+  created $adff cell `$procdff$7878' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g280' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6637$285'.
+  created $adff cell `$procdff$7879' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g642' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6632$283'.
+  created $adff cell `$procdff$7880' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g602' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6627$281'.
+  created $adff cell `$procdff$7881' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g638' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6622$279'.
+  created $adff cell `$procdff$7882' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g288' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6617$277'.
+  created $adff cell `$procdff$7883' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g686' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6612$275'.
+  created $adff cell `$procdff$7884' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g170' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6607$273'.
+  created $adff cell `$procdff$7885' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g492' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6602$271'.
+  created $adff cell `$procdff$7886' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g279' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6597$269'.
+  created $adff cell `$procdff$7887' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g366' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6592$267'.
+  created $adff cell `$procdff$7888' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g667' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6587$265'.
+  created $adff cell `$procdff$7889' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g672' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6582$263'.
+  created $adff cell `$procdff$7890' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g143' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6577$261'.
+  created $adff cell `$procdff$7891' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g680' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6572$259'.
+  created $adff cell `$procdff$7892' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g14' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6567$257'.
+  created $adff cell `$procdff$7893' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g10' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6562$255'.
+  created $adff cell `$procdff$7894' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g613' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6557$253'.
+  created $adff cell `$procdff$7895' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g283' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6552$251'.
+  created $adff cell `$procdff$7896' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g688' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6547$249'.
+  created $adff cell `$procdff$7897' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g28' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6542$247'.
+  created $adff cell `$procdff$7898' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g679' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6537$245'.
+  created $adff cell `$procdff$7899' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g628' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6532$243'.
+  created $adff cell `$procdff$7900' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g345' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6527$241'.
+  created $adff cell `$procdff$7901' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g336' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6522$239'.
+  created $adff cell `$procdff$7902' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g287' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6517$237'.
+  created $adff cell `$procdff$7903' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g2' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6512$235'.
+  created $adff cell `$procdff$7904' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g290' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6507$233'.
+  created $adff cell `$procdff$7905' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g341' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6502$231'.
+  created $adff cell `$procdff$7906' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g254' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6497$229'.
+  created $adff cell `$procdff$7907' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g545' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6492$227'.
+  created $adff cell `$procdff$7908' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g353' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6487$225'.
+  created $adff cell `$procdff$7909' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g683' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6482$223'.
+  created $adff cell `$procdff$7910' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g536' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6477$221'.
+  created $adff cell `$procdff$7911' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g516' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6472$219'.
+  created $adff cell `$procdff$7912' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g696' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6467$217'.
+  created $adff cell `$procdff$7913' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g338' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6462$215'.
+  created $adff cell `$procdff$7914' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g74' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6457$213'.
+  created $adff cell `$procdff$7915' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g541' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6452$211'.
+  created $adff cell `$procdff$7916' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g166' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6447$209'.
+  created $adff cell `$procdff$7917' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g665' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6442$207'.
+  created $adff cell `$procdff$7918' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g504' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6437$205'.
+  created $adff cell `$procdff$7919' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g386' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6432$203'.
+  created $adff cell `$procdff$7920' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g357' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6427$201'.
+  created $adff cell `$procdff$7921' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g687' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6422$199'.
+  created $adff cell `$procdff$7922' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g6' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6417$197'.
+  created $adff cell `$procdff$7923' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g374' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6412$195'.
+  created $adff cell `$procdff$7924' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g445' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6407$193'.
+  created $adff cell `$procdff$7925' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g690' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6402$191'.
+  created $adff cell `$procdff$7926' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g293' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6397$189'.
+  created $adff cell `$procdff$7927' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g654' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6392$187'.
+  created $adff cell `$procdff$7928' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g698' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6387$185'.
+  created $adff cell `$procdff$7929' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g326' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6382$183'.
+  created $adff cell `$procdff$7930' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g29' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6377$181'.
+  created $adff cell `$procdff$7931' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g571' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6372$179'.
+  created $adff cell `$procdff$7932' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g586' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6367$177'.
+  created $adff cell `$procdff$7933' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g211' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6362$175'.
+  created $adff cell `$procdff$7934' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g349' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6357$173'.
+  created $adff cell `$procdff$7935' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g664' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6352$171'.
+  created $adff cell `$procdff$7936' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g441' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6347$169'.
+  created $adff cell `$procdff$7937' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g574' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6342$167'.
+  created $adff cell `$procdff$7938' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g269' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6337$165'.
+  created $adff cell `$procdff$7939' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g453' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6332$163'.
+  created $adff cell `$procdff$7940' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g662' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6327$161'.
+  created $adff cell `$procdff$7941' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g33' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6322$159'.
+  created $adff cell `$procdff$7942' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g430' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6317$157'.
+  created $adff cell `$procdff$7943' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g410' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6312$155'.
+  created $adff cell `$procdff$7944' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g212' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6307$153'.
+  created $adff cell `$procdff$7945' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g297' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6302$151'.
+  created $adff cell `$procdff$7946' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g402' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6297$149'.
+  created $adff cell `$procdff$7947' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g418' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6292$147'.
+  created $adff cell `$procdff$7948' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g285' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6287$145'.
+  created $adff cell `$procdff$7949' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g328' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6282$143'.
+  created $adff cell `$procdff$7950' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g471' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6277$141'.
+  created $adff cell `$procdff$7951' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g486' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6272$139'.
+  created $adff cell `$procdff$7952' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g457' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6267$137'.
+  created $adff cell `$procdff$7953' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g337' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6262$135'.
+  created $adff cell `$procdff$7954' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g693' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6257$133'.
+  created $adff cell `$procdff$7955' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g69' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6252$131'.
+  created $adff cell `$procdff$7956' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g631' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6247$129'.
+  created $adff cell `$procdff$7957' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g15' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6242$127'.
+  created $adff cell `$procdff$7958' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g175' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6237$125'.
+  created $adff cell `$procdff$7959' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g281' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6232$123'.
+  created $adff cell `$procdff$7960' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g520' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6227$121'.
+  created $adff cell `$procdff$7961' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g669' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6222$119'.
+  created $adff cell `$procdff$7962' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g634' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6217$117'.
+  created $adff cell `$procdff$7963' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g426' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6212$115'.
+  created $adff cell `$procdff$7964' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g284' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6207$113'.
+  created $adff cell `$procdff$7965' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g528' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6202$111'.
+  created $adff cell `$procdff$7966' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g118' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6197$109'.
+  created $adff cell `$procdff$7967' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g449' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6192$107'.
+  created $adff cell `$procdff$7968' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g206' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6187$105'.
+  created $adff cell `$procdff$7969' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g697' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6182$103'.
+  created $adff cell `$procdff$7970' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g282' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6177$101'.
+  created $adff cell `$procdff$7971' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g157' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6172$99'.
+  created $adff cell `$procdff$7972' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g43' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6167$97'.
+  created $adff cell `$procdff$7973' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g685' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6162$95'.
+  created $adff cell `$procdff$7974' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g224' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6157$93'.
+  created $adff cell `$procdff$7975' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g323' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6152$91'.
+  created $adff cell `$procdff$7976' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g3' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6147$89'.
+  created $adff cell `$procdff$7977' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g276' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6142$87'.
+  created $adff cell `$procdff$7978' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g437' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6137$85'.
+  created $adff cell `$procdff$7979' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g681' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6132$83'.
+  created $adff cell `$procdff$7980' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g625' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6127$81'.
+  created $adff cell `$procdff$7981' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g390' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6122$79'.
+  created $adff cell `$procdff$7982' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g248' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6117$77'.
+  created $adff cell `$procdff$7983' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g208' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6112$75'.
+  created $adff cell `$procdff$7984' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g619' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6107$73'.
+  created $adff cell `$procdff$7985' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g684' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6102$71'.
+  created $adff cell `$procdff$7986' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g398' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6097$69'.
+  created $adff cell `$procdff$7987' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g289' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6092$67'.
+  created $adff cell `$procdff$7988' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g361' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6087$65'.
+  created $adff cell `$procdff$7989' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g327' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6082$63'.
+  created $adff cell `$procdff$7990' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g646' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6077$61'.
+  created $adff cell `$procdff$7991' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g188' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6072$59'.
+  created $adff cell `$procdff$7992' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g606' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6067$57'.
+  created $adff cell `$procdff$7993' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g11' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6062$55'.
+  created $adff cell `$procdff$7994' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g682' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6057$53'.
+  created $adff cell `$procdff$7995' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g551' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6052$51'.
+  created $adff cell `$procdff$7996' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g590' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6047$49'.
+  created $adff cell `$procdff$7997' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g48' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6042$47'.
+  created $adff cell `$procdff$7998' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g179' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6037$45'.
+  created $adff cell `$procdff$7999' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g496' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6032$43'.
+  created $adff cell `$procdff$8000' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g554' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6027$41'.
+  created $adff cell `$procdff$8001' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g598' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6022$39'.
+  created $adff cell `$procdff$8002' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g128' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6017$37'.
+  created $adff cell `$procdff$8003' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g278' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6012$35'.
+  created $adff cell `$procdff$8004' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g117' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6007$33'.
+  created $adff cell `$procdff$8005' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g622' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:6002$31'.
+  created $adff cell `$procdff$8006' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g676' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5997$29'.
+  created $adff cell `$procdff$8007' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g291' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5992$27'.
+  created $adff cell `$procdff$8008' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g84' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5987$25'.
+  created $adff cell `$procdff$8009' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g465' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5982$23'.
+  created $adff cell `$procdff$8010' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g24' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5977$21'.
+  created $adff cell `$procdff$8011' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g689' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5972$19'.
+  created $adff cell `$procdff$8012' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g331' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5967$17'.
+  created $adff cell `$procdff$8013' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g292' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5962$15'.
+  created $adff cell `$procdff$8014' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g18' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5957$13'.
+  created $adff cell `$procdff$8015' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g461' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5952$11'.
+  created $adff cell `$procdff$8016' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g695' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5947$9'.
+  created $adff cell `$procdff$8017' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g207' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5942$7'.
+  created $adff cell `$procdff$8018' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g123' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5937$5'.
+  created $adff cell `$procdff$8019' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g332' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5932$3'.
+  created $adff cell `$procdff$8020' with positive edge clock and positive level reset.
+Creating register for signal `\s9234_1_bench.\g678' using process `\s9234_1_bench.$proc$designs_v/s9234_1.v:5927$1'.
+  created $adff cell `$procdff$8021' with positive edge clock and positive level reset.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6977$421'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6972$419'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6967$417'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6962$415'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6957$413'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6952$411'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6947$409'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6942$407'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6937$405'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6932$403'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6927$401'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6922$399'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6917$397'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6912$395'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6907$393'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6902$391'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6897$389'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6892$387'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6887$385'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6882$383'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6877$381'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6872$379'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6867$377'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6862$375'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6857$373'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6852$371'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6847$369'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6842$367'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6837$365'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6832$363'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6827$361'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6822$359'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6817$357'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6812$355'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6807$353'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6802$351'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6797$349'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6792$347'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6787$345'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6782$343'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6777$341'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6772$339'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6767$337'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6762$335'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6757$333'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6752$331'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6747$329'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6742$327'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6737$325'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6732$323'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6727$321'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6722$319'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6717$317'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6712$315'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6707$313'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6702$311'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6697$309'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6692$307'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6687$305'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6682$303'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6677$301'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6672$299'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6667$297'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6662$295'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6657$293'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6652$291'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6647$289'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6642$287'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6637$285'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6632$283'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6627$281'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6622$279'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6617$277'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6612$275'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6607$273'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6602$271'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6597$269'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6592$267'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6587$265'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6582$263'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6577$261'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6572$259'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6567$257'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6562$255'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6557$253'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6552$251'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6547$249'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6542$247'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6537$245'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6532$243'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6527$241'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6522$239'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6517$237'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6512$235'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6507$233'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6502$231'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6497$229'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6492$227'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6487$225'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6482$223'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6477$221'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6472$219'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6467$217'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6462$215'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6457$213'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6452$211'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6447$209'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6442$207'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6437$205'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6432$203'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6427$201'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6422$199'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6417$197'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6412$195'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6407$193'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6402$191'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6397$189'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6392$187'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6387$185'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6382$183'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6377$181'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6372$179'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6367$177'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6362$175'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6357$173'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6352$171'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6347$169'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6342$167'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6337$165'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6332$163'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6327$161'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6322$159'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6317$157'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6312$155'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6307$153'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6302$151'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6297$149'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6292$147'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6287$145'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6282$143'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6277$141'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6272$139'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6267$137'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6262$135'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6257$133'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6252$131'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6247$129'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6242$127'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6237$125'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6232$123'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6227$121'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6222$119'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6217$117'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6212$115'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6207$113'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6202$111'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6197$109'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6192$107'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6187$105'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6182$103'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6177$101'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6172$99'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6167$97'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6162$95'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6157$93'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6152$91'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6147$89'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6142$87'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6137$85'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6132$83'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6127$81'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6122$79'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6117$77'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6112$75'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6107$73'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6102$71'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6097$69'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6092$67'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6087$65'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6082$63'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6077$61'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6072$59'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6067$57'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6062$55'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6057$53'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6052$51'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6047$49'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6042$47'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6037$45'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6032$43'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6027$41'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6022$39'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6017$37'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6012$35'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6007$33'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:6002$31'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5997$29'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5992$27'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5987$25'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5982$23'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5977$21'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5972$19'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5967$17'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5962$15'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5957$13'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5952$11'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5947$9'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5942$7'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5937$5'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5932$3'.
+Removing empty process `s9234_1_bench.$proc$designs_v/s9234_1.v:5927$1'.
+Cleaned up 0 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+<suppressed ~2065 debug messages>
+
+4. Executing FLATTEN pass (flatten design).
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+<suppressed ~7548 debug messages>
+Removed a total of 2516 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+5.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+Removed 1481 unused cells and 8667 unused wires.
+<suppressed ~2871 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+<suppressed ~3 debug messages>
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+Removed 0 unused cells and 1128 unused wires.
+<suppressed ~1128 debug messages>
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+5.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+5.23. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+8.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+8.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+8.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+8.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+8.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+8.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+8.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $adff.
+No more expansions possible.
+<suppressed ~1818 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \s9234_1_bench..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \s9234_1_bench.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\s9234_1_bench'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \s9234_1_bench..
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module s9234_1_bench.
+
+11.9. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing JSON backend.
+
+End of script. Logfile hash: 7c7dca4e01, CPU: user 1.37s system 0.02s, MEM: 61.77 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 23% 11x opt_expr (0 sec), 18% 1x proc_arst (0 sec), ...

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Temp/debug files
+ml/area/temp_*.txt
+ml/area/fix.py
+ml/area/generate_ml_scripts.py
+ml/area/training_output.txt
+ml/timing/temp_*.txt
+ml/timing/t*.txt
+ml/timing/generate_ml_stage2.py
+ml/power/p*.txt
+ml/power/generate_ml_power.py
+scripts/tmp_check_r.py
+
+# Large files (optional — uncomment if you don't want to push these)
+# NangateOpenCellLibrary_typical.lib
+# output_json/
+# graph_data/
+# sog_logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
